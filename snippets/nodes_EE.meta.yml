@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: firefox
   encryption: none
-  name: '🇩🇪 德国 | DEU #10 #1'
+  name: '🇩🇪 德国 | DEU #8 #1'
   network: xhttp
   port: 443
   server: 107.150.93.52
@@ -29,32 +29,15 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: firefox
-  name: 🇪🇪EE_3|2.0MB/s
-  network: tcp
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🌐 Anycast-IP | 🇪🇪 🇫🇮 | [*CIDR]
   port: 443
-  reality-opts:
-    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
-    short-id: '!!str 8bb8b79f1b956c75'
-  server: ea3933t.fi1.h1clayd.click
-  servername: ea3933t.fi1.h1clayd.click
+  server: 85.8.201.186
+  servername: cdn.mornismp.ru
   tls: true
   type: vless
-  udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- client-fingerprint: chrome
-  name: 🇪🇪 爱沙尼亚 | EST 3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: '!!str e8ad90b7cad2ed75'
-  server: 21fe89t.de19.h1clayd.click
-  servername: 21fe89t.de19.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  uuid: 7aa77858-f235-000d-9434-7ab060848b17
 - flow: xtls-rprx-vision
   name: 🌐 Anycast-IP | 🇦🇪 🇪🇪 | [BL]
   network: tcp
@@ -67,113 +50,155 @@ proxies:
   tls: false
   type: vless
   uuid: 3125236e-ea1b-4f88-b7a8-f7e1ee02d659
-- client-fingerprint: chrome
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: edge
   flow: xtls-rprx-vision
-  name: 🇪🇪 爱沙尼亚 | vless | 13
+  name: '🌐 Anycast-IP | 🇪🇪 🇫🇮 | [*CIDR] #1'
+  port: 443
+  server: 85.8.201.186
+  servername: cdn.mornismp.ru
+  tls: true
+  type: vless
+  uuid: 7aa77858-f235-000d-9434-7ab060848b17
+- alpn:
+  - h2
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 🇰🇿 哈萨克斯坦 | vless | 29
+  network: tcp
+  port: 8443
+  server: one.alpheratzz.org
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🌐 Anycast-IP | 🇪🇪 🇳🇱 [*CIDR] C...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho
+    short-id: '!!str 4a8bb8586111eb8d'
+  server: 46.243.235.172
+  servername: 46.243.235.172
+  tls: false
+  type: vless
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  ws-opts:
+    headers:
+      Host: 46.243.235.172
+    path: '%2F'
+- client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: grpc
+  name: 🇩🇪 德国 | vless | 245
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 4XnNIGFrNW2uKqvNJly-X_J52O_SDOdWwejuGQU_IAs
+    short-id: '!!str 05c0787b9357f4a8'
+  server: 89.106.88.30
+  servername: ee30.own-homelab.cloud
+  tls: false
+  type: vless
+  uuid: 0ed9418b-e687-4c2d-8869-7e368c44887e
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: '🌐 Anycast-IP | 🇦🇪 🇪🇪 | [BL] #2'
   network: tcp
   port: 443
   reality-opts:
     public-key: _MeP-WwmolUvi6wMXNoSs_zo6miG_OW7xk4ibzADiHY
-    short-id: '!!str '
   server: esso-music-coroborito.keno.su
   servername: esso-music-coroborito.keno.su
   tls: false
   type: vless
   uuid: dc95c1dd-2cd3-414c-8cf1-71ae86dad666
-- client-fingerprint: safari
-  name: 🇳🇱 荷兰 | vless | 237
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: NMS-P97L7IrYGl7mQv1j2K_EBX6G57fu6DvREZYl01U
-    short-id: '!!str 35a329a23bb50d2b'
-  server: 079b6et.ee5.h1clayd.shop
-  servername: 079b6et.ee5.h1clayd.shop
-  tls: false
-  type: vless
-  uuid: 73ebb72a-e2a8-44c8-a0e3-938740a4f578
-- client-fingerprint: safari
-  grpc-opts:
-    grpc-service-name: grpc
-  name: '🇪🇪 Estonia | TG: @HardVpn_robo...'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: 4XnNIGFrNW2uKqvNJly-X_J52O_SDOdWwejuGQU_IAs
-    short-id: '!!str 05c0787b9357f4a8'
-  server: 89.106.88.25
-  servername: ee25.own-homelab.cloud
-  tls: false
-  type: vless
-  uuid: 0ed9418b-e687-4c2d-8869-7e368c44887e
-- client-fingerprint: safari
+- client-fingerprint: ''
   flow: xtls-rprx-vision
-  name: 🇪🇪 爱沙尼亚 | vless | 04
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #18'
   network: tcp
   port: 443
   reality-opts:
-    public-key: x9HClr5eRPhMPuBIndkjqFU_0D0M-p4sJVAxuTP68kM
-    short-id: '!!str dcfad1cc10d0d15b'
-  server: 80.79.121.156
-  servername: archive-eu-west.livemusic.ac
+    public-key: zEntiD6D81wY__YHPvIw78e09CBIgYkyQ5meIo7c_hg
+    short-id: '!!str 41ae8e266bc3346f'
+  server: 45.86.60.190
+  servername: ee2.japancase.site
   tls: false
   type: vless
-  uuid: 6ab79fec-ca02-447b-b7be-5945f6e6ea8f
-- client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: grpc
-  name: '🇪🇪 Estonia | TG: @HardVpn_robo... #1'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: 4XnNIGFrNW2uKqvNJly-X_J52O_SDOdWwejuGQU_IAs
-    short-id: '!!str 05c0787b9357f4a8'
-  server: ee23.own-homelab.cloud
-  servername: ee23.own-homelab.cloud
-  tls: false
-  type: vless
-  uuid: 0ed9418b-e687-4c2d-8869-7e368c44887e
-- client-fingerprint: safari
-  name: 🌐 Anycast-IP | 🇨🇿 🇪🇪 [*CIDR]
-  network: ws
-  port: 443
-  server: 185.178.208.167
-  servername: trx.tools
-  tls: true
-  type: vless
-  uuid: c2b17066-5386-0001-803b-5e652c0528f9
-  ws-opts:
-    headers:
-      Host: api.14887277.xyz
-    path: '%2Fsession'
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇿 哈萨克斯坦 | vless | 17
-  network: tcp
-  port: 8443
-  server: one.alpheratzz.org
-  servername: api-6b04608f.adhil.uk
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇪🇪
   network: tcp
-  port: 8443
+  port: 11443
   reality-opts:
-    public-key: ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE
-    short-id: '!!str 661766b2bcef440a'
-  server: 185.155.55.12
-  servername: ee-nf.reddotcorp.org
+    public-key: GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE
+    short-id: '!!str 26ca0f0ba115925d'
+  server: 141.0.187.228
+  servername: 141.0.187.4
   tls: false
   type: vless
-  uuid: f18c5f6d-2bac-4a99-8c92-a6e6e7aea9b4
-- client-fingerprint: chrome
+  uuid: c8e40f7d-5d6c-4c96-8151-0582c65b5465
+- client-fingerprint: ''
+  grpc-opts:
+    grpc-service-name: grpc
+  name: 'By #358'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 4XnNIGFrNW2uKqvNJly-X_J52O_SDOdWwejuGQU_IAs
+    short-id: '!!str 05c0787b9357f4a8'
+  server: ee125.own-homelab.cloud
+  servername: ee125.own-homelab.cloud
+  tls: false
+  type: vless
+  uuid: 0ed9418b-e687-4c2d-8869-7e368c44887e
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🔑 009 🇪🇪 Bounty VPN | @vless_b...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: vq0Fi871QaDVmxY7F0XWByt9muX3-16E31XfHWZj9D8
+    short-id: '!!str 28138197d12e8e38'
+  server: 191.217.238.38
+  servername: www.bmw.de
+  tls: false
+  type: vless
+  uuid: 097eae28-f0e7-4b18-bce2-16cf7d9deb05
+  ws-opts:
+    headers:
+      Host: '%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI'
+- client-fingerprint: firefox
   name: 🇪🇪 爱沙尼亚 | vless | 01
+  port: 61374
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: '!!str '
+  server: 31.56.187.160
+  servername: ee.golangwikito.cfd
+  tls: false
+  type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+- client-fingerprint: ''
+  flow: xtls-rprx-vision
+  name: 🇪🇪 爱沙尼亚 | vless | 02
+  network: tcp
+  port: 4443
+  reality-opts:
+    public-key: tAb95Fv96DmlXGJNYWR77EdX3UdUEgQaYzGzkXq5hGo
+  server: 79.182.64.156
+  servername: astrae.qaqulivp.xyz
+  tls: false
+  type: vless
+  uuid: ce43f090-5f37-4fce-a14b-aa2652514d6e
+- client-fingerprint: chrome
+  name: 🇪🇪 爱沙尼亚 | vless | 03
   network: ws
   port: 2083
   server: 141.0.187.228
@@ -186,7 +211,7 @@ proxies:
     path: /vless-ws
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇪🇪 爱沙尼亚 | vless | 08
+  name: 🇪🇪 爱沙尼亚 | vless | 04
   network: tcp
   port: 443
   reality-opts:
@@ -196,23 +221,21 @@ proxies:
   tls: false
   type: vless
   uuid: 4612258c-15e8-4459-a3b6-8b6571699c5f
-- alpn:
-  - http/1.1
-  name: 🇪🇪 爱沙尼亚 | vless | 09
-  network: ws
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇪🇪 爱沙尼亚 | vless | 06
   port: 443
-  server: 5.101.117.253
-  servername: lagoon.gerqix.online
-  tls: true
+  reality-opts:
+    public-key: x9HClr5eRPhMPuBIndkjqFU_0D0M-p4sJVAxuTP68kM
+    short-id: '!!str dcfad1cc10d0d15b'
+  server: 80.79.121.156
+  servername: archive-eu-west.livemusic.ac
+  tls: false
   type: vless
-  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
-  ws-opts:
-    headers:
-      Host: lagoon.gerqix.online
-    path: '%2Fapi%2Fde5%2Fstreamfp=firefox'
+  uuid: 6ab79fec-ca02-447b-b7be-5945f6e6ea8f
 - alterId: 0
   cipher: auto
-  name: 🇪🇪 爱沙尼亚 | vmess | 10
+  name: 🇪🇪 爱沙尼亚 | vmess | 07
   network: ws
   port: '443'
   server: 5.101.122.59
@@ -224,20 +247,47 @@ proxies:
     headers:
       Host: renderer-stream-2-62.mirra.now
     path: /api/v1/gpu-stream/socket
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: 🇪🇪 爱沙尼亚 | vless | 15
-  port: 443
-  server: one.bitstore.casa
-  servername: one.bitstore.casa
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: acc50200-7f21-4f90-9cca-0057efcbf042
 - client-fingerprint: chrome
-  name: 🇪🇪 爱沙尼亚 | vless | 16
+  flow: xtls-rprx-vision
+  name: 🇪🇪 爱沙尼亚 | vless | 08
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE
+    short-id: '!!str 661766b2bcef440a'
+  server: 185.155.55.2
+  servername: ee-nf.reddotcorp.org
+  tls: false
+  type: vless
+  uuid: 5c09e56b-f97f-4360-8f01-eb4d39202095
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇪🇪 爱沙尼亚 | vless | 10
+  port: 8443
+  reality-opts:
+    public-key: ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE
+    short-id: '!!str 661766b2bcef440a'
+  server: 185.155.55.12
+  servername: ee-nf.reddotcorp.org
+  tls: false
+  type: vless
+  uuid: f18c5f6d-2bac-4a99-8c92-a6e6e7aea9b4
+- alpn:
+  - http/1.1
+  name: 🇪🇪 爱沙尼亚 | vless | 11
+  network: ws
+  port: 443
+  server: 5.101.117.253
+  servername: lagoon.gerqix.online
+  tls: false
+  type: vless
+  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+  ws-opts:
+    headers:
+      Host: lagoon.gerqix.online
+    path: '%2Fapi%2Fde5%2Fstreamfp=firefoxsecurity=tls'
+- client-fingerprint: chrome
+  name: 🇪🇪 爱沙尼亚 | vless | 13
   network: xhttp
   port: 8443
   reality-opts:
@@ -251,7 +301,7 @@ proxies:
   ws-opts:
     path: /810011f9c542
 - client-fingerprint: chrome
-  name: 🇪🇪 爱沙尼亚 | vless | 18
+  name: 🇪🇪 爱沙尼亚 | vless | 16
   network: tcp
   port: 443
   reality-opts:
@@ -262,7 +312,7 @@ proxies:
   tls: false
   type: vless
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- name: 🇪🇪 爱沙尼亚 | vless | 19
+- name: 🇪🇪 爱沙尼亚 | vless | 25
   network: xhttp
   port: 34451
   server: ee-2e06d85dc0.shamanapp.online
@@ -275,15 +325,3 @@ proxies:
     headers:
       Host: ee-2e06d85dc0.shamanapp.online
     path: /ShamanXHTTP2026
-- client-fingerprint: ''
-  name: 🇪🇪 爱沙尼亚 | vless | 21
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA
-    short-id: '!!str d27691e9594ce748'
-  server: b555a3t.de17.h1clayd.click
-  servername: b555a3t.de17.h1clayd.click
-  tls: false
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
