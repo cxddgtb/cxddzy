@@ -1,5 +1,5 @@
 proxies:
-- name: '🇧🇾[www.v2nodes.com] vless-BY-1... #3'
+- name: '🇧🇾[www.v2nodes.com] vless-BY-1... #2'
   network: ws
   port: 14430
   server: 178.172.227.228
@@ -10,7 +10,7 @@ proxies:
     headers:
       Host: 178.172.227.228
     path: /vless
-- name: '🇧🇾[www.v2nodes.com] vless-BY-1... #4'
+- name: '🇧🇾[www.v2nodes.com] vless-BY-1... #3'
   network: ws
   port: 14430
   server: 95.128.71.79
@@ -36,7 +36,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: rpc.v2.ObjectService
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
   network: grpc
   port: 443
   server: 188.225.38.82
@@ -67,8 +67,6 @@ proxies:
   tls: true
   type: vless
   uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  ws-opts:
-    path: grpc-ru
 - alterId: 0
   cipher: auto
   name: '俄罗斯 005 #1'
@@ -120,6 +118,7 @@ proxies:
   network: tcp
   port: 22324
   server: 5.188.190.252
+  skip-cert-verify: true
   tls: false
   type: vmess
   uuid: 04621bae-ab36-11ec-b909-0242ac120002
@@ -360,8 +359,6 @@ proxies:
   type: vless
   udp: true
   uuid: 88281d02-b387-4fe3-918e-26ed331e6d08
-  ws-opts:
-    path: '%2Fccxf5snr06b8xxb6'
 - name: '俄罗斯 027 #1'
   network: tcp
   port: 443
@@ -609,8 +606,9 @@ proxies:
   type: vless
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 308
+  name: ES【高速节点：https://vip.a3f.xyz】21
   network: tcp
   port: 443
   reality-opts:
@@ -620,10 +618,12 @@ proxies:
   servername: mcsp.67resserv67.info
   tls: false
   type: vless
+  udp: true
   uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 335
+  name: 🇷🇺 俄罗斯 | vless | 298
   network: raw
   port: 443
   reality-opts:
@@ -633,9 +633,9 @@ proxies:
   tls: false
   type: vless
   uuid: 330d23e4-cdc4-426d-be7a-1e7e307337ad
-- client-fingerprint: edge
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 315
+  name: 🇷🇺 俄罗斯 | vless | 427
   network: tcp
   port: 443
   reality-opts:
@@ -643,7 +643,7 @@ proxies:
     short-id: '!!str 4098a82e9c343413'
   server: plato.ninonakano.info
   servername: plato.ninonakano.info
-  tls: true
+  tls: false
   type: vless
   uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
 - name: 🇷🇺_俄罗斯 (9)
@@ -656,7 +656,7 @@ proxies:
   uuid: 00000000-0000-0001-0000-000000000000
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[OpenRay] 🇺🇸US-581'
+  name: '[OpenRay] 🇺🇸US-598'
   network: tcp
   port: 443
   reality-opts:
@@ -672,7 +672,7 @@ proxies:
     path: '%2F'
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: RU【高速节点：https://vip.a3f.xyz】29
+  name: RU【高速节点：https://vip.a3f.xyz】33
   network: tcp
   port: 443
   reality-opts:
@@ -685,7 +685,7 @@ proxies:
   uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: RU【高速节点：https://vip.a3f.xyz】30
+  name: RU【高速节点：https://vip.a3f.xyz】32
   network: tcp
   port: 443
   reality-opts:
@@ -706,7 +706,7 @@ proxies:
   type: vless
   uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
 - client-fingerprint: ios
-  name: 🇷🇺 俄罗斯 | vless | 215
+  name: 🇷🇺 俄罗斯 | vless | 209
   network: grpc
   port: 443
   server: 147.45.175.81
@@ -722,383 +722,183 @@ proxies:
   type: ss
 - alpn:
   - h2
-  - http/1.1
-  client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: 🇷🇺 Russia [*CIDR]
-  network: tcp
+  client-fingerprint: chrome
+  encryption: none
+  name: '🇷🇺RU_1|3.3MB/s #2'
+  network: xhttp
   port: 443
-  server: rus2.qik-server.uk
-  servername: rus2.qik-server.uk
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
   tls: true
   type: vless
-  uuid: 38de3363-7945-402e-9a9b-6f2f9015a44e
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+  xudp: true
+- grpc-opts:
+    grpc-service-name: grpc-health-check
+  name: 🇦🇪 阿联酋 | trojan | 12
+  network: grpc
+  password: AanARxLoEJexARCmUdenceBWVfXvcdDR
+  port: 2084
+  server: 217.60.19.234
+  sni: login.vk.com
+  type: trojan
 - client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 56
-  network: raw
-  port: 555
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: '!!str db04ce8bdb8900f1'
-  server: 95.163.232.8
-  servername: 1.4.8.8
-  tls: false
-  type: vless
-  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '🇷🇺 #1'
-  port: 443
-  reality-opts:
-    public-key: sYDQC1RUZKqtJau7wrl-i5yAYy613d9e72FRGAwvYUM
-  server: 158.160.228.216
-  servername: ads.x5.ru
-  tls: false
-  type: vless
-  uuid: 04913a93-529d-0208-9ffd-b37948df532b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 265
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA
-    short-id: '!!str '
-  server: 147.45.213.56
-  servername: zkgbzlv5d42.vortenix-data59.cfd
-  tls: false
-  type: vless
-  uuid: 42c83523-9f96-41b2-82d6-2edb71a4ac19
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '🇷🇺 Russia (сервер) | 🇳🇱 The Ne... #1'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
-  server: 104.171.135.229
-  servername: absolute-disaster.org
-  skip-cert-verify: true
-  tls: false
-  type: vless
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    headers:
-      Host: absolute-disaster.org
-- client-fingerprint: chrome
-  name: 🇳🇱 荷兰 | vless | 187
+  name: tg:VLESSFORU
   network: xhttp
   port: 443
-  reality-opts:
-    public-key: nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4
-    short-id: '!!str fb3a5f2d4ca346ed'
-  server: 212.34.128.120
-  servername: podcasts.blog-forme.ru
-  tls: false
-  type: vless
-  uuid: 6da2c981-8c77-4340-bda3-93399b7aea26
-  ws-opts:
-    path: /v2/sync/af2c0c
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: 🇮🇷 Iran [*CIDR] t.me/rjsxrd
-  network: ws
-  port: 443
-  server: 185.178.208.167
-  servername: uwugirl.dev
-  tls: true
-  type: vless
-  uuid: 4eebdec5-08eb-4772-a0e6-35fec4c91cb0
-  ws-opts:
-    headers:
-      Host: speakpro.lol
-    path: '%2Fplayer%2Fcollect%2F9c8514f9552d%2F'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰 | vless | 243
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: '!!str a9c11b06829163c9'
-  server: 87.199.205.28
-  servername: vkvd754.okcdn.ru
-  tls: true
-  type: vless
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-  ws-opts:
-    headers:
-      Host: vkvd754.okcdn.ru
-- client-fingerprint: unsafe
-  name: '[OpenRay] 🇷🇺RU-24'
-  network: ws
-  port: 443
-  server: 31.12.75.64
-  servername: oizs5zecux0s.pouriayy1.workers.dev
-  tls: true
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-15038a30cbef
-  ws-opts:
-    headers:
-      Host: oizs5zecux0s.pouriayy1.workers.dev
-    path: '%2Fstream%2FPANEL_ZEUS%2F15038a30cbef%2Floc-0'
-- name: 🇳🇴 挪威 | vless | 03
-  network: xhttp
-  port: 11443
-  server: n4.steptofsvo.com
-  tls: false
-  type: vless
-  uuid: ab6a5359-0edf-41c3-8dfd-e4b005e80820
-  ws-opts:
-    headers:
-      Host: s3.storage.selcloud.ru
-    path: /my-bucket
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '🇷🇺 #8'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: dsyxDiVtAFRjKOqLdqof2SuygewTO-EWTd34Jk1YYVo
-    short-id: '!!str e9433de76a53573b'
-  server: 131.123.41.223
-  servername: bulgaria.stream-live.ru
-  skip-cert-verify: true
-  tls: false
-  type: vless
-  uuid: 33e8bd3a-26f0-4e57-bc27-e5552a81c880
-- client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 443
-  network: xhttp
-  port: 443
-  server: riverside.elvano.website
-  servername: riverside.elvano.website
-  tls: true
-  type: vless
-  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
-  ws-opts:
-    headers:
-      Host: riverside.elvano.website
-    path: '%2Fapi%2Fde1%2Fsync'
-- client-fingerprint: random
-  name: 'tg:VLESSFORU #1'
-  network: ws
-  port: 443
-  server: ws3.falmero.store
-  servername: paperbirch.merlano.monster
+  server: wildflower.elvano.website
+  servername: wildflower.elvano.website
   tls: true
   type: vless
   uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
   ws-opts:
     headers:
-      Host: paperbirch.merlano.monster
-    path: /api/de1/stream
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰 | vless | 364
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs
-    short-id: '!!str 428ef87fd47a3a32'
-  server: novonl.subv.ru
-  servername: golos.mail.ru
-  tls: false
-  type: vless
-  uuid: 90157e25-cee1-4217-921e-91f300bc1a24
-  ws-opts:
-    headers:
-      Host: /%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 🇨🇾 塞浦路斯 | vless | 35
-  network: tcp
-  port: 9543
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: '!!str 123abcdf'
-  server: vde.b.qaz.it.com
-  servername: storage.yandexcloud.net
-  tls: false
-  type: vless
-  uuid: 920b3cd9-4f82-4669-bbd2-d4a28b9052c6
+      Host: wildflower.elvano.website
+    path: /api/de5/sync
 - client-fingerprint: chrome
-  name: 🇺🇸 美国 | vless | 78
-  network: xhttp
-  port: 443
-  server: 3.219.184.102
-  servername: fortuna.masynbazar.ru
-  tls: true
-  type: vless
-  uuid: a5b1d16b-719b-4bd6-9d7b-fe6d84607da9
-- client-fingerprint: firefox
-  name: 🇸🇨 塞舌尔 | vless | 40
-  network: xhttp
-  port: 443
-  server: 165.231.177.60
-  servername: cab-6b07048f.ferrin.uk
-  tls: true
-  type: vless
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: cas-za
-  name: '🇷🇺 #15'
-  network: grpc
-  port: 8443
-  reality-opts:
-    public-key: _h_4Tmkb2bq5yNs_TkzHm4g_dJTZLeKiNGAN9tuP22Y
-    short-id: '!!str c42a4d4d'
-  server: 212.41.9.190
-  servername: s3.storage.selcloud.ru
-  tls: false
-  type: vless
-  uuid: db57c865-2318-4fd2-8aea-e8ba58ec696d
-- client-fingerprint: chrome
-  name: 🇨🇿 捷克 | vless | 30
+  name: 🇧🇬 保加利亚 | vless | 03
   network: xhttp
   port: 2087
   reality-opts:
     public-key: mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY
     short-id: '!!str 3258252d44113e23'
-  server: trips.blog-forme.ru
-  servername: trips.blog-forme.ru
+  server: 87.120.92.186
+  servername: maps.blog-forme.ru
   tls: false
   type: vless
   uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   ws-opts:
     path: /v2/sync/6e9367
 - alpn:
-  - h3
-  - h2
   - http/1.1
   client-fingerprint: chrome
-  name: 🇩🇪 德国 | vless | 71
-  network: xhttp
-  port: 9443
-  server: 88.216.70.194
-  servername: 145.baklajann.ru
-  tls: true
-  type: vless
-  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
-  ws-opts:
-    headers:
-      Host: 145.baklajann.ru
-    path: '%2F'
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🇷🇺 俄罗斯 | vless | 224
-  network: grpc
+  name: '🇷🇺 #1'
+  network: ws
   port: 443
-  server: 201.51.12.98
-  servername: vps3.nemnogogo.com
+  server: baza221.wba-pn.ru
+  servername: baza221.wba-pn.ru
   skip-cert-verify: false
   tls: true
   type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- client-fingerprint: chrome
-  name: '🇷🇺 #18'
-  network: ws
-  port: 443
-  server: lorettmay.top
-  servername: lorettmay.top
-  tls: true
-  type: vless
-  uuid: 2232d904-8e6a-4202-8240-6efd8aec02e9
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   ws-opts:
-    path: '%2Fblog%2Fposts'
+    path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇷🇺 #20'
+  name: '🇷🇺 Yandex — #51'
+  network: tcp
   port: 443
   reality-opts:
-    public-key: sYDQC1RUZKqtJau7wrl-i5yAYy613d9e72FRGAwvYUM
-  server: 158.160.228.216
+    public-key: FkmYFobwxLMLEktYXywmjthuEYCZggITsxwPNasTKUg
+    short-id: '!!str 7426b0c03ef009dc'
+  server: 51.250.86.102
   servername: ads.x5.ru
   tls: false
   type: vless
-  uuid: 04913a93-529d-0230-9ffd-b37948df532b
-- alpn:
-  - http
-  client-fingerprint: ios
-  name: '🇷🇺 #35'
-  network: ws
-  port: 443
-  server: 193.233.219.98
-  servername: daily-author.ru
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 265ecca2-4733-49de-b2c9-ed7f0e999655
-  ws-opts:
-    headers:
-      Host: vpn-rating.space
-    path: '%2Fapi%2Fvless'
-- client-fingerprint: chrome
+  uuid: c690db76-e866-4bca-b184-4965d29ab086
+- client-fingerprint: random
   grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🇷🇺 俄罗斯 | vless | 202
+    grpc-service-name: grpc-ru
+  name: 🇷🇺 Russia | 10.8 Mbps | @qw1ls...
   network: grpc
   port: 443
-  server: 201.24.116.192
-  servername: vps3.nemnogogo.com
-  skip-cert-verify: false
+  server: xsru1.ddnsfree.com
+  servername: xsru1.ddnsfree.com
   tls: true
   type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- client-fingerprint: ios
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🇺🇸 美国 | vless | 737
-  network: grpc
-  port: 443
-  server: vps2.nemnogogo.com
-  servername: vps2.nemnogogo.com
-  tls: true
-  type: vless
-  uuid: 95f85937-7b95-45c4-8d69-95da6a978569
-- alpn:
-  - http/1.1
-  client-fingerprint: safari
-  name: '🇷🇺 VK — #3'
-  network: ws
-  port: 443
-  server: 185.22.234.129
-  servername: smartcdn.top
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+- client-fingerprint: firefox
+  name: '🇷🇺 #2'
+  network: xhttp
+  port: 8443
+  server: 37.18.15.112
+  servername: earlytrain.net
   tls: true
   type: vless
   uuid: 37af0181-5598-4aad-a040-d926bcb65757
   ws-opts:
-    path: '%2Fuseraction%2Fcollect%2F8a64b355ef0c%2F'
-- client-fingerprint: edge
-  name: 🇳🇱 荷兰 | vless | 96
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: 31_G-lTr8GVS33I-ySfmMOXJ7SzpS48Ela7xXeT9D1Y
-    short-id: '!!str 29f834cf893710f9'
-  server: 94.183.164.119
-  servername: tgnl2.blog-forme.ru
-  tls: false
+    headers:
+      Host: earlytrain.net
+    path: '%2Fapi%2Fv1%2Fupload'
+- client-fingerprint: firefox
+  name: '🇷🇺 Россия #1'
+  network: ws
+  port: 8443
+  server: 193.233.87.133
+  servername: next-a5t.pages.dev
+  tls: true
   type: vless
-  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  uuid: 628c40ed-187c-4dc7-8bec-0611080ea133
   ws-opts:
-    path: /v2/notes/86cf7ba6ede1
-- client-fingerprint: ios
+    headers:
+      Host: next-a5t.pages.dev
+    path: '%2F628c40ed-187c-4dc7-8bec-0611080ea133%3Fed%3D2048'
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 319
+  name: '[OpenRay] 🇷🇺RU-211'
   network: tcp
   port: 443
   reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '!!str 00000000'
-  server: 159.194.229.179
-  servername: static.rutube.ru
+    public-key: IuzAWh6UM62Txrnh_No9y5n6wmZecyR1ki8z5xor-0g
+  server: 147.45.108.45
+  servername: absolute-disaster.org
   tls: false
   type: vless
-  uuid: de541dcc-653b-42a9-9609-ce3646cb81d1
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: absolute-disaster.org
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 🇸🇨 塞舌尔 | vless | 29
+  network: grpc
+  port: 443
+  server: 45.145.56.39
+  servername: de.omgcloud.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇷🇺 #4'
+  network: raw
+  port: 443
+  server: 188.225.24.62
+  servername: img.bokovskay.app
+  tls: true
+  type: vless
+  uuid: c0c949fc-2ed6-4597-b680-a1a3276ebf87
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇳🇱 The Netherlands [*CIDR] #2'
+  network: ws
+  port: 443
+  server: baza221.wba-pn.ru
+  servername: baza221.wba-pn.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  ws-opts:
+    path: '%2F'
+- client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: grpc-ru
+  name: '🇷🇺 #6'
+  network: grpc
+  port: 443
+  server: 147.45.175.81
+  servername: xsru1.ddnsfree.com
+  tls: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
 - client-fingerprint: firefox
   name: 🇷🇺 Russian Federation | 1.1 Mb...
   network: xhttp
@@ -1113,75 +913,261 @@ proxies:
   uuid: ab53f3b6-7962-4bc1-90f6-8420767b22a8
   ws-opts:
     path: '%2Fxhttp'
-- client-fingerprint: safari
-  name: 🇷🇺 Russia (сервер) | 🇷🇺 Russia...
-  network: ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇷🇺 Yandex — #80'
+  network: tcp
   port: 443
-  server: 147.45.175.81
-  servername: xsru2.freeddns.org
+  reality-opts:
+    public-key: FkmYFobwxLMLEktYXywmjthuEYCZggITsxwPNasTKUg
+    short-id: '!!str 3f200574d011010f'
+  server: 51.250.4.119
+  servername: api-maps.yandex.ru
+  tls: false
+  type: vless
+  uuid: 64a3a23c-363a-4bee-9401-f5c42eea5a27
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 'Бесплатный #27'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: gOzBi_a99jyGQyM5tVwDpi7EQ_3eaj-v15mHOTs9xkY
+  server: 13.143.192.200
+  servername: kulek.tech
+  tls: false
+  type: vless
+  uuid: caedb3a1-6395-40b9-a9a8-4b9694eb224a
+- alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: edge
+  name: 🇷🇺 Russia | 🌐 [*CIDR] CDN t.me...
+  network: xhttp
+  port: 2053
+  server: 37.18.14.43
+  servername: flatcrest.net
   tls: true
   type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: 7dd69047-047e-422e-a2ba-ed773c34fd1a
   ws-opts:
     headers:
-      Host: xsru2.freeddns.org
-    path: '%2Fwsru'
-- client-fingerprint: edge
-  name: '🇷🇺 #50'
+      Host: flatcrest.net
+    path: '%2Fapi%2Fv1%2Fupload'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇷🇺 #8'
+  port: 443
+  reality-opts:
+    public-key: sYDQC1RUZKqtJau7wrl-i5yAYy613d9e72FRGAwvYUM
+  server: 158.160.228.216
+  servername: ads.x5.ru
+  tls: false
+  type: vless
+  uuid: 04913a93-529d-0230-9ffd-b37948df532b
+- client-fingerprint: ios
+  name: '🇷🇺 #9'
   network: ws
   port: 443
-  server: baza221.wba-pn.ru
+  server: 5.23.53.44
   servername: baza221.wba-pn.ru
-  skip-cert-verify: false
   tls: true
   type: vless
   uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 228
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: OYVtWnqVgPRCwPtEjE9pWX-iy_fdXtuDn1DfkvsXNB0
+    short-id: '!!str '
+  server: 188.225.82.169
+  servername: s3.lorecloude.ru
+  tls: false
+  type: vless
+  uuid: a251388d-7c66-4830-91b0-01ad156f36ca
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 'tg:VLESSFORU #2'
+  network: xhttp
+  port: 443
+  server: billing.konozura.space
+  servername: billing.konozura.space
+  tls: true
+  type: vless
+  uuid: 68a67906-5b37-4779-a6cc-58a1655f18b4
   ws-opts:
-    path: '%252F'
+    headers:
+      Host: billing.konozura.space
+    path: '%2Fapi%2Fv1%2Finvoice'
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇦🇪 阿联酋 | vless | 05
+  name: 🇳🇱 Netherlands | 22.7 Mbps | @...
+  network: tcp
+  port: 22843
+  reality-opts:
+    public-key: b4IjSqjLCM2MZyRiqv-VBsRB1D7CrRaQCDXaUIfp6mA
+    short-id: '!!str 646903b46c069439'
+  server: 94.183.164.119
+  servername: nl16.blog-forme.ru
+  tls: false
+  type: vless
+  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: 'tg:VLESSFORU #3'
+  network: ws
+  port: 443
+  server: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
+  tls: true
+  type: vless
+  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+  ws-opts:
+    path: /api/de4/stream
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 'tg:VLESSFORU #4'
+  network: xhttp
+  port: 443
+  server: pigment.merlano.monster
+  servername: pigment.merlano.monster
+  tls: true
+  type: vless
+  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
+  ws-opts:
+    headers:
+      Host: pigment.merlano.monster
+    path: '%2Fapi%2Fde2%2Fsync'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 38
   network: tcp
   port: 9543
   reality-opts:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: '!!str 123abcdf'
-  server: 212.192.3.63
+  server: 195.216.169.182
   servername: storage.yandexcloud.net
   tls: false
   type: vless
   uuid: 920b3cd9-4f82-4669-bbd2-d4a28b9052c6
-- client-fingerprint: chrome
+- client-fingerprint: edge
   flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰 | vless | 411
+  name: '🇷🇺 #14'
   network: tcp
-  port: 443
+  port: 8443
   reality-opts:
-    public-key: t2mg38oyiICWzWrUjOEpQAyRKJfcdanmr1imcTqT8H8
-    short-id: '!!str '
-  server: nl.whalon.top
-  servername: nl.whalon.top
+    public-key: aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM
+    short-id: '!!str 5bfa1416'
+  server: ragnarok-vpn.ru
+  servername: amd.com
   tls: false
   type: vless
-  uuid: 645da6ec-876b-44c9-8fdc-2d0c4715ffd0
-  ws-opts:
-    headers:
-      Host: ''
-    path: ''
+  uuid: b7df9363-087b-48f7-a4ca-6e988ebf7f35
 - alpn:
   - h2
-  name: '🇷🇺 #27'
-  network: tcp
-  password: loFIxnzejQ
+  client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: glush.de1.v1
+  name: '🇷🇺 #15'
+  network: grpc
   port: 443
-  server: ru-1.krugvpn.me
+  server: almanac.filnex.baby
+  servername: almanac.filnex.baby
+  tls: true
+  type: vless
+  uuid: 80a06811-f74b-4b82-ac99-7e66c2a98e1c
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: RU
+  network: tcp
+  port: 20105
+  server: 168.113.128.70
+  servername: ripelever.net
   skip-cert-verify: false
-  sni: n1.krugvpn.me
-  type: trojan
-- client-fingerprint: edge
+  tls: true
+  type: vless
+  uuid: 9aff658c-1f80-4c82-9213-48ca26996142
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: cas-za
+  name: '🇷🇺 #17'
+  network: grpc
+  port: 8443
+  reality-opts:
+    public-key: _h_4Tmkb2bq5yNs_TkzHm4g_dJTZLeKiNGAN9tuP22Y
+    short-id: '!!str c42a4d4d'
+  server: 212.41.9.190
+  servername: s3.storage.selcloud.ru
+  tls: false
+  type: vless
+  uuid: db57c865-2318-4fd2-8aea-e8ba58ec696d
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: '🇷🇺 #18'
+  port: 34443
+  reality-opts:
+    public-key: NBiCX_Tj3BeMAyG-GbLLKpGjW_qacm3A2Mz5mN8v3Xk
+    short-id: '!!str ab532d3308daa67b'
+  server: 84.23.52.120
+  servername: ru.sparxiecn.com
+  tls: false
+  type: vless
+  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
+- alpn:
+  - http/1.1
+  client-fingerprint: ios
+  name: 'tg:VLESSFORU #5'
+  network: ws
+  port: 443
+  server: spindle.filnex.baby
+  servername: elderglade.elvano.website
+  tls: true
+  type: vless
+  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+  ws-opts:
+    path: /api/de5/stream
+- alpn:
+  - http/1.1
+  client-fingerprint: ios
+  name: '.𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] #5'
+  network: ws
+  port: 443
+  server: ws3.falmero.store
+  servername: canvas.merlano.monster
+  tls: true
+  type: vless
+  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
+  ws-opts:
+    path: '%2Fapi%2Fde1%2Fstream'
+- client-fingerprint: chrome
+  name: 🇨🇿 捷克 | vless | 29
+  network: xhttp
+  port: 2087
+  reality-opts:
+    public-key: mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY
+    short-id: '!!str 3258252d44113e23'
+  server: trips.blog-forme.ru
+  servername: trips.blog-forme.ru
+  tls: false
+  type: vless
+  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  ws-opts:
+    path: '%2Fv2%2Fsync%2F6e9367'
+- client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: mobile.api.Event
-  name: 🇷🇺 俄罗斯 | vless | 364
+  name: 🇷🇺 俄罗斯 | vless | 404
   network: grpc
   port: 443
   server: vps3.nemnogogo.com
@@ -1190,206 +1176,128 @@ proxies:
   tls: true
   type: vless
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '🇷🇺 #30'
+  name: '🇷🇺 #20'
   network: tcp
   port: 443
   reality-opts:
-    public-key: sYDQC1RUZKqtJau7wrl-i5yAYy613d9e72FRGAwvYUM
-  server: 158.160.228.216
-  servername: ads.x5.ru
+    public-key: RDFOZiTfbF3lzMcJGSm9rODFi1ErzlqqADAHQUpU2xs
+    short-id: '!!str d06c37930f65c360'
+  server: 83.141.68.232
+  servername: fieldnote.lalibobi.online
   tls: false
   type: vless
-  uuid: 04913a93-529d-021c-9ffd-b37948df532b
-- client-fingerprint: firefox
-  name: '🇷🇺 Россия #94'
+  uuid: 7d718630-7a1a-4af8-9332-aa0610634e8a
+- name: 🇷🇺 Russia (сервер) | 🇷🇺 Russia...
   network: ws
-  port: 443
-  server: 31.43.179.0
-  servername: worker3.simax49258.workers.dev
-  tls: true
-  type: vless
-  uuid: 5b20b66b-5e7e-4c00-a3b0-ce5de8611c4d
-  ws-opts:
-    path: '%2F6q9UJmS2CckAEFb1%3Fed%3D2560'
-- client-fingerprint: random
-  grpc-opts:
-    grpc-service-name: cas-it
-  name: 🇷🇺 俄罗斯 | vless | 90
-  network: grpc
-  port: 12443
-  reality-opts:
-    public-key: H2OZHvueEdgPOrpYR7KoD6o10l7mak7dvxn0Sdq1MHE
-    short-id: '!!str 10700887'
-  server: 212.41.9.190
-  servername: s3.storage.selcloud.ru
-  tls: false
-  type: vless
-  uuid: db57c865-2318-4fd2-8aea-e8ba58ec696d
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc-ru
-  name: '🇷🇺 #33'
-  network: grpc
   port: 443
   server: 147.45.175.81
-  servername: xsru1.ddnsfree.com
-  tls: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-- client-fingerprint: ios
-  grpc-opts:
-    grpc-service-name: vless-grpc-reality
-  name: 🇷🇺 俄罗斯 | vless | 465
-  network: grpc
-  port: 2096
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: '!!str '
-  server: ss.u2.1kub1.click
-  servername: id.vk.com
-  tls: false
-  type: vless
-  uuid: c28bd116-61d1-44bf-a3e2-589978d247f2
-- alpn:
-  - http/1.1
-  client-fingerprint: ios
-  name: '🇷🇺 #37'
-  network: ws
-  port: 443
-  server: rivulet.filnex.baby
-  servername: rivulet.filnex.baby
-  tls: true
-  type: vless
-  uuid: 80a06811-f74b-4b82-ac99-7e66c2a98e1c
-  ws-opts:
-    headers:
-      Host: rivulet.filnex.baby
-    path: '%2Fapi%2Fde6%2Fstream'
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯 | vless | 214
-  network: xhttp
-  port: 443
-  server: 186.246.8.13
-  servername: wnl.bootless.ru
+  servername: xsru2.freeddns.org
   skip-cert-verify: false
   tls: true
   type: vless
-  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   ws-opts:
     headers:
-      Host: wnl.bootless.ru
-    path: /api/v2/stream
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 234
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: mza5Hn1aolSz65qu-UwvBP3oesxMe25r11o4nxvikF0
-    short-id: '!!str 93ae75024604f796'
-  server: 83.217.201.82
-  servername: skvoz-dpi.com
-  tls: false
-  type: vless
-  uuid: ebd1c0d6-7ff4-4b9f-8692-237517a27a64
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: glush.de4.v1
-  name: 🇷🇺 俄罗斯 | vless | 457
-  network: grpc
-  port: 443
-  server: copperleaf.gerqix.online
-  servername: copperleaf.gerqix.online
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- client-fingerprint: edge
-  name: 🇨🇿 捷克 | vless | 04
+      Host: xsru2.freeddns.org
+    path: wsru
+- client-fingerprint: chrome
+  name: 🇳🇱 荷兰 | vless | 45
   network: xhttp
-  port: 2087
+  port: 24446
   reality-opts:
-    public-key: mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY
-    short-id: '!!str 3258252d44113e23'
-  server: 95.85.232.83
-  servername: trips.blog-forme.ru
+    public-key: 31_G-lTr8GVS33I-ySfmMOXJ7SzpS48Ela7xXeT9D1Y
+    short-id: '!!str 29f834cf893710f9'
+  server: 93.183.127.54
+  servername: tgnl2.blog-forme.ru
   tls: false
   type: vless
   uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   ws-opts:
-    headers:
-      Host: trips.blog-forme.ru
-    path: '%2Fv2%2Fsync%2F6e9367'
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇷🇺 #39'
-  network: ws
+    path: /v2/notes/86cf7ba6ede1
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: 🇷🇺 俄罗斯 | vless | 246
+  network: grpc
   port: 443
-  server: baza221.wba-pn.ru
-  servername: baza221.wba-pn.ru
+  server: 201.51.12.98
+  servername: vps3.nemnogogo.com
   skip-cert-verify: false
   tls: true
   type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  ws-opts:
-    path: '%2F'
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: 🇷🇺 AetrisVPN
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- client-fingerprint: ''
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 76
+  network: tcp
+  port: 2101
+  reality-opts:
+    public-key: 4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U
+    short-id: '!!str af6bd9c40ec3b19b'
+  server: 46.149.68.20
+  servername: ads.x5.ru
+  tls: false
+  type: vless
+  uuid: 4e2534df-7edd-40a7-9da9-9e8eb80cd4e9
+- client-fingerprint: firefox
+  name: '🇷🇺 #25'
   network: xhttp
   port: 443
-  server: windflower.elvano.website
-  servername: paperbirch.merlano.monster
+  server: cdn.oldertown.ru
+  servername: cdn.oldertown.ru
+  skip-cert-verify: false
   tls: true
   type: vless
-  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+  uuid: 29777784-b5ad-4e2a-be7b-335f033ab97c
   ws-opts:
     headers:
-      Host: paperbirch.merlano.monster
-    path: '%2Fapi%2Fde3%2Fpreview%2F'
+      Host: cdn.oldertown.ru
+    path: '%2Fapi%2Fv4%2Fmedia%2Fsession%2Fpoll'
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 🇷🇺 Russia [*CIDR]
+  network: raw
+  port: 443
+  server: rus2.qik-server.uk
+  servername: rus2.qik-server.uk
+  tls: true
+  type: vless
+  uuid: 38de3363-7945-402e-9a9b-6f2f9015a44e
 - alpn:
   - h2
   - http/1.1
-  client-fingerprint: random
-  name: 'tg:VLESSFORU #4'
-  network: xhttp
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: '🇷🇺 Russia [*CIDR] #1'
   port: 443
-  server: seedling.elvano.website
-  servername: seedling.elvano.website
+  server: 185.76.241.84
+  servername: rus2.qik-server.uk
   tls: true
   type: vless
-  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+  uuid: 38de3363-7945-402e-9a9b-6f2f9015a44e
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇷🇺 Russian Federation | 12.3 M...
+  network: xhttp
+  port: 443
+  server: pigment.merlano.monster
+  servername: fieldmark.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   ws-opts:
     headers:
-      Host: seedling.elvano.website
-    path: '%2Fapi%2Fde4%2Fsync'
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: cas-kz
-  name: 🇷🇺 俄罗斯 | vless | 38
-  network: grpc
-  port: 2093
-  reality-opts:
-    public-key: QbKQ1yte4_2YD425jzcAy4Ibvj0BYfqKJ54k9WMSRFs
-    short-id: '!!str 5284fea4'
-  server: 212.41.9.190
-  servername: s3.storage.selcloud.ru
-  tls: false
-  type: vless
-  uuid: db57c865-2318-4fd2-8aea-e8ba58ec696d
+      Host: pigment.merlano.monster
+    path: '%2Fapi%2Fde2%2Fsync'
 - alpn:
   - channel@VPNine1-channel@VPNine1-channel@VPNine1-channel@VPNine1-channel@VPNine1-channel@VPNine1-channel@VPNine1-channel@VPNine1╨⌐╥û
   client-fingerprint: chrome
   flow: ''
-  name: '🇷🇺 #43'
+  name: '🇷🇺 #29'
   network: tcp
   port: 443
   reality-opts:
@@ -1400,87 +1308,142 @@ proxies:
   tls: false
   type: vless
   uuid: a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a
-- client-fingerprint: chrome
-  name: '[OpenRay] 🇷🇺RU-177'
+- name: 俄罗斯联邦_110712016
   network: ws
   port: 443
-  server: 185.178.208.167
-  servername: api.14887277.xyz
+  server: 31.12.75.64
+  servername: oizs5zecux0s.pouriayy1.workers.dev
   tls: true
   type: vless
-  uuid: b525921f-1902-0001-9b18-34aa847f5b57
+  uuid: 50414e45-4c5f-5a45-5553-15038a30cbef
   ws-opts:
     headers:
-      Host: api.14887277.xyz
-    path: '%2Fsession'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇮🇪 爱尔兰 | vless | 07
-  network: tcp
+      Host: oizs5zecux0s.pouriayy1.workers.dev
+    path: /stream/PANEL_ZEUS/15038a30cbef/loc-0fp=unsafe
+- client-fingerprint: edge
+  name: 🇳🇱 荷兰 | vless | 137
+  network: xhttp
   port: 443
   reality-opts:
-    public-key: VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA
-    short-id: '!!str caee11cf164c6e6a'
-  server: 83.141.70.102
-  servername: ru1.cloudgran.net
+    public-key: 31_G-lTr8GVS33I-ySfmMOXJ7SzpS48Ela7xXeT9D1Y
+    short-id: '!!str 29f834cf893710f9'
+  server: 94.183.164.119
+  servername: tgnl2.blog-forme.ru
   tls: false
   type: vless
-  uuid: b247d9fc-188a-4d45-86e4-8bc76b5e732b
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 248
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: obFanw7jqCcrXOlFqJhdOUsduntz_7jte8A11f3MSmQ
-    short-id: '!!str 6d0092600a52a7c9'
-  server: 45.139.27.125
-  servername: ru1.hat.onl
-  tls: false
-  type: vless
-  uuid: 7592ca5c-b352-4562-8856-a9c936a3331b
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇬🇧 英国 | vless | 77
-  network: tcp
-  port: 10444
-  reality-opts:
-    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
-    short-id: '!!str 8debcf36f1cc69ff'
-  server: 138.124.125.193
-  servername: ads.x5.ru
-  tls: false
-  type: vless
-  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
+  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   ws-opts:
-    headers:
-      Host: ads.x5.ru
-    path: '%2F'
-- client-fingerprint: random
-  grpc-opts:
-    grpc-service-name: glush.de1.v1
-  name: 🇷🇺 俄罗斯 | vless | 468
-  network: grpc
+    path: /v2/notes/86cf7ba6ede1
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 281
+  network: tcp
   port: 443
-  server: almanac.filnex.baby
-  servername: morningfen.merlano.monster
+  reality-opts:
+    public-key: GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8
+    short-id: '!!str '
+  server: 201.51.11.65
+  servername: absolute-disaster.org
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: '🇷🇺 #32'
+  network: raw
+  port: 8041
+  reality-opts:
+    public-key: Baw0p0V-IvayLDAnGY8ePRl4O0aPbcJBaZq-KZe6uTw
+    short-id: '!!str bf646c94569662cc'
+  server: 87.242.95.93
+  servername: 360.yandex.ru
+  tls: false
+  type: vless
+  uuid: fb7b7dfb-b626-4c27-a26b-59c1302d9249
+- alpn:
+  - h2
+  flow: ''
+  name: 🌐 Anycast-IP | 🇺🇸 | [BL]
+  network: xhttp
+  port: 443
+  server: 188.114.98.0
+  servername: fortuna.masynbazar.ru
   tls: true
   type: vless
-  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
-- name: 🇧🇾 白俄罗斯 | vless | 02
-  network: ws
-  port: 14430
-  server: 178.172.227.124
-  tls: false
-  type: vless
-  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
+  uuid: a5b1d16b-719b-4bd6-9d7b-fe6d84607da9
   ws-opts:
     headers:
-      Host: 178.172.227.124
-    path: '%2Fvless'
+      Host: fortuna.masynbazar.ru
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 🇳🇱 荷兰 | vless | 134
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 31_G-lTr8GVS33I-ySfmMOXJ7SzpS48Ela7xXeT9D1Y
+    short-id: '!!str 29f834cf893710f9'
+  server: 94.183.164.119
+  servername: tgnl2.blog-forme.ru
+  tls: false
+  type: vless
+  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇷🇺 #45'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
+    short-id: '!!str 00000000'
+  server: 159.194.229.179
+  servername: static.rutube.ru
+  tls: false
+  type: vless
+  uuid: de541dcc-653b-42a9-9609-ce3646cb81d1
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇧🇾 白俄罗斯 | vless | 08
+  name: '🇷🇺 #38'
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI
+    short-id: '!!str 10e8df4315515493'
+  server: direct.newsportal.click
+  servername: max.ru
+  tls: false
+  type: vless
+  uuid: 554c6aaa-2265-4fe4-be51-f2d3b32b4250
+- flow: xtls-rprx-vision
+  name: '🇷🇺 #40'
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: wtQ7nhRvDdIS64TTzPAu6ilX18o_hE44h-zZRVWQPmg
+    short-id: '!!str 60dd086656ec1388'
+  server: 193.26.115.75
+  servername: rdpbh.serv-vless.ru
+  tls: false
+  type: vless
+  uuid: aec51c1d-4f3c-480f-82a7-34daad8361b5
+- client-fingerprint: firefox
+  name: 'tg:VLESSFORU #7'
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: ht-_OKQJiOaZ61qZNLAj7ZmNgDrqM4g64Q-BVssJCQ0
+    short-id: '!!str 4560540ea7479206'
+  server: player6.cdnguard.org
+  servername: player6.cdnguard.org
+  tls: false
+  type: vless
+  uuid: 6f9a6cb2-be3b-49dd-9710-82e533c142d8
+  ws-opts:
+    headers:
+      Host: player6.cdnguard.org
+    path: '%2Fx'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇧🇾 白俄罗斯 | vless | 11
   network: tcp
   port: 10444
   reality-opts:
@@ -1491,22 +1454,30 @@ proxies:
   tls: false
   type: vless
   uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
+- client-fingerprint: chrome
+  name: 🇷🇺 俄罗斯 | vless | 01
+  port: 443
+  server: 45.67.215.204
+  servername: mama1472.baklajann.ru
+  tls: true
+  type: vless
+  uuid: 5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c
 - alpn:
   - h3
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯 | vless | 01
+  name: 🇷🇺 俄罗斯 | vless | 03
   port: 443
-  server: 45.67.215.111
-  servername: mama1455.baklajann.ru
+  server: 45.67.215.59
+  servername: mama147.baklajann.ru
   tls: true
   type: vless
-  uuid: 2b7a122f-f6ff-4860-a919-7bf51be03c02
+  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯 | vless | 03
+  name: 🇷🇺 俄罗斯 | vless | 04
   network: ws
   port: 2087
   server: 45.67.215.159
@@ -1518,16 +1489,46 @@ proxies:
     headers:
       Host: probabblynot.fazelextremeisreal.com
     path: /@probabblynot
-- client-fingerprint: chrome
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
   name: 🇷🇺 俄罗斯 | vless | 05
   port: 443
-  server: 45.67.215.204
-  servername: mama1472.baklajann.ru
+  server: 45.67.215.111
+  servername: mama1455.baklajann.ru
   tls: true
   type: vless
-  uuid: 5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c
+  uuid: 2b7a122f-f6ff-4860-a919-7bf51be03c02
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 俄罗斯 | vmess | 08
+  network: ws
+  port: '443'
+  server: 147.45.125.231
+  servername: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 09
+  port: 443
+  reality-opts:
+    public-key: YNGotlyAx3ELUmi4lxOUjiEDmibqf1pPUTE9o3YYT2Y
+    short-id: '!!str '
+  server: 5.181.171.10
+  servername: speed.cloudflare.com
+  tls: false
+  type: vless
+  uuid: 49ed01ad-3bb4-204f-b0ff-a58f658fd618
 - flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 08
+  name: 🇷🇺 俄罗斯 | vless | 10
   network: tcp
   port: 443
   reality-opts:
@@ -1537,128 +1538,11 @@ proxies:
   tls: false
   type: vless
   uuid: a87bf8a2-17a4-3054-b51e-876b5f1d0f24
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: cas-us
-  name: 🇷🇺 俄罗斯 | vless | 11
-  network: grpc
-  port: 14443
-  reality-opts:
-    public-key: rVt9_jYmjD8R-DjRQrX7uRPJ2803fRXf9quNOqfxJQM
-    short-id: '!!str 55a57f74'
-  server: 212.41.8.76
-  servername: s3.storage.selcloud.ru
-  tls: false
-  type: vless
-  uuid: a628c583-24a8-4ce5-98ad-c6458abf1cc4
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 21
-  port: 7443
-  reality-opts:
-    public-key: Q1Fjb64H0fakerSZHytJ7WQkuKeMs13l9kQJ0nywoFo
-    short-id: '!!str '
-  server: 195.209.211.63
-  servername: www.acer.com
-  tls: false
-  type: vless
-  uuid: 917a186b-ffa1-4af4-a473-1a8d95f2e37c
-- client-fingerprint: android
-  name: 🇷🇺 俄罗斯 | vless | 22
-  port: 8008
-  server: 5.53.124.191
-  tls: false
-  type: vless
-  uuid: b48e1596-e835-4547-bdae-31daadf9ea17
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 25
-  port: 9443
-  reality-opts:
-    public-key: J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs
-    short-id: '!!str a20d3ed244c76426'
-  server: 178.72.141.108
-  servername: rumost.overload.ovh
-  tls: false
-  type: vless
-  uuid: 68d73aae-ed88-4546-becf-32c2104ca77f
+  ws-opts:
+    headers:
+      Host: /?BIA_TELEGRAM@leviconfigs_leviconfigs
 - client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: cas-gb
-  name: 🇷🇺 俄罗斯 | vless | 28
-  network: grpc
-  port: 2089
-  reality-opts:
-    public-key: y2gMlmdCUGqkF8lh5AaQzmOs7BhaWkOgjqfzea5oxD0
-    short-id: '!!str 668d298a'
-  server: 212.41.9.190
-  servername: s3.storage.selcloud.ru
-  tls: false
-  type: vless
-  uuid: db57c865-2318-4fd2-8aea-e8ba58ec696d
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 30
-  network: tcp
-  port: 2058
-  reality-opts:
-    public-key: lJBsn9ndieTIUBzXkJUhf6O0OE8pm29_z1fUtARwL0s
-    short-id: '!!str 937255313d6ce673'
-  server: 62.109.17.78
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: 4ad9f982-b56a-444a-9684-35ce51307a36
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 39
-  port: 10445
-  reality-opts:
-    public-key: yY1fkI_LuyCUjEiJcdltWRSegNPQVEGe8RT_1-e-8kI
-    short-id: '!!str 55f184e2a4067714'
-  server: 31.76.230.158
-  servername: mosdownloand.song69.fun
-  tls: false
-  type: vless
-  uuid: 0806e6e2-e01d-482c-b530-be3b57d486d4
-- client-fingerprint: ''
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 40
-  network: tcp
-  port: 2101
-  reality-opts:
-    public-key: 4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U
-    short-id: '!!str af6bd9c40ec3b19b'
-  server: 46.149.68.20
-  servername: ads.x5.ru
-  tls: false
-  type: vless
-  uuid: 4e2534df-7edd-40a7-9da9-9e8eb80cd4e9
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 42
-  port: 8446
-  reality-opts:
-    public-key: yY1fkI_LuyCUjEiJcdltWRSegNPQVEGe8RT_1-e-8kI
-    short-id: '!!str 55f184e2a4067714'
-  server: 31.76.230.158
-  servername: mosdownloand.song69.fun
-  tls: false
-  type: vless
-  uuid: 0806e6e2-e01d-482c-b530-be3b57d486d4
-- name: 🇷🇺 俄罗斯 | vless | 47
-  network: tcp
-  port: 5269
-  reality-opts:
-    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
-    short-id: '!!str 9473acb8aaf08627'
-  server: 82.202.182.12
-  servername: max.ru
-  tls: false
-  type: vless
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-- client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯 | vless | 49
+  name: 🇷🇺 俄罗斯 | vless | 12
   network: tcp
   port: 5269
   reality-opts:
@@ -1669,61 +1553,43 @@ proxies:
   tls: false
   type: vless
   uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-- flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 50
+- client-fingerprint: android
+  name: 🇷🇺 俄罗斯 | vless | 15
+  port: 8008
+  server: 5.53.124.191
+  tls: false
+  type: vless
+  uuid: b48e1596-e835-4547-bdae-31daadf9ea17
+- name: 🇷🇺 俄罗斯 | vless | 16
   network: tcp
-  port: 9467
+  port: 5269
   reality-opts:
-    public-key: Qr3DaIQGAtUDR-v4FI0Nltdw43LeXgaXXGGZZk6sP2E
-  server: 152.234.239.170
-  servername: mosdownloand.song69.fun
+    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
+    short-id: '!!str 9473acb8aaf08627'
+  server: 82.202.182.12
+  servername: max.ru
   tls: false
   type: vless
-  uuid: ff13a272-dd8f-4f4c-89e0-6bfdf25c10a7
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 51
-  port: 43000
-  reality-opts:
-    public-key: CG0mVPuvPcfZjplA21zehlqoDpGHihJBK8K_u1zfhgQ
-    short-id: '!!str ee4ea980'
-  server: 45.91.54.162
-  servername: 45.91.54.162
-  tls: false
-  type: vless
-  uuid: 4a923161-156f-4914-8cac-762fb2433bfb
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
 - client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: '%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch'
-  name: 🇷🇺 俄罗斯 | vless | 52
+    grpc-service-name: Gun
+  name: 🇷🇺 俄罗斯 | vless | 17
   network: grpc
-  port: 11443
+  port: 476
   reality-opts:
-    public-key: Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4
-    short-id: '!!str 1a90ff47cb2e6d08'
-  server: 90.156.217.101
-  servername: nexyonn.com
+    public-key: qdFp61gsrks_oFbec22s3R9iKdVWsXhnM4XyNLWWiVo
+    short-id: '!!str 78abd3e44bdc11c7'
+  server: 37.9.4.77
+  servername: max.ru
   tls: false
   type: vless
-  uuid: 7bc67c7c-38e6-460f-8a50-bde4cf87cc96
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 55
-  network: tcp
-  port: 2058
-  reality-opts:
-    public-key: lJBsn9ndieTIUBzXkJUhf6O0OE8pm29_z1fUtARwL0s
-    short-id: '!!str 937255313d6ce673'
-  server: 188.120.242.196
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: 4ad9f982-b56a-444a-9684-35ce51307a36
+  uuid: ff655ea0-edf3-4acf-a09b-676b752530a0
 - client-fingerprint: firefox
   flow: ''
   grpc-opts:
     grpc-service-name: xyz
-  name: 🇷🇺 俄罗斯 | vless | 61
+  name: 🇷🇺 俄罗斯 | vless | 22
   network: grpc
   port: 448
   reality-opts:
@@ -1736,7 +1602,154 @@ proxies:
   uuid: ea177896-3d0f-46ff-a4b9-d73f21eda945
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 62
+  name: 🇷🇺 俄罗斯 | vless | 24
+  port: 52006
+  server: 136.234.10.229
+  servername: uo.budbest.beer
+  tls: true
+  type: vless
+  uuid: c95e5004-5e09-2710-8f97-1175e96edb3c
+- client-fingerprint: random
+  grpc-opts:
+    grpc-service-name: cas-it
+  name: 🇷🇺 俄罗斯 | vless | 25
+  network: grpc
+  port: 12443
+  reality-opts:
+    public-key: H2OZHvueEdgPOrpYR7KoD6o10l7mak7dvxn0Sdq1MHE
+    short-id: '!!str 10700887'
+  server: 212.41.9.190
+  servername: s3.storage.selcloud.ru
+  tls: false
+  type: vless
+  uuid: db57c865-2318-4fd2-8aea-e8ba58ec696d
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 27
+  port: 58891
+  reality-opts:
+    public-key: QNYgVfokw3y7tbFtEwyK7JD65tHaBvIwcH0dDTKR8AU
+    short-id: '!!str a4f91c7e2b8d6035'
+  server: 185.147.26.139
+  servername: payment-widget.plus.kinopoisk.ru
+  tls: false
+  type: vless
+  uuid: 108e6aaf-0b27-4460-9c76-db9d7139ab17
+- client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 28
+  port: 22449
+  reality-opts:
+    public-key: EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8
+    short-id: '!!str 1ed136481e0ede74'
+  server: 185.229.9.158
+  servername: eu28.cdn77.icu
+  tls: false
+  type: vless
+  uuid: 7b44c8d1-301b-4936-a234-a4d2b798c3a5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 31
+  port: 10444
+  reality-opts:
+    public-key: yY1fkI_LuyCUjEiJcdltWRSegNPQVEGe8RT_1-e-8kI
+    short-id: '!!str 55f184e2a4067714'
+  server: 31.76.230.158
+  servername: mosdownloand.song69.fun
+  tls: false
+  type: vless
+  uuid: 0806e6e2-e01d-482c-b530-be3b57d486d4
+- flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 32
+  network: tcp
+  port: 9467
+  reality-opts:
+    public-key: Qr3DaIQGAtUDR-v4FI0Nltdw43LeXgaXXGGZZk6sP2E
+  server: 152.234.239.170
+  servername: mosdownloand.song69.fun
+  tls: false
+  type: vless
+  uuid: ff13a272-dd8f-4f4c-89e0-6bfdf25c10a7
+- client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 37
+  port: 5443
+  reality-opts:
+    public-key: uR0Y9XXnLCHMDvBV99JPvY1l-ftxzjZ8iRLc04SKyw4
+    short-id: '!!str 0123456789abcdef'
+  server: 185.86.147.80
+  servername: keshyou.mcufa.pro
+  tls: false
+  type: vless
+  uuid: 639b131f-d0f3-460c-aa17-423047f8a5df
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 38
+  network: tcp
+  port: 2058
+  reality-opts:
+    public-key: lJBsn9ndieTIUBzXkJUhf6O0OE8pm29_z1fUtARwL0s
+    short-id: '!!str 937255313d6ce673'
+  server: 188.120.242.196
+  servername: www.cloudflare.com
+  tls: false
+  type: vless
+  uuid: 4ad9f982-b56a-444a-9684-35ce51307a36
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: cas-gb
+  name: 🇷🇺 俄罗斯 | vless | 39
+  network: grpc
+  port: 2089
+  reality-opts:
+    public-key: y2gMlmdCUGqkF8lh5AaQzmOs7BhaWkOgjqfzea5oxD0
+    short-id: '!!str 668d298a'
+  server: 212.41.9.190
+  servername: s3.storage.selcloud.ru
+  tls: false
+  type: vless
+  uuid: db57c865-2318-4fd2-8aea-e8ba58ec696d
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: cas-kz
+  name: 🇷🇺 俄罗斯 | vless | 42
+  network: grpc
+  port: 2093
+  reality-opts:
+    public-key: QbKQ1yte4_2YD425jzcAy4Ibvj0BYfqKJ54k9WMSRFs
+    short-id: '!!str 5284fea4'
+  server: 212.41.9.190
+  servername: s3.storage.selcloud.ru
+  tls: false
+  type: vless
+  uuid: db57c865-2318-4fd2-8aea-e8ba58ec696d
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: cas-us
+  name: 🇷🇺 俄罗斯 | vless | 46
+  network: grpc
+  port: 14443
+  reality-opts:
+    public-key: rVt9_jYmjD8R-DjRQrX7uRPJ2803fRXf9quNOqfxJQM
+    short-id: '!!str 55a57f74'
+  server: 212.41.8.76
+  servername: s3.storage.selcloud.ru
+  tls: false
+  type: vless
+  uuid: a628c583-24a8-4ce5-98ad-c6458abf1cc4
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 48
+  port: 43000
+  reality-opts:
+    public-key: CG0mVPuvPcfZjplA21zehlqoDpGHihJBK8K_u1zfhgQ
+    short-id: '!!str ee4ea980'
+  server: 45.91.54.162
+  servername: 45.91.54.162
+  tls: false
+  type: vless
+  uuid: 4a923161-156f-4914-8cac-762fb2433bfb
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 54
   port: 9449
   reality-opts:
     public-key: VB9m1gQWzJWBXa49PMVGKkI94KN0XRCpC1BSpQP7yzk
@@ -1746,16 +1759,82 @@ proxies:
   tls: false
   type: vless
   uuid: 96c760c3-6949-4a00-b603-16173b9b1a66
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 57
+  port: 2058
+  reality-opts:
+    public-key: lJBsn9ndieTIUBzXkJUhf6O0OE8pm29_z1fUtARwL0s
+    short-id: '!!str 937255313d6ce673'
+  server: 82.146.42.160
+  servername: www.cloudflare.com
+  tls: false
+  type: vless
+  uuid: 4ad9f982-b56a-444a-9684-35ce51307a36
 - client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 66
-  port: 8437
-  server: 171.22.138.6
-  servername: 171-22-138-6.sslip.io
+  grpc-opts:
+    grpc-service-name: Gun
+  name: 🇷🇺 俄罗斯 | vless | 59
+  network: grpc
+  port: 475
+  reality-opts:
+    public-key: idGtlt1g5Al8-H1gsVHZ09a1U0csY2f8uLFvqnCagTs
+    short-id: '!!str 4f8c58976c6f3d10'
+  server: 37.9.4.77
+  servername: x5media.ru
+  tls: false
+  type: vless
+  uuid: ff655ea0-edf3-4acf-a09b-676b752530a0
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 62
+  port: 3443
+  reality-opts:
+    public-key: xRukBdpLBrpjscF9MQHksxhY5VsD-8w_LiR-8dW733c
+    short-id: '!!str ba6c54703a6b7626'
+  server: 91.185.83.91
+  servername: max.ru
+  tls: false
+  type: vless
+  uuid: 49b42507-8781-46a4-8fcc-0b404690c85d
+- alpn:
+  - h2
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 68
+  network: ws
+  port: 28448
+  server: 84.23.52.120
+  servername: pl.sparxiecn.com
+  tls: false
+  type: vless
+  uuid: 4d8132cb-f4e3-428c-91ff-2b4f7a868551
+  ws-opts:
+    path: /loveliveflow=fp=chromesecurity=tls
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: '%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch'
+  name: 🇷🇺 俄罗斯 | vless | 74
+  network: grpc
+  port: 11443
+  reality-opts:
+    public-key: Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4
+    short-id: '!!str 1a90ff47cb2e6d08'
+  server: 185.86.145.204
+  servername: nexyonn.com
+  tls: false
+  type: vless
+  uuid: 7bc67c7c-38e6-460f-8a50-bde4cf87cc96
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 75
+  port: 8502
+  server: 188.130.233.147
+  servername: nehume.karzino-connected.com
   tls: true
   type: vless
-  uuid: fb721937-6284-00ca-9cbd-c3ba2cb66b4a
+  uuid: 5123707d-718a-4a4e-8df2-700eaba75bf4
 - client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯 | vless | 71
+  name: 🇷🇺 俄罗斯 | vless | 77
   network: xhttp
   port: 10455
   reality-opts:
@@ -1768,33 +1847,32 @@ proxies:
   uuid: e3c3b722-1264-4cdc-a97c-b0a1bb73cd67
   ws-opts:
     path: /
-- client-fingerprint: chrome
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 73
-  network: tcp
-  port: 2058
+  name: 🇷🇺 俄罗斯 | vless | 81
+  port: 7443
   reality-opts:
-    public-key: lJBsn9ndieTIUBzXkJUhf6O0OE8pm29_z1fUtARwL0s
-    short-id: '!!str 937255313d6ce673'
-  server: 109.172.114.57
-  servername: www.cloudflare.com
+    public-key: Q1Fjb64H0fakerSZHytJ7WQkuKeMs13l9kQJ0nywoFo
+    short-id: '!!str '
+  server: 195.209.211.63
+  servername: www.acer.com
   tls: false
   type: vless
-  uuid: 4ad9f982-b56a-444a-9684-35ce51307a36
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 76
-  port: 8508
-  server: 188.130.233.147
-  servername: nehume.karzino-connected.com
-  tls: true
-  type: vless
-  uuid: 94b2ac26-15c6-4d2b-8529-a8d3e89f50db
+  uuid: 917a186b-ffa1-4af4-a473-1a8d95f2e37c
 - client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 83
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 82
+  port: 25566
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: '!!str 43dcff53849b81e6'
+  server: 72.56.243.30
+  servername: kookas.fi
+  tls: false
+  type: vless
+  uuid: ab1cd3b1-db08-4088-9a1a-c4de97a62789
+- client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 86
   port: 22449
   reality-opts:
     public-key: EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8
@@ -1806,8 +1884,139 @@ proxies:
   uuid: 7b44c8d1-301b-4936-a234-a4d2b798c3a5
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 85
+  name: 🇷🇺 俄罗斯 | vless | 87
+  port: 43000
+  reality-opts:
+    public-key: CG0mVPuvPcfZjplA21zehlqoDpGHihJBK8K_u1zfhgQ
+    short-id: '!!str ee4ea980'
+  server: 84.252.100.33
+  servername: 84.252.100.33
+  tls: false
+  type: vless
+  uuid: 4a923161-156f-4914-8cac-762fb2433bfb
+- client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 88
+  port: 8437
+  server: 171.22.138.6
+  servername: 171-22-138-6.sslip.io
+  tls: true
+  type: vless
+  uuid: fb721937-6284-00ca-9cbd-c3ba2cb66b4a
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇩🇪 德国 | DEU #2'
+  port: 25566
+  server: 37.252.23.227
+  servername: kookas.fi
+  tls: true
+  type: vless
+  uuid: 0bbc360d-0fb5-431d-9fc1-98184ebba8c1
+- client-fingerprint: ios
+  flow: xtls-rprx-vision-udp443-udp443
+  name: 🇷🇺 俄罗斯 | vless | 92
+  port: 2082
+  reality-opts:
+    public-key: HxIEwKgVSpjE6w4ad32tZ_wSD3wi1Du-AUplDBwkoTg
+    short-id: '!!str 08e1c3640e92c931'
+  server: 89.169.0.142
+  servername: assets99.spielinsel.party
+  tls: false
+  type: vless
+  uuid: 5ce50e24-73ab-4bae-bec7-7eab645acc15
+- client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 93
+  port: 555
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: '!!str db04ce8bdb8900f1'
+  server: 95.163.232.8
+  servername: 1.4.8.8
+  tls: false
+  type: vless
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 96
   port: 9447
+  reality-opts:
+    public-key: -P8DgKISSG4jnLuj6ihZDqZs1_zt-juBrhVhTylHiAo
+    short-id: '!!str '
+  server: 185.86.147.80
+  servername: keshyou.mcufa.pro
+  tls: false
+  type: vless
+  uuid: 639b131f-d0f3-460c-aa17-423047f8a5df
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: '%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch'
+  name: 🇷🇺 俄罗斯 | vless | 97
+  network: grpc
+  port: 11443
+  reality-opts:
+    public-key: Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4
+    short-id: '!!str 1a90ff47cb2e6d08'
+  server: 90.156.217.101
+  servername: nexyonn.com
+  tls: false
+  type: vless
+  uuid: 7bc67c7c-38e6-460f-8a50-bde4cf87cc96
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 98
+  port: 8508
+  server: 188.130.139.67
+  servername: sebocu.karzino-connected.com
+  tls: true
+  type: vless
+  uuid: ba3b6f78-9c51-434c-87c8-a51c587ce428
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 99
+  port: 10445
+  reality-opts:
+    public-key: yY1fkI_LuyCUjEiJcdltWRSegNPQVEGe8RT_1-e-8kI
+    short-id: '!!str 55f184e2a4067714'
+  server: 31.76.230.158
+  servername: mosdownloand.song69.fun
+  tls: false
+  type: vless
+  uuid: 0806e6e2-e01d-482c-b530-be3b57d486d4
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 100
+  port: 43000
+  reality-opts:
+    public-key: CG0mVPuvPcfZjplA21zehlqoDpGHihJBK8K_u1zfhgQ
+    short-id: '!!str ee4ea980'
+  server: 144.48.11.146
+  servername: 144.48.11.146
+  tls: false
+  type: vless
+  uuid: 4a923161-156f-4914-8cac-762fb2433bfb
+- flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 101
+  port: 8503
+  server: 188.130.233.143
+  servername: kucopa.karzino-connected.com
+  tls: true
+  type: vless
+  uuid: 94b2ac26-15c6-4d2b-8529-a8d3e89f50db
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 102
+  port: 8508
+  server: 188.130.233.147
+  servername: nehume.karzino-connected.com
+  tls: true
+  type: vless
+  uuid: 94b2ac26-15c6-4d2b-8529-a8d3e89f50db
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 103
+  port: 9441
   reality-opts:
     public-key: -P8DgKISSG4jnLuj6ihZDqZs1_zt-juBrhVhTylHiAo
     short-id: '!!str '
@@ -1818,121 +2027,84 @@ proxies:
   uuid: 639b131f-d0f3-460c-aa17-423047f8a5df
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 86
-  port: 10447
+  name: 🇷🇺 俄罗斯 | vless | 107
+  network: tcp
+  port: 2058
   reality-opts:
-    public-key: yY1fkI_LuyCUjEiJcdltWRSegNPQVEGe8RT_1-e-8kI
-    short-id: '!!str 55f184e2a4067714'
-  server: 31.76.230.158
-  servername: mosdownloand.song69.fun
+    public-key: lJBsn9ndieTIUBzXkJUhf6O0OE8pm29_z1fUtARwL0s
+    short-id: '!!str 937255313d6ce673'
+  server: 109.172.114.57
+  servername: www.cloudflare.com
   tls: false
   type: vless
-  uuid: 0806e6e2-e01d-482c-b530-be3b57d486d4
-- flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 88
-  port: 8503
-  server: 188.130.233.143
-  servername: kucopa.karzino-connected.com
-  tls: true
-  type: vless
-  uuid: 94b2ac26-15c6-4d2b-8529-a8d3e89f50db
+  uuid: 4ad9f982-b56a-444a-9684-35ce51307a36
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 94
-  port: 8502
-  server: 188.130.233.147
-  servername: nehume.karzino-connected.com
+  name: 🇷🇺 俄罗斯 | vless | 108
+  port: 24443
+  server: 5.59.206.255
+  servername: de.chick-team.ru
   tls: true
   type: vless
-  uuid: 5123707d-718a-4a4e-8df2-700eaba75bf4
-- alpn:
-  - h2
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 95
+  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
+- name: 🇷🇺 俄罗斯 | vless | 109
   network: ws
-  port: 28448
-  server: 84.23.52.120
-  servername: pl.sparxiecn.com
+  port: 8454
+  server: 213.183.45.23
+  servername: store.plumstatic.com
+  tls: false
+  type: vless
+  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
+  ws-opts:
+    path: '%2Fwsfp=edgesecurity=tls'
+- name: 🇷🇺 俄罗斯 | vless | 111
+  network: ws
+  port: 8452
+  server: 153.51.181.39
+  servername: audio.plumstatic.com
   tls: true
   type: vless
-  uuid: 4d8132cb-f4e3-428c-91ff-2b4f7a868551
+  uuid: 45e72885-29f1-4c0c-9438-25bf94be843f
   ws-opts:
-    path: /loveliveflow=fp=chrome
+    path: '%2Fwsfp=chrome'
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 114
+  port: 24443
+  server: 45.141.76.216
+  servername: de.chick-team.ru
+  tls: true
+  type: vless
+  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
 - client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: '%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch'
-  name: 🇷🇺 俄罗斯 | vless | 96
+    grpc-service-name: grpc-tro
+  name: 🇷🇺 俄罗斯 | vless | 115
   network: grpc
-  port: 7443
+  port: 23843
   reality-opts:
-    public-key: Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4
-    short-id: '!!str 1a90ff47cb2e6d08'
-  server: 109.120.180.158
-  servername: nexyonn.com
+    public-key: 83hcEckhKi2A2BxkgMa01143dR-lEnduh2qU5sHm-WY
+    short-id: '!!str 427dd79b7dd67972'
+  server: 141.98.191.177
+  servername: pics.ds-cdn.online
   tls: false
   type: vless
-  uuid: 7bc67c7c-38e6-460f-8a50-bde4cf87cc96
-- client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 98
-  port: 5443
-  reality-opts:
-    public-key: uR0Y9XXnLCHMDvBV99JPvY1l-ftxzjZ8iRLc04SKyw4
-    short-id: '!!str 0123456789abcdef'
-  server: 185.86.147.80
-  servername: keshyou.mcufa.pro
-  tls: false
-  type: vless
-  uuid: 639b131f-d0f3-460c-aa17-423047f8a5df
-- client-fingerprint: chrome
+  uuid: 1e6bb05f-2d45-4f88-ae4d-4baa2763e4cf
+- client-fingerprint: edge
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 102
-  port: 8508
-  server: 188.130.139.67
-  servername: sebocu.karzino-connected.com
-  tls: true
-  type: vless
-  uuid: ba3b6f78-9c51-434c-87c8-a51c587ce428
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 104
-  port: 25566
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: '!!str 43dcff53849b81e6'
-  server: 72.56.243.30
-  servername: kookas.fi
-  tls: false
-  type: vless
-  uuid: ab1cd3b1-db08-4088-9a1a-c4de97a62789
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺 俄罗斯 | vmess | 105
-  network: ws
-  port: '443'
-  server: 147.45.125.231
-  servername: renderer-stream-2-62.mirra.now
-  tls: true
-  type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- client-fingerprint: android
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 109
+  name: 🇷🇺 俄罗斯 | vless | 119
   port: 443
   reality-opts:
     public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
     short-id: '!!str a8'
-  server: 189.74.117.24
+  server: 189.74.117.3
   servername: api.videodolina.cc
   tls: false
   type: vless
-  uuid: 3cdf6618-2b99-422a-b4bd-cf88b4201cac
+  uuid: c2d06713-d602-4a41-9a45-8e34c2504fe2
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 110
+  name: 🇷🇺 俄罗斯 | vless | 120
   port: 443
   reality-opts:
     public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
@@ -1942,39 +2114,7 @@ proxies:
   tls: false
   type: vless
   uuid: 9b0eb7db-c3be-4564-bf69-025ae05d02b4
-- name: '🏳[www.v2nodes.com] vless- #8 #1'
-  network: ws
-  port: 443
-  server: 91.215.43.114
-  servername: session.stream-stars.org
-  tls: false
-  type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  ws-opts:
-    headers:
-      Host: session.stream-stars.org
-    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bdsecurity=tls
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 116
-  port: 24443
-  server: 5.59.206.255
-  servername: de.chick-team.ru
-  tls: true
-  type: vless
-  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
-- client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-  name: 🇷🇺 俄罗斯 | vless | 122
-  network: grpc
-  port: 443
-  server: 189.74.114.116
-  servername: edge.mediastvor.cc
-  tls: true
-  type: vless
-  uuid: 27b9f6d7-1668-4b8a-acf1-11398febcfee
-- name: 🇷🇺 俄罗斯 | vless | 126
+- name: 🇷🇺 俄罗斯 | vless | 124
   network: ws
   port: 443
   server: 91.215.43.80
@@ -1986,40 +2126,42 @@ proxies:
     headers:
       Host: metrics.api.downloader-pet.xyz
     path: '%2Fgateway%2Fv1%2Fws%2Fa901ed17102fc3090ca1ab052c672f47fp=safari'
-- client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 130
-  network: ws
-  port: 8443
-  server: 147.45.226.155
-  servername: wsnl24.wba-pn.ru
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 9ffaf9f7-a2ad-47ef-9256-f607b3b3c6cc
-  ws-opts:
-    path: '%2F'
-- name: 🇷🇺 俄罗斯 | vless | 135
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 127
   network: ws
   port: 443
-  server: 185.178.208.167
-  servername: stechnostore.life
-  tls: true
-  type: vless
-  uuid: 18b99163-5196-4ddc-85f8-8fdf5efdcd53
-  ws-opts:
-    headers:
-      Host: stechnostore.life
-    path: '%2Fplayer%2Fcollect%2F9c8514f9552d%2Ffp=firefox'
-- name: 🇷🇺 俄罗斯 | vless | 136
-  network: ws
-  port: 8454
-  server: 213.183.45.23
-  servername: store.plumstatic.com
+  server: 95.129.236.149
+  servername: d.nehtar.ru
   tls: false
   type: vless
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
+  uuid: 0c9fc443-3271-4073-8fce-b6c586ccdc4b
   ws-opts:
-    path: '%2Fwsfp=edgesecurity=tls'
+    path: '%2Fgateway%2Fv1%2Fws%2F74c4d5e82a8e50ccf09fc628c17dc9befp=firefoxsecurity=tls'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 129
+  port: 443
+  reality-opts:
+    public-key: B97Gg7DpnBdFsHiCdOIQ6CGx17hcZYj2gEGNxnJ730c
+    short-id: '!!str '
+  server: 153.80.179.111
+  servername: france.freegate.win
+  tls: false
+  type: vless
+  uuid: 8f9c04c9-5c94-495e-9452-ab8b7a8af1bc
+- name: '🏳[www.v2nodes.com] vless- #12 #1'
+  network: ws
+  port: 443
+  server: 91.215.43.114
+  servername: session.stream-stars.org
+  tls: false
+  type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  ws-opts:
+    headers:
+      Host: session.stream-stars.org
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bdsecurity=tls
 - alpn:
   - h3
   - h2
@@ -2036,6 +2178,17 @@ proxies:
 - name: 🇷🇺 俄罗斯 | vless | 139
   network: ws
   port: 443
+  server: 95.129.236.252
+  servername: azs.benz.ink
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
+  ws-opts:
+    path: /api/v2/camera/events/8f4c2d
+- name: 🇷🇺 俄罗斯 | vless | 143
+  network: ws
+  port: 443
   server: 95.129.236.70
   servername: static.lk.pc-club.app
   tls: false
@@ -2045,51 +2198,18 @@ proxies:
     headers:
       Host: static.lk.pc-club.app
     path: '%2Fgateway%2Fv1%2Fws%2Fde963c1a03a37c66383da198813099b1fp=firefoxsecurity=tls'
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 140
-  network: ws
-  port: 443
-  server: 95.129.236.149
-  servername: d.nehtar.ru
-  tls: false
-  type: vless
-  uuid: 0c9fc443-3271-4073-8fce-b6c586ccdc4b
-  ws-opts:
-    path: '%2Fgateway%2Fv1%2Fws%2F74c4d5e82a8e50ccf09fc628c17dc9befp=firefoxsecurity=tls'
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 144
-  port: 443
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: '!!str a8'
-  server: 189.74.106.141
-  servername: api.setevoypriliv.cc
-  tls: false
-  type: vless
-  uuid: 65a3bcca-4fd7-4898-8e0c-1740d0de7dd3
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 147
-  port: 24443
-  server: 45.141.76.216
-  servername: de.chick-team.ru
-  tls: true
-  type: vless
-  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
-- client-fingerprint: safari
+- client-fingerprint: qq
   grpc-opts:
     grpc-service-name: r7Kp4mN9tQ2v
-  name: 🇷🇺 俄罗斯 | vless | 149
+  name: 🇷🇺 俄罗斯 | vless | 145
   network: grpc
   port: 443
-  server: 189.74.118.11
-  servername: cz.mediastvor.cc
+  server: 189.74.118.9
+  servername: api.mediapolden.cc
   tls: true
   type: vless
-  uuid: 27b9f6d7-1668-4b8a-acf1-11398febcfee
-- name: 🇷🇺 俄罗斯 | vless | 150
+  uuid: 7585e2a8-42a5-45b2-b706-3189938f90d0
+- name: 🇷🇺 俄罗斯 | vless | 146
   network: ws
   port: 443
   server: 178.130.46.211
@@ -2101,54 +2221,21 @@ proxies:
     headers:
       Host: t5pmr.mail-node.gfw.kdns.fr
     path: '%2Fdanfeng%3Fed%3D2560security=tls'
-- name: 🇷🇺 俄罗斯 | vless | 153
-  network: ws
-  port: 443
-  server: 95.129.236.252
-  servername: azs.benz.ink
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
-  ws-opts:
-    path: /api/v2/camera/events/8f4c2d
-- client-fingerprint: firefox
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 160
+  name: 🇷🇺 俄罗斯 | vless | 148
   port: 443
   reality-opts:
     public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
     short-id: '!!str a8'
-  server: 189.74.115.25
-  servername: api.mediaroshcha.cc
+  server: 189.74.106.141
+  servername: api.setevoypriliv.cc
   tls: false
   type: vless
-  uuid: c2d06713-d602-4a41-9a45-8e34c2504fe2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 163
-  port: 443
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: '!!str a8'
-  server: 189.74.115.3
-  servername: api.mediaroshcha.cc
-  tls: false
-  type: vless
-  uuid: 13e217b6-cf58-4e5a-b9bd-1d546232d02a
+  uuid: 65a3bcca-4fd7-4898-8e0c-1740d0de7dd3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 167
-  port: 8443
-  server: 165.231.157.163
-  servername: usr-6b09ce88-api-v3.alcors.net
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 169
+  name: 🇷🇺 俄罗斯 | vless | 149
   network: tcp
   port: 443
   reality-opts:
@@ -2159,347 +2246,75 @@ proxies:
   tls: false
   type: vless
   uuid: 08452ee9-1653-4d08-8d83-6cb0528dad13
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 171
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: kRwY2AAdT6SH4FKFQb-UhnJbyddqbdluKy1xaYPatD8
-    short-id: '!!str b9f8f9772217538f'
-  server: 80.66.78.227
-  servername: cdn-se.alohaapp.uk
-  tls: false
-  type: vless
-  uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇪🇪[www.v2nodes.com] vless-EE-1...
-  port: 8443
-  server: 165.231.157.178
-  servername: usr-6b09ce88-api-v3.alcors.net
-  tls: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- name: 🇷🇺 俄罗斯 | vless | 177
-  port: 443
-  server: 5.23.53.44
-  tls: false
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  ws-opts:
-    path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 178
-  port: 8443
-  server: 165.231.157.179
-  servername: usr-6b09ce88-api-v3.alcors.net
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 179
-  network: ws
-  port: 443
-  server: 81.177.215.81
-  servername: edge-stream.lindenpixel.com
-  tls: true
-  type: vless
-  uuid: 3f25b15b-1777-4c08-9ade-60336ac92a82
-  ws-opts:
-    path: '%2Fwsfp=edge'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 180
-  port: 8443
-  server: 165.231.157.164
-  servername: usr-6b09ce88-api-v3.alcors.net
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- alterId: 0
-  cipher: auto
-  grpc-opts:
-    grpc-service-name: vmess-grpc
-  name: 🇷🇺 俄罗斯 | vmess | 183
-  network: grpc
-  port: 443
-  server: 130.49.179.227
-  servername: fr1.vmess.site
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 187
-  port: 8443
-  server: 165.231.157.171
-  servername: usr-6b09ce88-api-v3.alcors.net
-  tls: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
 - client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 189
+  name: 🇷🇺 俄罗斯 | vless | 153
   port: 443
   reality-opts:
-    public-key: 5DrNWT7Q8J_9XU8XJjJV0S9KF6OIM3cdg7MWsE9f-EI
-    short-id: '!!str 1610c3f3a0a6ee82'
-  server: 95.85.240.124
-  servername: drive.yandex.ru
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: '!!str a8'
+  server: 189.74.116.8
+  servername: api.mediatropa.cc
   tls: false
   type: vless
-  uuid: 7d40449f-92df-4256-9607-679241455d49
+  uuid: 3cdf6618-2b99-422a-b4bd-cf88b4201cac
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 198
+  name: 🇷🇺 俄罗斯 | vless | 157
   port: 443
   reality-opts:
-    public-key: OYVtWnqVgPRCwPtEjE9pWX-iy_fdXtuDn1DfkvsXNB0
-    short-id: '!!str '
-  server: 188.225.82.169
-  servername: s3.lorecloude.ru
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: '!!str a8'
+  server: 189.74.115.7
+  servername: api.mediaroshcha.cc
   tls: false
   type: vless
-  uuid: a251388d-7c66-4830-91b0-01ad156f36ca
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺 俄罗斯 | vmess | 201
-  network: ws
-  port: '443'
-  server: 2.27.54.132
-  tls: true
-  type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 221
-  network: ws
-  port: 443
-  server: 212.193.153.93
-  servername: s58794.cdn.ngenix.net
-  tls: false
-  type: vless
-  uuid: 2b850202-6243-4878-90ce-d4fefbbe8f6c
-  ws-opts:
-    path: '%2Fv1%2Fdata%2Fsync%2Ffp=chromesecurity=tls'
-- alpn:
-  - h2
-  client-fingerprint: ios
-  flow: xtls-rprx-vision-udp443-udp443
-  name: 🇷🇺 俄罗斯 | vless | 229
-  port: 443
-  server: 188.225.77.71
-  servername: spb2.b2ai.top
-  tls: true
-  type: vless
-  uuid: faf6b8af-e741-4ef5-b1e2-25a3f413cc8e
-- client-fingerprint: chrome
-  name: PL4｜原生/疑似家宽｜非常安全
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 8j9xx2O2pywcSy1EiGsMALbyzZXLs2EEbihC-E9E7nw
-    short-id: '!!str c2ec7bbfdbbad490'
-  server: 51.250.42.73
-  servername: api-maps.yandex.ru
-  skip-cert-verify: true
-  tls: false
-  type: vless
-  uuid: 71031aa1-067e-425e-97f5-37875f838a10
+  uuid: 9b0eb7db-c3be-4564-bf69-025ae05d02b4
 - client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: vir2albridge.net.v1.StreamService
-  name: 🇷🇺 俄罗斯 | vless | 235
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: _ybgLUNB3qPx8rWvAZLxVv60iUCR0bhVhfnqEdHXtHI
-    short-id: '!!str a1b2c3d4e5f6a7b8'
-  server: 104.171.132.129
-  servername: dash.vir2albridge.com
-  tls: false
-  type: vless
-  uuid: ba86b5dd-76c5-4155-be30-dbf0ca09e849
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 237
-  network: ws
-  port: 443
-  server: 87.242.95.226
-  servername: kedrovyi-bereg.online
-  tls: true
-  type: vless
-  uuid: e05d2732-2a0e-45c7-87f0-cdd884f8416b
-  ws-opts:
-    path: '%2Fcheckout%2Fstep%2FYF5ZiDr1AzTNfp=firefox'
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 238
-  network: ws
-  port: 443
-  server: 95.163.232.240
-  servername: files.neurixai.app
-  tls: true
-  type: vless
-  uuid: 010be6fa-ab5f-404a-9edf-ab2db1f09f0c
-  ws-opts:
-    headers:
-      Host: files.neurixai.app
-    path: /api/generatefp=firefox
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 239
-  network: ws
-  port: 443
-  server: 185.229.9.135
-  servername: lesotorg-kirov.ru
-  tls: false
-  type: vless
-  uuid: 2f4de908-b22e-48e9-9e57-fc86acf02c56
-  ws-opts:
-    headers:
-      Host: lesotorg-kirov.ru
-    path: '%2Fchwsfp=androidsecurity=tls'
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 241
+  name: 🇷🇺 俄罗斯 | vless | 164
   port: 443
   reality-opts:
-    public-key: zzTHoVoJxFiHzEeG3JltEEbu7kKYmuK0y30MaQwxKDk
-    short-id: '!!str b371b8a21062b4aa'
-  server: 185.185.143.95
-  servername: m-vrutw2.mndcnpv.com
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: '!!str a8'
+  server: 189.74.115.3
+  servername: api.mediaroshcha.cc
   tls: false
   type: vless
-  uuid: 136d0408-0aa0-044c-8077-464fc1b03f93
-- client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯 | vless | 244
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: MiyOBOmkjV9uSx-oM1Aoq9JgIXKjAgvXceTNgSeBvRk
-    short-id: '!!str d8c870848236fa69'
-  server: 5.129.198.223
-  servername: cdn-tw-msk-mishka.attention-game.ru
-  tls: false
-  type: vless
-  uuid: 57ae2ef6-2aef-0002-b0c1-b8c9d4dfc233
-  ws-opts:
-    path: /api/v3/updates
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺 俄罗斯 | vmess | 245
-  network: ws
-  port: '443'
-  server: 37.220.161.249
-  servername: renderer-stream-2-129.mirra.now
-  tls: true
-  type: vmess
-  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-129.mirra.now
-    path: /api/v1/gpu-stream/socket
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 249
-  port: 443
-  reality-opts:
-    public-key: NY2bvH4IFKTstWkBWwyU5MmlzuKk0nU08cBoHlti2S8
-    short-id: '!!str 2ef2b10d5143d798'
-  server: 5.129.202.80
-  servername: mirror-50.topp-con.xyz
-  tls: false
-  type: vless
-  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 252
-  network: ws
-  port: 443
-  server: 195.208.65.195
-  servername: cdn-discover.truesight.store
-  tls: false
-  type: vless
-  uuid: 5524d9b2-afb0-47dc-ac32-4c04920e5574
-  ws-opts:
-    path: '%2Fv1%2Fdata%2Fsync%2Ffp=chromesecurity=tls'
+  uuid: 13e217b6-cf58-4e5a-b9bd-1d546232d02a
 - client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 93013a569b78
-  name: 🇷🇺 俄罗斯 | vless | 257
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: 0R5QIf2DFXNgISIYDQdoWIdbNoImaJHrwOkc2tzRPyQ
-    short-id: '!!str cc07501e28b18687'
-  server: 80.66.79.166
-  servername: 9e72bbg.msk1.h1clayd.click
-  tls: false
-  type: vless
-  uuid: 4618cebd-e1e9-45c3-be98-d9d6e3ee8bef
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺 俄罗斯 | vmess | 258
+  name: 🇷🇺 俄罗斯 | vless | 166
   network: ws
-  port: '443'
-  server: 37.220.161.247
-  servername: renderer-stream-2-129.mirra.now
-  tls: true
-  type: vmess
-  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-129.mirra.now
-    path: /api/v1/gpu-stream/socket
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 266
-  network: tcp
   port: 8443
-  reality-opts:
-    public-key: G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M
-    short-id: '!!str 5f72ca3cb6ccd3f7'
-  server: 193.233.199.233
-  servername: gateway.icloud.com
-  tls: false
-  type: vless
-  uuid: aefad5ba-0f2f-4ff9-bbb6-33c3c954efce
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 267
-  network: ws
-  port: 443
-  server: 72.56.1.44
-  servername: birchmeadow.moltex.click
-  tls: false
-  type: vless
-  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
-  ws-opts:
-    path: /api/de6/streamfp=firefoxsecurity=tls
-- alpn:
-  - h2
-  client-fingerprint: safari
-  grpc-opts:
-    grpc-service-name: glush.de5.v1
-  name: 🇷🇺 俄罗斯 | vless | 268
-  network: grpc
-  port: 443
-  server: 5.129.253.99
-  servername: marigold.gerqix.online
+  server: 147.45.226.155
+  servername: wsnl24.wba-pn.ru
+  skip-cert-verify: false
   tls: true
   type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- name: 🇷🇺 俄罗斯 | vless | 273
+  uuid: 9ffaf9f7-a2ad-47ef-9256-f607b3b3c6cc
+  ws-opts:
+    path: '%2F'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision-udp443
+  name: 🇷🇺 俄罗斯 | vless | 169
+  port: 8443
+  server: 165.231.157.162
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision-udp443
+  name: 🇷🇺 俄罗斯 | vless | 172
+  port: 8443
+  server: 165.231.157.170
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- name: 🇷🇺 俄罗斯 | vless | 174
   network: ws
   port: 8459
   server: 213.183.41.31
@@ -2511,7 +2326,448 @@ proxies:
     path: '%2Fwsfp=firefox'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 274
+  name: 🇷🇺 俄罗斯 | vless | 175
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M
+    short-id: '!!str 5f72ca3cb6ccd3f7'
+  server: 193.233.199.233
+  servername: gateway.icloud.com
+  tls: false
+  type: vless
+  uuid: aefad5ba-0f2f-4ff9-bbb6-33c3c954efce
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 177
+  port: 443
+  reality-opts:
+    public-key: wj4JJuI6yc1jICZFE3vGZjFP5Js4RyvaSIRKFNVSsB0
+    short-id: '!!str 5dffebe33d1e36'
+  server: 46.161.14.13
+  servername: vkuseraudio.com
+  tls: false
+  type: vless
+  uuid: 798ab01c-eb0f-4e1e-9a99-a486ca4eaaf3
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇪🇪[www.v2nodes.com] vless-EE-1...
+  port: 8443
+  server: 165.231.157.178
+  servername: usr-6b09ce88-api-v3.alcors.net
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 180
+  port: 8443
+  server: 165.231.157.171
+  servername: usr-6b09ce88-api-v3.alcors.net
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision-udp443
+  name: 🇷🇺 俄罗斯 | vless | 181
+  port: 8443
+  server: 165.231.157.179
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision-udp443
+  name: 🇷🇺 俄罗斯 | vless | 182
+  port: 8443
+  server: 165.231.157.164
+  servername: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇷🇺 俄罗斯 | vless | 185
+  network: xhttp
+  port: 443
+  server: 186.246.8.13
+  servername: wnl.bootless.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
+  ws-opts:
+    headers:
+      Host: wnl.bootless.ru
+    path: /api/v2/stream
+- name: 🇷🇺 俄罗斯 | vless | 186
+  network: xhttp
+  port: 443
+  server: 188.72.112.1
+  servername: images.gadgetflow.my
+  tls: true
+  type: vless
+  uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
+  ws-opts:
+    headers:
+      Host: images.gadgetflow.my
+    path: '%2Fimages%2Fbrands'
+- alpn:
+  - h2
+  client-fingerprint: ios
+  flow: xtls-rprx-vision-udp443-udp443-udp443
+  name: 🇷🇺 俄罗斯 | vless | 187
+  port: 443
+  server: 188.225.77.71
+  servername: spb2.b2ai.top
+  tls: true
+  type: vless
+  uuid: faf6b8af-e741-4ef5-b1e2-25a3f413cc8e
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 188
+  network: ws
+  port: 443
+  server: 195.208.65.195
+  servername: cdn-discover.truesight.store
+  tls: false
+  type: vless
+  uuid: 5524d9b2-afb0-47dc-ac32-4c04920e5574
+  ws-opts:
+    path: '%2Fv1%2Fdata%2Fsync%2Ffp=chromesecurity=tls'
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 189
+  port: 443
+  reality-opts:
+    public-key: qqvs2x0N1F5WgXvC7PB9wmO5RxcVgCHS1hYHYOxdBk4
+    short-id: '!!str 5f3fd060c992bb2e'
+  server: 95.213.245.84
+  servername: hudson.glowbreeze.online
+  tls: false
+  type: vless
+  uuid: 255a8044-3337-473e-af26-46a37208adcc
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: VideoRenderer
+  name: 🇷🇺 俄罗斯 | vless | 190
+  network: grpc
+  port: 443
+  server: 194.87.190.163
+  servername: renderer-bridge-2-133.mirra.now
+  tls: true
+  type: vless
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 193
+  port: 8443
+  reality-opts:
+    public-key: GtR_ZuUkKAvY22-mOhrGYK0eyzliFCrZkoqFV7BfjHg
+    short-id: '!!str 335cb6cbe00da58b'
+  server: 158.160.190.15
+  servername: ads.x5.ru
+  tls: false
+  type: vless
+  uuid: 50ed9601-ebd4-4ba7-a234-ffe642d351cd
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 194
+  port: 443
+  reality-opts:
+    public-key: 5DrNWT7Q8J_9XU8XJjJV0S9KF6OIM3cdg7MWsE9f-EI
+    short-id: '!!str 1610c3f3a0a6ee82'
+  server: 95.85.240.124
+  servername: drive.yandex.ru
+  tls: false
+  type: vless
+  uuid: 7d40449f-92df-4256-9607-679241455d49
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 197
+  network: ws
+  port: 443
+  server: 81.177.215.81
+  servername: edge-stream.lindenpixel.com
+  tls: true
+  type: vless
+  uuid: 3f25b15b-1777-4c08-9ade-60336ac92a82
+  ws-opts:
+    path: '%2Fwsfp=edge'
+- client-fingerprint: chrome
+  name: 🇷🇺 俄罗斯 | vless | 207
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: wAWxIR1XNmf1L2AtUCs29Yhie00F9htUWDw3crx9um8
+    short-id: '!!str d48c244e542d8a42'
+  server: 45.66.15.135
+  servername: cold-brew.orkhan-d.dev
+  tls: false
+  type: vless
+  uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
+- client-fingerprint: chrome
+  name: 🇷🇺 俄罗斯 | vless | 210
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: wAWxIR1XNmf1L2AtUCs29Yhie00F9htUWDw3crx9um8
+    short-id: '!!str d48c244e542d8a42'
+  server: 141.133.189.53
+  servername: cold-brew.orkhan-d.dev
+  tls: false
+  type: vless
+  uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 211
+  network: ws
+  port: 443
+  server: 212.193.153.93
+  servername: s58794.cdn.ngenix.net
+  tls: false
+  type: vless
+  uuid: 2b850202-6243-4878-90ce-d4fefbbe8f6c
+  ws-opts:
+    path: '%2Fv1%2Fdata%2Fsync%2Ffp=chromesecurity=tls'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 215
+  port: 443
+  reality-opts:
+    public-key: fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA
+    short-id: '!!str '
+  server: 147.45.213.56
+  servername: zkgbzlv5d42.vortenix-data59.cfd
+  tls: false
+  type: vless
+  uuid: 42c83523-9f96-41b2-82d6-2edb71a4ac19
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 俄罗斯 | vmess | 217
+  network: ws
+  port: '443'
+  server: 37.220.161.249
+  servername: renderer-stream-2-129.mirra.now
+  tls: true
+  type: vmess
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-129.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 俄罗斯 | vmess | 220
+  network: ws
+  port: 443
+  server: renderer-stream-2-129.mirra.now
+  servername: renderer-stream-2-129.mirra.now
+  tls: true
+  type: vmess
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-129.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 俄罗斯 | vmess | 221
+  network: ws
+  port: '443'
+  server: 37.220.161.247
+  servername: renderer-stream-2-129.mirra.now
+  tls: true
+  type: vmess
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-129.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 223
+  network: ws
+  port: 443
+  server: 185.229.9.135
+  servername: lesotorg-kirov.ru
+  tls: false
+  type: vless
+  uuid: 2f4de908-b22e-48e9-9e57-fc86acf02c56
+  ws-opts:
+    headers:
+      Host: lesotorg-kirov.ru
+    path: '%2Fchwsfp=androidsecurity=tls'
+- name: 🇷🇺 俄罗斯 | vless | 225
+  network: ws
+  port: 8444
+  server: 213.183.45.23
+  servername: media.plumstatic.com
+  tls: false
+  type: vless
+  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
+  ws-opts:
+    path: '%2Fwsfp=firefoxsecurity=tls'
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: 🇷🇺 俄罗斯 | vless | 226
+  network: grpc
+  port: 443
+  server: 200.169.179.233
+  servername: vps3.nemnogogo.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- alpn:
+  - h2
+  client-fingerprint: safari
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+  name: 🇷🇺 俄罗斯 | vless | 227
+  network: grpc
+  port: 443
+  server: 5.129.253.99
+  servername: marigold.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 231
+  network: ws
+  port: 443
+  server: 87.242.95.226
+  servername: kedrovyi-bereg.online
+  tls: true
+  type: vless
+  uuid: e05d2732-2a0e-45c7-87f0-cdd884f8416b
+  ws-opts:
+    path: '%2Fcheckout%2Fstep%2FYF5ZiDr1AzTNfp=firefox'
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 243
+  port: 443
+  server: 168.113.142.192
+  servername: paperbirch.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 245
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So
+    short-id: '!!str c29d'
+  server: 81.163.22.118
+  servername: get.videostreamer.ru
+  tls: false
+  type: vless
+  uuid: e922a695-43f3-49f8-b8b8-7fe5bca6d266
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 248
+  port: 443
+  reality-opts:
+    public-key: zzTHoVoJxFiHzEeG3JltEEbu7kKYmuK0y30MaQwxKDk
+    short-id: '!!str b371b8a21062b4aa'
+  server: 185.185.143.95
+  servername: m-vrutw2.mndcnpv.com
+  tls: false
+  type: vless
+  uuid: 136d0408-0aa0-044c-8077-464fc1b03f93
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 249
+  network: ws
+  port: 443
+  server: 81.200.158.26
+  servername: bookcloth.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: foliose.merlano.monster
+    path: /api/de2/streamfp=firefox
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+  name: 🇷🇺 俄罗斯 | vless | 252
+  network: grpc
+  port: 443
+  server: 72.56.238.135
+  servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 253
+  network: ws
+  port: 443
+  server: 95.163.232.240
+  servername: files.neurixai.app
+  tls: true
+  type: vless
+  uuid: 010be6fa-ab5f-404a-9edf-ab2db1f09f0c
+  ws-opts:
+    headers:
+      Host: files.neurixai.app
+    path: /api/generatefp=firefox
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 93013a569b78
+  name: 🇷🇺 俄罗斯 | vless | 256
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 0R5QIf2DFXNgISIYDQdoWIdbNoImaJHrwOkc2tzRPyQ
+    short-id: '!!str cc07501e28b18687'
+  server: 80.66.79.166
+  servername: 9e72bbg.msk1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 4618cebd-e1e9-45c3-be98-d9d6e3ee8bef
+- flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 257
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zICjcFkqI720WzWpHXRLjSFYmcu4Hd0jk1iDEo1nUAU
+    short-id: '!!str c27a26812e5d2208'
+  server: 109.71.245.99
+  servername: www.yandex.ru
+  tls: false
+  type: vless
+  uuid: f09ca6e3-c547-4f91-95f5-77f34c4282ac
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 俄罗斯 | vmess | 262
+  network: ws
+  port: '443'
+  server: 2.27.54.132
+  tls: true
+  type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 269
   network: tcp
   port: 443
   reality-opts:
@@ -2524,27 +2780,212 @@ proxies:
   uuid: 88888888-8888-8888-8888-888888888888
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 277
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  port: 443
+  server: api.videodolina.cc
+  servername: api.videodolina.cc
+  tls: true
+  type: vless
+  uuid: a5848112-56cc-432b-83b5-9f00e2064c4b
+- grpc-opts:
+    grpc-service-name: trgrpc
+  name: 🇷🇺 俄罗斯 | trojan | 272
+  network: grpc
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  port: 8228
+  server: msl-fl-100.marshonet.store
+  sni: msl-fl-100.marshonet.store
+  type: trojan
+- alterId: 0
+  cipher: auto
+  grpc-opts:
+    grpc-service-name: vmess-grpc
+  name: 🇷🇺 俄罗斯 | vmess | 273
+  network: grpc
+  port: 443
+  server: 130.49.179.227
+  servername: fr1.vmess.site
+  tls: true
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 274
+  network: tcp
   port: 443
   reality-opts:
-    public-key: 5d73hwUBkVYgpoy_H4Rsq64LqklNZB-mwXcMj2W7XV0
-    short-id: '!!str bd0772b42160b76b'
-  server: 5.59.205.83
-  servername: fi.xenovpn.top
+    public-key: sW6eP36wnIB0Q_e6Djmu7_RQ2zUyPzbupAtlg0fKdHQ
+    short-id: '!!str 8b15da3a'
+  server: 45.81.33.217
+  servername: exton.xanka.best
   tls: false
   type: vless
-  uuid: 49118954-b846-4da7-9d55-c859ce59ab50
-- name: 🇷🇺 俄罗斯 | vless | 278
+  uuid: 97672c17-4b8d-496b-b9b5-c7adc978a8a5
+- name: 🇷🇺 俄罗斯 | vless | 276
   network: ws
-  port: 8444
-  server: 213.183.45.23
-  servername: media.plumstatic.com
-  tls: false
+  port: 8463
+  server: 213.183.41.31
+  servername: share.plumstatic.com
+  tls: true
   type: vless
   uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
   ws-opts:
-    path: '%2Fwsfp=firefoxsecurity=tls'
-- name: 🇷🇺 俄罗斯 | vless | 288
+    path: '%2Fwsfp=android'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 278
+  port: 443
+  server: 90.156.210.113
+  servername: edge.copperkiln.top
+  tls: true
+  type: vless
+  uuid: d6e78fde-772f-4124-90c6-7d83ff55ee4c
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 279
+  port: 443
+  reality-opts:
+    public-key: 4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc
+    short-id: '!!str e6accea441fd1d07'
+  server: 5.188.72.82
+  servername: natakeh743.lkfnvflknsdn.com
+  tls: false
+  type: vless
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+- client-fingerprint: chrome
+  name: 🇷🇺 俄罗斯 | vless | 284
+  port: 443
+  server: 87.247.142.242
+  servername: www.nespresso.com
+  tls: true
+  type: vless
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: '%2Fv1%2Fsegment%2F9f3c1a7be04d2851%2FTun%7CFetch'
+  name: 🇷🇺 俄罗斯 | vless | 286
+  network: grpc
+  port: 443
+  server: 90.156.213.128
+  servername: nd3.nexyonn.com
+  tls: true
+  type: vless
+  uuid: 7bc67c7c-38e6-460f-8a50-bde4cf87cc96
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: '%2Fv1%2Fsegment%2F9f3c1a7be04d2851%2FTun%7CFetch'
+  name: 🇷🇺 俄罗斯 | vless | 288
+  network: grpc
+  port: 443
+  server: 95.163.208.211
+  servername: nd5.nexyonn.com
+  tls: true
+  type: vless
+  uuid: 7bc67c7c-38e6-460f-8a50-bde4cf87cc96
+- name: 🇷🇺 俄罗斯 | vless | 290
+  network: ws
+  port: 443
+  server: 95.163.209.247
+  servername: fst.krevetkabs111.net
+  tls: true
+  type: vless
+  uuid: 010be6fa-ab5f-404a-9edf-ab2db1f09f0c
+  ws-opts:
+    headers:
+      Host: fst.krevetkabs111.net
+    path: '%2Fapi%2Fgeneratefp=safari'
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇷FR_1|1.8MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: '!!str 4a6efd81'
+  server: 46.8.220.11
+  servername: tvsportslive.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 295
+  port: 443
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: '!!str 165001f96060b6bd'
+  server: 168.113.141.180
+  servername: charts.larchstatic.com
+  tls: false
+  type: vless
+  uuid: d6f86ea2-e932-1b5a-aa54-e5203d42c173
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: glush.de6.v1
+  name: 🇷🇺 俄罗斯 | vless | 303
+  network: grpc
+  port: 443
+  server: sandstone.gerqix.online
+  servername: sandstone.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 俄罗斯 | vmess | 304
+  network: ws
+  port: '443'
+  server: renderer-stream-2-114.mirra.now
+  tls: true
+  type: vmess
+  uuid: 8ffa41d4-e6b5-4af5-a8a9-69e26bec75f5
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-114.mirra.now
+    path: /api/v1/gpu-stream/socket
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 306
+  port: 16443
+  server: cdn396.whitenw.net
+  servername: 82.202.143.49
+  tls: true
+  type: vless
+  uuid: 02d3da11-b621-4b38-8af5-4b83117cd713
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 321
+  network: ws
+  port: 443
+  server: sport.herumhas.shop
+  servername: sport.herumhas.shop
+  tls: false
+  type: vless
+  uuid: 68a67906-5b37-4779-a6cc-58a1655f18b4
+  ws-opts:
+    path: '%2Fapi%2Fv2%2Fcheckout%2Fpollfp=iossecurity=tls'
+- client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 325
+  port: 443
+  reality-opts:
+    public-key: UsIT-zjeviusx9Av1bItm6yZiZCW56J1P1zvoQAOpU0
+    short-id: '!!str 0123456789abcdef'
+  server: node-msk2.111500.xyz
+  servername: iv.kommersant.ru
+  tls: false
+  type: vless
+  uuid: 078557a1-0168-4a1e-b37b-cf050a9f414c
+- name: 🇷🇺 俄罗斯 | vless | 330
   network: ws
   port: 443
   server: mintleaf.moltex.click
@@ -2557,233 +2998,21 @@ proxies:
     headers:
       Host: mintleaf.moltex.click
     path: /api/de4/streamfp=firefoxsecurity=tls
-- client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯 | vless | 294
-  port: 443
-  server: 87.247.142.242
-  servername: www.nespresso.com
-  tls: true
-  type: vless
-  uuid: ca416814-a49f-4994-8558-b0475df6b217
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 295
-  port: 443
-  reality-opts:
-    public-key: 4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc
-    short-id: '!!str e6accea441fd1d07'
-  server: 5.188.72.82
-  servername: natakeh743.lkfnvflknsdn.com
-  tls: false
-  type: vless
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
 - alpn:
   - h2
+  - http/1.1
   client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: '%2Fv1%2Fsegment%2F9f3c1a7be04d2851%2FTun%7CFetch'
-  name: 🇷🇺 俄罗斯 | vless | 297
-  network: grpc
+  name: 🇷🇺 俄罗斯 | vless | 333
   port: 443
-  server: 95.163.208.211
-  servername: nd5.nexyonn.com
-  tls: true
-  type: vless
-  uuid: 7bc67c7c-38e6-460f-8a50-bde4cf87cc96
-- name: 🇷🇺 俄罗斯 | vless | 298
-  network: ws
-  port: 443
-  server: 95.163.209.247
-  servername: fst.krevetkabs111.net
-  tls: true
-  type: vless
-  uuid: 010be6fa-ab5f-404a-9edf-ab2db1f09f0c
-  ws-opts:
-    headers:
-      Host: fst.krevetkabs111.net
-    path: '%2Fapi%2Fgeneratefp=safari'
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 301
-  network: ws
-  port: 443
-  server: 81.200.158.26
-  servername: bookcloth.merlano.monster
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: foliose.merlano.monster
-    path: /api/de2/streamfp=firefox
-- name: 🇷🇺 俄罗斯 | vless | 302
-  network: ws
-  port: 8463
-  server: 213.183.41.31
-  servername: share.plumstatic.com
-  tls: true
-  type: vless
-  uuid: eb62cabf-5901-403a-aa0c-b1d9ed1b346d
-  ws-opts:
-    path: '%2Fwsfp=android'
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺 俄罗斯 | vmess | 305
-  network: ws
-  port: 443
-  server: renderer-stream-2-114.mirra.now
-  servername: renderer-stream-2-114.mirra.now
-  tls: true
-  type: vmess
-  uuid: 8ffa41d4-e6b5-4af5-a8a9-69e26bec75f5
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-114.mirra.now
-    path: /api/v1/gpu-stream/socket
-- alpn:
-  - http%252525252525252F1.1
-  name: 🇷🇺 俄罗斯 | vless | 309
-  network: ws
-  port: 443
-  server: lorettmay.top
-  servername: lorettmay.top
-  tls: true
-  type: vless
-  uuid: 2232d904-8e6a-4202-8240-6efd8aec02e9
-  ws-opts:
-    path: '%2Fblog%2Fpostsfp=firefox'
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 313
-  network: ws
-  port: 443
-  server: ws3.falmero.store
-  servername: canvas.merlano.monster
-  tls: true
-  type: vless
-  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
-  ws-opts:
-    path: '%2Fapi%2Fde1%2Fstreamfp=chrome'
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 314
-  network: ws
-  port: 443
-  server: chat.gpt.prem-ai.shop
-  servername: chat.gpt.prem-ai.shop
-  tls: true
-  type: vless
-  uuid: 95f85937-7b95-45c4-8d69-95da6a978569
-  ws-opts:
-    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bdfp=chrome
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 316
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: ygxQyBcJzlLgpSl3MCRDDiFET4TT-3wxa4GdG1obkCY
-    short-id: '!!str ba4b2afa9e7193ea'
-  server: 188.130.209.227
-  servername: edge-fr.extazy.org
-  tls: false
-  type: vless
-  uuid: a6be94fc-e742-4714-8a38-c8d7410ae066
-  ws-opts:
-    headers:
-      Host: host=---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR---@SPIDDY_IR
-- alterId: 0
-  cipher: auto
-  grpc-opts:
-    grpc-service-name: vmess-grpc
-  name: 🇷🇺 俄罗斯 | vmess | 322
-  network: grpc
-  port: 443
-  server: fr1.vmess.site
-  servername: fr1.vmess.site
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-- alpn:
-  - h2
-  client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-  name: 🇷🇺 俄罗斯 | vless | 332
-  network: grpc
-  port: 443
-  server: api.mediapolden.cc
-  servername: api.mediapolden.cc
+  server: f926f3dc9431ce39.topology.gslb.yccdn.ru
+  servername: cdn-ya.shamanapp.online
   skip-cert-verify: false
   tls: true
   type: vless
-  uuid: bec30a74-89f3-412f-923a-8f9e338f1429
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺 俄罗斯 | vmess | 333
-  network: ws
-  port: 443
-  server: renderer-stream-2-129.mirra.now
-  servername: renderer-stream-2-129.mirra.now
-  tls: true
-  type: vmess
-  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-129.mirra.now
-    path: /api/v1/gpu-stream/socket
-- client-fingerprint: firefox
+  uuid: 41e4149b-f553-4570-9a1b-afa5d7fd55b9
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  port: 443
-  server: api.videodolina.cc
-  servername: api.videodolina.cc
-  tls: true
-  type: vless
-  uuid: a5848112-56cc-432b-83b5-9f00e2064c4b
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 340
-  network: ws
-  port: 443
-  server: sport.herumhas.shop
-  servername: sport.herumhas.shop
-  tls: false
-  type: vless
-  uuid: 68a67906-5b37-4779-a6cc-58a1655f18b4
-  ws-opts:
-    path: '%2Fapi%2Fv2%2Fcheckout%2Fpollfp=iossecurity=tls'
-- alpn:
-  - h2
-  - ' http/1.1'
-  client-fingerprint: chrome
   name: 🇷🇺 俄罗斯 | vless | 341
-  network: xhttp
-  port: 443
-  server: cdn.oldertown.ru
-  servername: cdn.oldertown.ru
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 29777784-b5ad-4e2a-be7b-335f033ab97c
-  ws-opts:
-    headers:
-      Host: cdn.oldertown.ru
-    path: /api/v4/media/session/poll
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 343
-  network: ws
-  port: 443
-  server: de.questlobby.com
-  tls: false
-  type: vless
-  uuid: 836c4778-eb58-489a-9c73-620846b28d84
-  ws-opts:
-    path: /flow/fp=firefoxsecurity=tls
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 353
   port: 443
   reality-opts:
     public-key: Nb9IwEEhUHEbHSc6e5uYTjxDgN4ZExhDckM3OgYhj2o
@@ -2793,9 +3022,58 @@ proxies:
   tls: false
   type: vless
   uuid: 0d0c0cd2-aa76-43b5-88ce-66e4549c7533
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: r7Kp4mN9tQ2v
+  name: 🇷🇺 俄罗斯 | vless | 343
+  network: grpc
+  port: 443
+  server: cz-next.mediastvor.cc
+  servername: cz-next.mediastvor.cc
+  tls: true
+  type: vless
+  uuid: 4ab6762c-01e6-458e-b666-3759b149ae07
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 344
+  network: ws
+  port: 443
+  server: ws3.falmero.store
+  servername: canvas.merlano.monster
+  tls: true
+  type: vless
+  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
+  ws-opts:
+    path: '%2Fapi%2Fde1%2Fstreamfp=chrome'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 351
+  port: 443
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: '!!str a8'
+  server: api.mediatropa.cc
+  servername: api.mediatropa.cc
+  tls: false
+  type: vless
+  uuid: dd1a7540-e0b7-43b1-bf33-64650bcf19df
+- alpn:
+  - http/1.1
+  name: 🇷🇺 俄罗斯 | vless | 357
+  network: ws
+  port: 443
+  server: chat.gpt.prem-ai.shop
+  servername: chat.gpt.prem-ai.shop
+  tls: true
+  type: vless
+  uuid: 95f85937-7b95-45c4-8d69-95da6a978569
+  ws-opts:
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bdfp=chrome
 - alterId: 0
   cipher: auto
-  name: 🇷🇺 俄罗斯 | vmess | 362
+  name: 🇷🇺 俄罗斯 | vmess | 358
   network: ws
   port: 443
   server: renderer-stream-1-832.mirra.now
@@ -2808,20 +3086,116 @@ proxies:
       Host: renderer-stream-1-832.mirra.now
     path: /api/v1/gpu-stream/socket
 - client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 373
-  network: tcp
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 361
   port: 443
   reality-opts:
-    public-key: UsIT-zjeviusx9Av1bItm6yZiZCW56J1P1zvoQAOpU0
-    short-id: '!!str 0123456789abcdef'
-  server: node-msk2.111500.xyz
-  servername: iv.kommersant.ru
+    public-key: 4Su0-tgE1LOcvkrgkhbqwcSx0xP4dr5Wh6gvhtxg0Gk
+    short-id: '!!str 7935022d536cccb8'
+  server: food.ebaniyautist.com
+  servername: sun9-37.userapi.com
   tls: false
   type: vless
-  uuid: 078557a1-0168-4a1e-b37b-cf050a9f414c
+  uuid: f1e221a2-b4bc-4e59-a8e7-81324788b377
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 364
+  port: 443
+  reality-opts:
+    public-key: qqvs2x0N1F5WgXvC7PB9wmO5RxcVgCHS1hYHYOxdBk4
+    short-id: '!!str 5f3fd060c992bb2e'
+  server: hudson.glowbreeze.online
+  servername: hudson.glowbreeze.online
+  tls: false
+  type: vless
+  uuid: 255a8044-3337-473e-af26-46a37208adcc
+- alpn:
+  - h2
+  - ' http/1.1'
+  client-fingerprint: chrome
+  name: 🇷🇺 俄罗斯 | vless | 376
+  network: xhttp
+  port: 443
+  server: cdn.oldertown.ru
+  servername: cdn.oldertown.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 29777784-b5ad-4e2a-be7b-335f033ab97c
+  ws-opts:
+    headers:
+      Host: cdn.oldertown.ru
+    path: /api/v4/media/session/poll
+- client-fingerprint: chrome
+  name: 🇷🇺 俄罗斯 | vless | 392
+  network: tcp
+  port: 1080
+  reality-opts:
+    public-key: qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI
+    short-id: '!!str 307eb35dbf3a5385'
+  server: g2de.velnix-services.ir
+  servername: www6.gameservice-iramn3.com
+  tls: false
+  type: vless
+  uuid: 250865f0-4a0f-4e2e-8d14-4c39a25d0bef
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 395
+  port: 443
+  server: owl.zentaris.website
+  servername: owl.zentaris.website
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 397
+  port: 443
+  reality-opts:
+    public-key: 5gxxf-4Em4l620r7KaDipVm1A5d2fs2mI8lVJTczfSY
+    short-id: '!!str af08286bddca467f'
+  server: rus-04.samigo.cc
+  servername: rus-04.samigo.cc
+  tls: false
+  type: vless
+  uuid: 01a1e565-380d-7802-8137-2fcfc5d3e1e9
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 400
+  port: 443
+  server: linden.kryonix.space
+  servername: linden.kryonix.space
+  tls: true
+  type: vless
+  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
+- client-fingerprint: edge
+  name: 🇷🇺 俄罗斯 | vless | 401
+  port: 443
+  server: ycnl2-n26.subs-sosavpn.ru
+  servername: ycnl2-n26.subs-sosavpn.ru
+  tls: true
+  type: vless
+  uuid: 4a3e1246-4ac0-4212-abac-a34008218f66
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: glush.de4.v1
+  name: 🇷🇺 俄罗斯 | vless | 415
+  network: grpc
+  port: 443
+  server: copperleaf.gerqix.online
+  servername: copperleaf.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 390
+  name: 🇷🇺 俄罗斯 | vless | 417
   network: tcp
   port: 443
   reality-opts:
@@ -2833,85 +3207,8 @@ proxies:
   type: vless
   uuid: 212fe317-771e-458e-af13-7dd2ef11c1d8
 - alpn:
-  - h2
-  client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 398
-  port: 443
-  server: 168.113.142.192
-  servername: paperbirch.merlano.monster
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- alpn:
-  - http%25252F1.1
-  name: 🇷🇺 俄罗斯 | vless | 415
-  network: ws
-  port: 443
-  server: files-qzgs.login.opendns.stream
-  servername: files-qzgs.login.opendns.stream
-  tls: true
-  type: vless
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  ws-opts:
-    path: '%2Forigin%2F246825491%2Ffetchfp=ios'
-- client-fingerprint: chrome
-  flow: ''
-  name: 🇷🇺 俄罗斯 | vless | 416
-  network: ws
-  port: 443
-  server: baza221.wba-pn.ru
-  servername: baza221.wba-pn.ru
-  tls: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  ws-opts:
-    path: /
-- client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯 | vless | 419
-  network: tcp
-  port: 1080
-  reality-opts:
-    public-key: qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI
-    short-id: '!!str 307eb35dbf3a5385'
-  server: g2de.velnix-services.ir
-  servername: www6.gameservice-iramn3.com
-  tls: false
-  type: vless
-  uuid: 250865f0-4a0f-4e2e-8d14-4c39a25d0bef
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 422
-  port: 16443
-  server: cdn396.whitenw.net
-  servername: 82.202.143.49
-  tls: true
-  type: vless
-  uuid: 02d3da11-b621-4b38-8af5-4b83117cd713
-- grpc-opts:
-    grpc-service-name: trgrpc
-  name: 🇷🇺 俄罗斯 | trojan | 439
-  network: grpc
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  port: 8228
-  server: msl-fl-100.marshonet.store
-  sni: msl-fl-100.marshonet.store
-  type: trojan
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 462
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: mza5Hn1aolSz65qu-UwvBP3oesxMe25r11o4nxvikF0
-    short-id: '!!str 64c1fe36c7846400'
-  server: tgfree.rush-server.com
-  servername: anyfile2file.com
-  tls: false
-  type: vless
-  uuid: ebd1c0d6-7ff4-4b9f-8692-237517a27a64
-- alpn:
   - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 463
+  name: 🇷🇺 俄罗斯 | vless | 418
   network: ws
   port: 443
   server: rivulet.filnex.baby
@@ -2923,9 +3220,165 @@ proxies:
     headers:
       Host: rivulet.filnex.baby
     path: '%2Fapi%2Fde6%2Fstreamfp=ios'
+- client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  name: 🇷🇺 俄罗斯 | vless | 420
+  network: grpc
+  port: 2096
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: '!!str '
+  server: ss.u2.1kub1.click
+  servername: id.vk.com
+  tls: false
+  type: vless
+  uuid: c28bd116-61d1-44bf-a3e2-589978d247f2
+- alterId: 0
+  cipher: auto
+  grpc-opts:
+    grpc-service-name: vmess-grpc
+  name: 🇷🇺 俄罗斯 | vmess | 421
+  network: grpc
+  port: 443
+  server: fr1.vmess.site
+  servername: fr1.vmess.site
+  tls: true
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 425
+  port: 443
+  server: windflower.elvano.website
+  servername: paperbirch.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 426
+  port: 443
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: '!!str a8'
+  server: api.mediaroshcha.cc
+  servername: api.mediaroshcha.cc
+  tls: false
+  type: vless
+  uuid: 1f917a51-84e3-4ce9-8681-6980ae9d38d2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 428
+  port: 443
+  server: nep.cryptoventura.online
+  servername: nep.cryptoventura.online
+  tls: true
+  type: vless
+  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 429
+  port: 443
+  server: mosaic.merlano.monster
+  servername: mosaic.merlano.monster
+  tls: true
+  type: vless
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+- alpn:
+  - h2
+  name: 🇷🇺 俄罗斯 | trojan | 430
+  password: loFIxnzejQ
+  port: 443
+  server: ru-1.krugvpn.me
+  skip-cert-verify: false
+  sni: n1.krugvpn.me
+  type: trojan
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 432
+  port: 443
+  reality-opts:
+    public-key: t7dd2ar4QX4JaQz2FvVjE44XLT0jj7Z-0raaAQ6Y9As
+    short-id: '!!str f822140f54644166'
+  server: g4.staticedge.cfd
+  servername: bg.edgemedia.lol
+  tls: false
+  type: vless
+  uuid: 2db48a26-c97d-40c3-b8e2-8f04f1cfb512
+- alpn:
+  - http%25252F1.1
+  name: 🇷🇺 俄罗斯 | vless | 434
+  network: ws
+  port: 443
+  server: files-qzgs.login.opendns.stream
+  servername: files-qzgs.login.opendns.stream
+  tls: true
+  type: vless
+  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  ws-opts:
+    path: '%2Forigin%2F246825491%2Ffetchfp=ios'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 437
+  port: 443
+  server: poplar.kryonix.space
+  servername: poplar.kryonix.space
+  tls: true
+  type: vless
+  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 3e99d50d5740985d
+  name: 🇷🇺 俄罗斯 | vless | 439
+  network: grpc
+  port: 443
+  server: nl-next.mediastvor.cc
+  servername: nl-next.mediastvor.cc
+  tls: true
+  type: vless
+  uuid: 4ab6762c-01e6-458e-b666-3759b149ae07
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 440
+  port: 443
+  server: elm.kryonix.space
+  servername: elm.kryonix.space
+  tls: true
+  type: vless
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 441
+  port: 443
+  server: ochre.merlano.monster
+  servername: ochre.merlano.monster
+  tls: true
+  type: vless
+  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
+- client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | vless | 443
+  port: 443
+  server: riverside.elvano.website
+  servername: riverside.elvano.website
+  tls: true
+  type: vless
+  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 467
+  name: 🇷🇺 俄罗斯 | vless | 444
   network: tcp
   port: 443
   reality-opts:
@@ -2936,63 +3389,18 @@ proxies:
   tls: false
   type: vless
   uuid: b8bc7065-dc18-4a1a-a376-e7385012cce9
-- client-fingerprint: firefox
+- client-fingerprint: edge
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 469
+  name: 🇷🇺 俄罗斯 | vless | 445
   port: 443
   reality-opts:
-    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
-    short-id: '!!str 165001f96060b6bd'
-  server: 168.113.141.180
-  servername: charts.larchstatic.com
+    public-key: bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY
+    short-id: '!!str 4098a82e9c343413'
+  server: de.chick-chirik.com
+  servername: de.chick-chirik.com
   tls: false
   type: vless
-  uuid: d6f86ea2-e932-1b5a-aa54-e5203d42c173
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 471
-  port: 443
-  reality-opts:
-    public-key: 4Su0-tgE1LOcvkrgkhbqwcSx0xP4dr5Wh6gvhtxg0Gk
-    short-id: '!!str 7935022d536cccb8'
-  server: food.ebaniyautist.com
-  servername: sun9-37.userapi.com
-  tls: false
-  type: vless
-  uuid: f1e221a2-b4bc-4e59-a8e7-81324788b377
-- alpn:
-  - http/1.1
-  name: 🇷🇺 俄罗斯 | vless | 472
-  network: ws
-  port: 443
-  server: stechnostore.life
-  servername: stechnostore.life
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 043b6cd2-fad5-461c-ae58-31d40ea7073f
-  ws-opts:
-    headers:
-      Host: stechnostore.life
-    path: '%2Fclient%2Freport%2F04c88cca7509%2Ffp=firefox'
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇷🇺RU_1|1.8MB/s
-  network: xhttp
-  port: '443'
-  server: ru1.meowcat.me
-  servername: ru1.meowcat.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-  xudp: true
+  uuid: 69c46bb3-f4dd-4ee8-8dc3-6c17e6586624
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: RU2｜机房｜低风险

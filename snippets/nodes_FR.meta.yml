@@ -128,7 +128,9 @@ proxies:
   network: ws
   port: 80
   server: 145.239.55.210
+  servername: ''
   skip-cert-verify: true
+  tls: false
   type: vmess
   uuid: 2bc80e77-9590-4ded-a48b-0eda493f611b
   ws-opts:
@@ -676,14 +678,46 @@ proxies:
     headers:
       Host: xzf.wzs.cs.do
     path: '%2F'
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷_FR_法国_IPV4
+  password: dongtaiwang.com
+  port: 24667
+  server: 62.210.124.132
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 🇫🇷FR_2|1.3MB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #9'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #10'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #11'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
@@ -692,32 +726,20 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #12'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #13'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #14'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 167.17.64.22
   type: ss
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯 | vless | 02
-  network: xhttp
-  port: 443
-  server: 45.67.215.59
-  servername: mama147.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
-  xhttp-opts:
-    host: mama147.baklajann.ru
-    mode: auto
-    path: /
 - name: 'FR_speednode_0007 #1'
   port: 6103
   server: 87.98.174.157
@@ -725,8 +747,48 @@ proxies:
   tls: true
   type: http
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇹🇷 土耳其 | vless | 42
+  network: tcp
+  packet-encoding: xudp
+  port: 2092
+  reality-opts:
+    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
+    short-id: '!!str 716b7eba38125f3a'
+  server: 185.71.216.177
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: ca21222b-caf1-4418-b404-345ea713daa4
+  x-toolall-mihomo: true
 - client-fingerprint: firefox
-  name: 🇫🇷 法国 | vless | 35
+  flow: xtls-rprx-vision
+  name: '08 🇫🇷 08 • франция #1 | mega v...'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: '!!str a8'
+  server: api.videodolina.cc
+  servername: api.videodolina.cc
+  tls: false
+  type: vless
+  uuid: 4ab6762c-01e6-458e-b666-3759b149ae07
+- client-fingerprint: chrome
+  name: 🇫🇷 France | 🌐 | [BL]
+  network: ws
+  port: 443
+  server: 3.169.9.125
+  servername: d14jyezfrcyf60.cloudfront.net
+  tls: true
+  type: vless
+  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  ws-opts:
+    headers:
+      Host: d14jyezfrcyf60.cloudfront.net
+- client-fingerprint: firefox
+  name: 🇫🇷 法国 | vless | 24
   network: xhttp
   port: 32202
   reality-opts:
@@ -739,9 +801,74 @@ proxies:
   uuid: 28148be2-61a7-4f36-8adb-030cc9f82bd0
   ws-opts:
     path: '%2FG3EEoH63'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇫🇷 France — #21'
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
+    short-id: '!!str a44ff7d2e80213c2'
+  server: 145.223.68.58
+  servername: www.cloudflare.com
+  tls: false
+  type: vless
+  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 05
+  name: 🇫🇷 法国 | vless | 101
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE
+    short-id: '!!str 69984b9e02545831'
+  server: 198.16.113.222
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: 98a24806-141a-43d3-b094-bd66c4eb93b8
+- client-fingerprint: unsafe
+  name: 🇫🇷
+  network: httpupgrade
+  port: 443
+  server: 104.21.28.121
+  servername: 3.66-02.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  ws-opts:
+    headers:
+      Host: 3.66-02.kdns.fr
+    path: '%2F75ORQgNr6jZIslIsSj'
+- client-fingerprint: chrome
+  name: '🇫🇷 #1'
+  network: xhttp
+  port: 443
+  server: ccccccc.88-02.kdns.fr
+  servername: ccccccc.88-02.kdns.fr
+  tls: true
+  type: vless
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  ws-opts:
+    headers:
+      Host: ccccccc.88-02.kdns.fr
+    path: /bFl7yoafRO0joTF3vH9t9dvE5mdOl
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国 | vless | 251
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+    short-id: '!!str 3d6eb45b18abfd6a'
+  server: 83.243.86.189
+  servername: www.tradingview.com
+  tls: false
+  type: vless
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 27
   network: tcp
   port: 23576
   reality-opts:
@@ -749,50 +876,381 @@ proxies:
     short-id: '!!str 01'
   server: 62.210.91.10
   servername: fuck.rkn
-  tls: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- client-fingerprint: unsafe
-  name: Server 4 Fast [FR]
-  network: ws
-  port: 14430
-  server: 138.124.70.41
-  servername: 138.124.70.41
   tls: false
   type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   ws-opts:
     headers:
-      Host: 138.124.70.41
-    path: '%2Fvless'
+      Host: /?TELEGRAM—MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI
 - client-fingerprint: chrome
-  name: 🇫🇷
-  network: ws
-  port: 443
-  server: ccb.cf.090227.xyz
-  servername: tvupaz5zgj3v.hostc.app
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: fb23213d-1353-41a9-a32a-b1b06ab1c354
-  ws-opts:
-    headers:
-      Host: tvupaz5zgj3v.hostc.app
-    path: '%2Fws-5f6123d8d0a7'
-- name: 'By #104'
+  name: 'By #378'
   network: xhttp
   port: 443
-  server: 151.101.36.201
+  server: 151.101.36.88
+  servername: accounts.fastly.com
+  tls: true
+  type: vless
+  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  ws-opts:
+    headers:
+      Host: ovd5.global.ssl.fastly.net
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇫🇷 #2'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: '!!str a8'
+  server: 189.74.117.24
+  servername: api.videodolina.cc
+  tls: false
+  type: vless
+  uuid: 99604a18-30df-473f-9aad-58ac518f904b
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇬🇧 英国 | vless | 17
+  network: tcp
+  port: 10444
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: '!!str 8debcf36f1cc69ff'
+  server: 138.124.125.193
+  servername: ads.x5.ru
+  tls: false
+  type: vless
+  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
+  ws-opts:
+    headers:
+      Host: ads.x5.ru
+- name: '🇫🇷 #3'
+  network: xhttp
+  port: 443
+  server: 151.101.36.61
   servername: accounts.fastly.com
   tls: true
   type: vless
   uuid: 9a46fb8c-fde6-492c-b5c6-8b44af0ce75f
   ws-opts:
     headers:
+      Host: ovd10.global.ssl.fastly.net
+    path: '%2F'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 106
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE
+    short-id: '!!str 69984b9e02545831'
+  server: 198.16.113.221
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: 98a24806-141a-43d3-b094-bd66c4eb93b8
+- client-fingerprint: chrome
+  name: 🇳🇱 荷兰 | vless | 265
+  network: ws
+  port: 443
+  server: 167.17.70.66
+  servername: fr-free.fastestrelay.com
+  tls: true
+  type: vless
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+  ws-opts:
+    headers:
+      Host: fr-free.fastestrelay.com
+    path: '%2F700gvl'
+- client-fingerprint: chrome
+  name: FR VLESS-04 | free-nodes
+  network: ws
+  port: 443
+  server: 3.169.9.125
+  servername: dkfsoyk9ju2as.cloudfront.net
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  ws-opts:
+    headers:
+      Host: dkfsoyk9ju2as.cloudfront.net
+    path: '%2F'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 43
+  network: tcp
+  port: 8080
+  reality-opts:
+    public-key: twCZ2ZSURqQA2oUep4h2aj_3yJEEagFSQByn26bWWkI
+    short-id: '!!str 94d9456c33'
+  server: 51.77.144.182
+  servername: icloud.com
+  tls: false
+  type: vless
+  uuid: 58ec8bba-fb99-4840-805c-1871cbec26f3
+  ws-opts:
+    headers:
+      Host: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+- alpn:
+  - h3
+  client-fingerprint: edge
+  name: 'By #399'
+  network: xhttp
+  port: 443
+  server: 151.101.36.2
+  servername: accounts.fastly.com
+  tls: true
+  type: vless
+  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  ws-opts:
+    headers:
+      Host: oh4.global.ssl.fastly.net
+    path: '%2F'
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '🇫🇷 #17'
+  network: xhttp
+  port: 443
+  server: 151.101.36.111
+  servername: accounts.fastly.com
+  tls: true
+  type: vless
+  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  ws-opts:
+    headers:
+      Host: ovd11.global.ssl.fastly.net
+    path: '%2F'
+- client-fingerprint: chrome
+  name: '🇫🇷 #5'
+  network: httpupgrade
+  port: 443
+  server: 3.66-02.kdns.fr
+  servername: 3.66-02.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  ws-opts:
+    headers:
+      Host: 3.66-02.kdns.fr
+    path: /75ORQgNr6jZIslIsSj
+- client-fingerprint: firefox
+  name: '🇫🇷 France | 🌐 | [BL] #5'
+  network: xhttp
+  port: 443
+  server: 151.101.36.201
+  servername: accounts.fastly.com
+  tls: true
+  type: vless
+  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  ws-opts:
+    headers:
       Host: oh6.global.ssl.fastly.net
+- client-fingerprint: chrome
+  name: 🇫🇷FR_198|565KB/s|B007-260618 [...
+  network: ws
+  port: 443
+  server: 94.247.142.1
+  servername: simIlarcaTerpillarPvet-j5H6x4-1.simIlar-caterPillar-pVet.worKers.deV
+  tls: true
+  type: vless
+  uuid: fd62968a-2e97-41ea-9aa0-aa61aed78955
+  ws-opts:
+    headers:
+      Host: simIlarcaTerpillarPvet-j5H6x4-1.simIlar-caterPillar-pVet.worKers.deV
+    path: '%2F'
+- name: 🇫🇷FR_246|692KB/s|M003-260806 [...
+  network: ws
+  port: 80
+  server: acm.org
+  tls: false
+  type: vless
+  uuid: ec24cde1-6bd9-4b69-baf7-270e8aabd6dd
+  ws-opts:
+    headers:
+      Host: rayAN21-6yU73878-v3.raYAn-21.woRKers.dEV
+    path: '%2F%3Fed%3D2560'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇫🇷 #6'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: CMTA5uuaIVIeqHslZMT3CbFwP8F5ysMLii72ybsTlyY
+    short-id: '!!str e2a4c6b8'
+  server: 31.76.68.86
+  servername: lyon.lalibobi.online
+  tls: false
+  type: vless
+  uuid: 7d718630-7a1a-4af8-9332-aa0610634e8a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷207527
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: kBTMVLCNE0jjwuJF6H5-65l5Pe0QToS0Hg-9Tmaa7Sk
+    short-id: '!!str 1a2b3c4d'
+  server: 103.82.101.94
+  servername: www.porsche.com
+  tls: false
+  type: vless
+  uuid: 5c32201a-6c0e-451b-8f0a-24b4bd40df59
+- alpn:
+  - h3
+  client-fingerprint: safari
+  name: '🇫🇷 France | 🌐 | [BL] #7'
+  network: xhttp
+  port: 443
+  server: 151.101.36.2
+  servername: accounts.fastly.com
+  tls: true
+  type: vless
+  uuid: ad9a885d-93bb-48e3-9937-57f1116b64e3
+  ws-opts:
+    headers:
+      Host: oh4.global.ssl.fastly.net
+    path: '%2F'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: '🇫🇷 #7'
+  network: grpc
+  port: 443
+  server: a.55-p1.kdns.fr
+  servername: a.55-p1.kdns.fr
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- client-fingerprint: android
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 134
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: '!!str a8'
+  server: 189.74.117.24
+  servername: api.videodolina.cc
+  tls: false
+  type: vless
+  uuid: 3cdf6618-2b99-422a-b4bd-cf88b4201cac
+- name: '🇫🇷 #9'
+  network: ws
+  port: 2052
+  server: 188.114.97.6
+  tls: false
+  type: vless
+  uuid: 47fcef29-ab4e-4aa6-932b-d95a18f28a4e
+  ws-opts:
+    headers:
+      Host: zb1zi.s3nx.dyz.hh.vavava.kdns.fr
+    path: '%2F%3Fed%3D2560'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇫🇷 #10'
+  network: ws
+  port: 443
+  server: 3.169.9.125
+  servername: d14jyezfrcyf60.cloudfront.net
+  tls: true
+  type: vless
+  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  ws-opts:
+    headers:
+      Host: d14jyezfrcyf60.cloudfront.net
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 🇫🇷 法国 | vless | 52
+  network: tcp
+  port: 22413
+  reality-opts:
+    public-key: ZmypNzB5eDiTrqkQUKmOVa_Ctvc6TQXumygE8G0AOjI
+    short-id: '!!str 69dca8ad'
+  server: 152.89.253.167
+  servername: cdn.samsung.com
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '🇫🇷 France | 🌐 | [BL] #9'
+  network: xhttp
+  port: 443
+  server: 151.101.36.88
+  servername: accounts.fastly.com
+  tls: true
+  type: vless
+  uuid: ad9a885d-93bb-48e3-9937-57f1116b64e3
+  ws-opts:
+    headers:
+      Host: ovd5.global.ssl.fastly.net
+    path: '%2F'
+- client-fingerprint: chrome
+  name: '🇫🇷 #11'
+  network: ws
+  port: 443
+  server: ccb.cf.090227.xyz
+  servername: attach-three-rat-finances.trycloudflare.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: fb23213d-1353-41a9-a32a-b1b06ab1c354
+  ws-opts:
+    headers:
+      Host: attach-three-rat-finances.trycloudflare.com
+    path: '%2Fws-5f6123d8d0a7'
+- alpn:
+  - http/1.1
+  client-fingerprint: edge
+  name: '🇫🇷 France | 🌐 | [BL] #10'
+  network: ws
+  port: 443
+  server: 3.169.9.125
+  servername: d1m31xp31bswc2.cloudfront.net
+  tls: true
+  type: vless
+  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  ws-opts:
+    headers:
+      Host: d1m31xp31bswc2.cloudfront.net
+    path: '%2F'
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '🇫🇷 #19'
+  network: xhttp
+  port: 443
+  server: 151.101.36.88
+  servername: accounts.fastly.com
+  tls: true
+  type: vless
+  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  ws-opts:
+    headers:
+      Host: ovd5.global.ssl.fastly.net
     path: '%2F'
 - client-fingerprint: firefox
-  name: 🇸🇪 瑞典 | vless | 31
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 76
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: B97Gg7DpnBdFsHiCdOIQ6CGx17hcZYj2gEGNxnJ730c
+    short-id: '!!str '
+  server: 31.59.105.137
+  servername: paris.freegate.win
+  tls: false
+  type: vless
+  uuid: 8f9c04c9-5c94-495e-9452-ab8b7a8af1bc
+- client-fingerprint: firefox
+  name: 🇸🇪 瑞典 | vless | 37
   network: xhttp
   port: 2083
   reality-opts:
@@ -807,401 +1265,39 @@ proxies:
     headers:
       Host: uu4bf9ej9uvn.billhalves.net
     path: /lxmcgkwlcq
-- client-fingerprint: chrome
-  name: 法国_110612118
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-  tls: true
-  type: vless
-  uuid: 699ad8c7-ecdb-4897-a106-8533d2685be2
-  ws-opts:
-    headers:
-      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-    path: '%2F%40Marisa_kristi'
-- alpn:
-  - h3
-  client-fingerprint: safari
-  name: '🇫🇷 #7'
-  network: xhttp
-  port: 443
-  server: 151.101.36.246
-  servername: accounts.fastly.com
-  tls: true
-  type: vless
-  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
-  ws-opts:
-    headers:
-      Host: ovd12.global.ssl.fastly.net
-    path: '%2F'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 133
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
-    short-id: '!!str a44ff7d2e80213c2'
-  server: 145.223.68.58
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇺🇸 美国 | vless | 232
-  network: tcp
-  port: 26352
-  reality-opts:
-    public-key: 9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY
-    short-id: '!!str cdba94063c08331c'
-  server: 31.22.111.169
-  servername: www.microsoft.com
-  tls: false
-  type: vless
-  uuid: 11e17138-13af-487e-99f6-09d3589ce24d
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 101
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE
-    short-id: '!!str 69984b9e02545831'
-  server: 198.16.113.220
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 98a24806-141a-43d3-b094-bd66c4eb93b8
 - alpn:
   - http/1.1
-  client-fingerprint: chrome
-  name: '🇫🇷 #24'
-  network: ws
-  port: 443
-  server: 3.169.9.125
-  servername: d1afk2ndm8pox3.cloudfront.net
-  tls: true
-  type: vless
-  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
-  ws-opts:
-    headers:
-      Host: d1afk2ndm8pox3.cloudfront.net
-    path: '%2F'
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: grpc-common3
-  name: '[OpenRay] 🇫🇷FR-9'
-  network: grpc
-  port: 35108
-  reality-opts:
-    public-key: X_lOw5Zz4SJBa1cRHV4dAq5msYE-ClY5-WNcBmBWRxg
-    short-id: '!!str 52add08b86a5ccea'
-  server: 152.228.139.33
-  servername: www.nvidia.com
-  tls: false
-  type: vless
-  uuid: 81dc0b61-f9fe-4ad6-8b4e-b8c067b73712
-- client-fingerprint: chrome
-  name: '🇫🇷 #5'
+  client-fingerprint: android
+  name: '🇫🇷 #14'
   network: xhttp
   port: 443
-  server: ooo.000-3.kdns.fr
-  servername: ooo.000-3.kdns.fr
+  server: 104.21.28.232
+  servername: ccccc.88-02.kdns.fr
   tls: true
   type: vless
   uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
   ws-opts:
     headers:
-      Host: ooo.000-3.kdns.fr
-    path: /QXmGxE0L5EiNTZSLayF79ecS
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: grpc_common3
-  name: 🇫🇷 | @WhiteDNS | FR81|27.1MB/s...
-  network: grpc
-  port: 51671
-  reality-opts:
-    public-key: -5PowNUY37Pi01YKO9fjRTrum1m_9n6XauaPDpmOJzU
-    short-id: '!!str 2fed44d8c59f7e71'
-  server: 152.228.139.33
-  servername: www.sony.com
-  tls: false
-  type: vless
-  uuid: 75cc7568-abb0-46a8-88be-8137d3c647d4
+      Host: ccccc.88-02.kdns.fr
+    path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
 - alpn:
-  - h2
   - http/1.1
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 136
-  port: 2087
-  server: hageh.starmizban.ir
-  servername: ca55679ab64740e0.fekr-nakonam.ir
-  tls: true
-  type: vless
-  uuid: ccb4f3c0-3ac6-402b-9bf9-a12e86e0cc07
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 108
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE
-    short-id: '!!str 69984b9e02545831'
-  server: 198.16.113.222
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 98a24806-141a-43d3-b094-bd66c4eb93b8
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 122
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: '!!str e6'
-  server: 161.97.160.224
-  servername: passport.yandex.ru
-  tls: false
-  type: vless
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  ws-opts:
-    headers:
-      Host: passport.yandex.ru
-- client-fingerprint: random
-  name: 🇮🇳 印度 | vless | 19
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: PuAGLfJy6cu1TNoHuKIKSxPetCbZI41fc8hQDjWPIAU
-    short-id: '!!str 9980e0609b0d3891'
-  server: 194.61.31.126
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 1d4e18bd-1f26-4915-b35a-7ace4826e76a
-  ws-opts:
-    headers:
-      Host: www.apple.com
-- client-fingerprint: firefox
-  name: 🇫🇷 法国 | vless | 22
-  network: xhttp
-  port: 37783
-  reality-opts:
-    public-key: tQeEamJmYVUUfjRLX7ETvMnPj4DrHzRhR5TI684oYgg
-    short-id: '!!str 21569dd6'
-  server: 62.210.70.194
-  servername: www.yahoo.com
-  tls: false
-  type: vless
-  uuid: a289c660-1b12-432b-a06c-c2ae469272b0
-  ws-opts:
-    path: '%2FOCrp5Ajs'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '04 🇫🇷 04 • франция #1 | mega v...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: '!!str a8'
-  server: api.videodolina.cc
-  servername: api.videodolina.cc
-  tls: false
-  type: vless
-  uuid: 31d0f8a6-3dac-4f89-b2f1-aca50f293f70
-- alpn:
-  - h3
-  name: '🇫🇷 #8'
-  network: xhttp
-  port: 443
-  server: c.88-02.kdns.fr
-  servername: c.88-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  ws-opts:
-    headers:
-      Host: c.88-02.kdns.fr
-    path: '%2FnD2OP0o6gTVDnxlb'
-- name: '🇫🇷 #9'
-  network: ws
-  port: 443
-  server: 178.130.46.211
-  servername: t5pmr.mail-node.gfw.kdns.fr
-  tls: true
-  type: vless
-  uuid: 26524cce-d514-4014-a426-365fb266a14d
-  ws-opts:
-    headers:
-      Host: t5pmr.mail-node.gfw.kdns.fr
-    path: '%2Fdanfeng%3Fed%3D2560'
-- alpn:
-  - h3
-  client-fingerprint: ios
-  name: 🏳️ Fastly | vless | 20
-  network: xhttp
-  port: 443
-  server: 151.101.36.61
-  servername: accounts.fastly.com
-  tls: true
-  type: vless
-  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
-  ws-opts:
-    headers:
-      Host: ovd10.global.ssl.fastly.net
-    path: '%2F'
-- client-fingerprint: chrome
-  name: 🇫🇷FR_181|962KB/s|M003-260806 [...
-  network: ws
-  port: 2083
-  server: 27.50.49.154
-  servername: proxy-34l.pages.dev
-  tls: true
-  type: vless
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  ws-opts:
-    headers:
-      Host: proxy-34l.pages.dev
-    path: '%2F'
-- client-fingerprint: chrome
-  name: '🇫🇷 #10'
-  network: xhttp
-  port: 443
-  server: ccc.88-02.kdns.fr
-  servername: ccc.88-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  ws-opts:
-    headers:
-      Host: ccc.88-02.kdns.fr
-    path: /czTFOTUIUFby5SWG0UxqQZDet5H
-- client-fingerprint: chrome
   name: '🇫🇷 #15'
-  network: xhttp
-  port: 443
-  server: 151.101.36.61
-  servername: accounts.fastly.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
-  ws-opts:
-    headers:
-      Host: ovd10.global.ssl.fastly.net
-    path: /?@MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI?ed=2048
-- client-fingerprint: chrome
-  name: 法国_110612177
   network: ws
-  port: 52014
-  server: 57.129.130.34
-  servername: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
+  port: 2096
+  server: 191.217.215.228
+  servername: st3b6e5.rumedia-cdn.com
   tls: true
   type: vless
-  uuid: d44da6cd-10d2-4189-a167-49e9f35c7143
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   ws-opts:
     headers:
-      Host: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
-    path: '%2F%40Marisa_kristi'
-- client-fingerprint: chrome
-  name: 法国_110719174
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: a1324b20-596e-4c9e-9538-97322bac22f0
-  ws-opts:
-    headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-    path: '%2F%40Marisa_kristi'
-- client-fingerprint: safari
-  name: '🇫🇷 France | 🌐 | [BL] #2'
-  network: xhttp
-  port: 443
-  server: 151.101.36.88
-  servername: accounts.fastly.com
-  tls: true
-  type: vless
-  uuid: ad9a885d-93bb-48e3-9937-57f1116b64e3
-  ws-opts:
-    headers:
-      Host: ovd5.global.ssl.fastly.net
-    path: '%2F'
-- client-fingerprint: chrome
-  name: '🇫🇷 #12'
-  network: ws
-  port: 443
-  server: fr-free.fastestrelay.com
-  servername: fr-free.fastestrelay.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-  ws-opts:
-    headers:
-      Host: fr-free.fastestrelay.com
-    path: /700gvl?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
-- client-fingerprint: chrome
-  name: '🇫🇷 France | 🌐 | [BL] #3'
-  network: xhttp
-  port: 443
-  server: 151.101.36.2
-  servername: accounts.fastly.com
-  tls: true
-  type: vless
-  uuid: ad9a885d-93bb-48e3-9937-57f1116b64e3
-  ws-opts:
-    headers:
-      Host: oh4.global.ssl.fastly.net
-    path: /
-- alpn:
-  - h2
-  name: 🇷🇺 俄罗斯 | trojan | 478
-  network: tcp
-  password: cWM5aWtWR9
-  port: 8443
-  server: ru-1.krugvpn.me
-  skip-cert-verify: false
-  sni: ru-1.krugvpn.me
-  type: trojan
-- alpn:
-  - http/1.1
-  name: '🇫🇷 #13'
-  network: ws
-  port: 443
-  server: 108.158.198.2
-  servername: dkfsoyk9ju2as.cloudfront.net
-  tls: true
-  type: vless
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  ws-opts:
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-    path: '%2F'
-- client-fingerprint: chrome
-  name: 🇫🇷FR_164|527KB/s|B007-260618 [...
-  network: ws
-  port: 2083
-  server: 154.218.15.250
-  servername: proxy-1cu.pages.dev
-  tls: true
-  type: vless
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  ws-opts:
-    headers:
-      Host: proxy-1cu.pages.dev
-    path: '%2F'
+      Host: st3b6e5.rumedia-cdn.com
+    path: '%2Fcdn%2Fv3%2Flive'
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: FR VLESS-11 | free-nodes
+  name: '🇫🇷 #16'
   network: ws
   port: 443
   server: 3.169.9.125
@@ -1213,185 +1309,82 @@ proxies:
     headers:
       Host: d1aedflfr97jes.cloudfront.net
     path: '%2F'
-- client-fingerprint: firefox
-  name: '🇫🇷 France | 🌐 | [BL] #4'
-  network: xhttp
-  port: 443
-  server: 151.101.36.246
-  servername: accounts.fastly.com
-  tls: true
-  type: vless
-  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
-  ws-opts:
-    headers:
-      Host: ovd12.global.ssl.fastly.net
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇫🇷 #17'
-  network: xhttp
-  port: 443
-  server: ccccc.88-02.kdns.fr
-  servername: ccccc.88-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  ws-opts:
-    path: '%2F1GW9HhXbMLBqRcqr4PeJdwP0bZt'
 - client-fingerprint: chrome
-  name: 🇩🇪 德国 | vless | 52
-  network: xhttp
-  port: 8446
-  reality-opts:
-    public-key: 1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q
-    short-id: '!!str bcefc042d39188e0'
-  server: 177.3.213.177
-  servername: yastatic.net
-  tls: false
-  type: vless
-  uuid: 43add026-128a-47d3-a403-b3875b4638db
-  ws-opts:
-    path: /somonxh
-- alpn:
-  - h3
-  name: '🇫🇷 #19'
-  network: xhttp
-  port: 443
-  server: ccc.88-02.kdns.fr
-  servername: ccc.88-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  ws-opts:
-    headers:
-      Host: ccc.88-02.kdns.fr
-    path: '%2FczTFOTUIUFby5SWG0UxqQZDet5H'
-- client-fingerprint: firefox
-  name: '🇫🇷 #20'
-  network: httpupgrade
-  port: 443
-  server: 104.21.28.121
-  servername: 3.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  ws-opts:
-    headers:
-      Host: 3.66-02.kdns.fr
-    path: /75ORQgNr6jZIslIsSj
-- client-fingerprint: firefox
-  name: '🇫🇷 #21'
+  name: FR VLESS-09 | free-nodes
   network: ws
   port: 443
   server: 3.169.9.125
-  servername: djzrntowvoo42.cloudfront.net
+  servername: d14jyezfrcyf60.cloudfront.net
   tls: true
   type: vless
   uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
   ws-opts:
     headers:
-      Host: djzrntowvoo42.cloudfront.net
-- client-fingerprint: firefox
-  name: '🇫🇷 France | 🌐 | [BL] #5'
-  network: xhttp
+      Host: d14jyezfrcyf60.cloudfront.net
+    path: '%2F'
+- client-fingerprint: chrome
+  name: '🇫🇷 #18'
+  network: ws
   port: 443
-  server: 151.101.36.111
-  servername: accounts.fastly.com
+  server: ccb.cf.090227.xyz
+  servername: tvupaz5zgj3v.hostc.app
+  skip-cert-verify: false
   tls: true
   type: vless
-  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  uuid: fb23213d-1353-41a9-a32a-b1b06ab1c354
   ws-opts:
     headers:
-      Host: ovd11.global.ssl.fastly.net
+      Host: tvupaz5zgj3v.hostc.app
+    path: '%2Fws-5f6123d8d0a7'
 - alpn:
+  - h2
   - http/1.1
   client-fingerprint: chrome
-  name: '🇫🇷 #22'
-  network: ws
-  port: 443
-  server: 3.169.9.125
-  servername: d4afoyczh5tek.cloudfront.net
+  flow: xtls-rprx-vision
+  name: 🇫🇷 @NamiraConfigs
+  port: 2087
+  server: hageh.starmizban.ir
+  servername: ca55679ab64740e0.fekr-nakonam.ir
   tls: true
   type: vless
-  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
-  ws-opts:
-    headers:
-      Host: d4afoyczh5tek.cloudfront.net
-    path: '%2F'
-- alpn:
-  - h3
-  client-fingerprint: edge
-  name: '🇫🇷 #23'
+  uuid: ccb4f3c0-3ac6-402b-9bf9-a12e86e0cc07
+- client-fingerprint: firefox
+  name: '🇫🇷 France | 🌐 | [BL] #13'
   network: xhttp
   port: 443
-  server: 151.101.36.111
+  server: 151.101.36.2
   servername: accounts.fastly.com
   tls: true
   type: vless
   uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
   ws-opts:
     headers:
-      Host: ovd11.global.ssl.fastly.net
-    path: '%2F'
+      Host: oh4.global.ssl.fastly.net
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '15 🇫🇷 15 • франция #1 | mega v...'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: '!!str a8'
-  server: api.videodolina.cc
-  servername: api.videodolina.cc
-  tls: false
-  type: vless
-  uuid: 458eaa82-01eb-459c-a101-f4b95202178f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 112
+  name: 🇫🇷 法国 | vless | 108
   network: tcp
   port: 8443
   reality-opts:
     public-key: 8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE
     short-id: '!!str 69984b9e02545831'
-  server: 198.16.113.219
+  server: 198.16.113.220
   servername: www.apple.com
   tls: false
   type: vless
-  uuid: e3e0e1c3-599e-4ae1-8ad4-d9e90effacc4
-  ws-opts:
-    headers:
-      Host: www.apple.com
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇫🇷 France | 🌐 | [BL] #6'
-  network: xhttp
-  port: 443
-  server: 151.101.36.88
-  servername: accounts.fastly.com
-  tls: true
-  type: vless
-  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
-  ws-opts:
-    headers:
-      Host: ovd5.global.ssl.fastly.net
-    path: '%2F'
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇫🇷 #25'
+  uuid: 98a24806-141a-43d3-b094-bd66c4eb93b8
+- name: Server 20 [FR]
   network: ws
-  port: 443
-  server: 3.169.9.125
-  servername: djzrntowvoo42.cloudfront.net
+  port: 2053
+  server: 141.101.120.172
+  servername: demsnp.welnax.ir
   tls: true
   type: vless
-  uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
+  uuid: cc05513b-39fb-2d7c-4adb-9235906eedb8
   ws-opts:
     headers:
-      Host: djzrntowvoo42.cloudfront.net
-    path: '%2F'
+      Host: demsnp.welnax.ir
+    path: '%2Fd0420e4972'
 - name: 🇫🇷 法国 | vless | 01
   network: ws
   port: 2052
@@ -1416,17 +1409,7 @@ proxies:
     headers:
       Host: https.http.www.net.com.ramseyv2.ir.
     path: /d3d3LmlyYW5ob3N0LmNvbQ==?ed=2560
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 04
-  network: tcp
-  port: '22324'
-  server: 45.80.215.8
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- name: 🇫🇷 法国 | vless | 07
+- name: 🇫🇷 法国 | vless | 04
   network: tcp
   port: 1001
   reality-opts:
@@ -1437,32 +1420,21 @@ proxies:
   tls: false
   type: vless
   uuid: 7e5e965f-8268-4ec2-87a6-4387152e11c3
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 08
-  network: ws
-  port: '80'
-  server: 145.239.55.210
+- client-fingerprint: ''
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 05
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 172.99.189.133
+  servername: cloudflare.com
   tls: false
-  type: vmess
-  uuid: c5443f55-d405-4990-ac36-8fd83ae2c17e
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
-    path: /
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国 | vmess | 09
-  network: tcp
-  port: 1270
-  server: 91.134.35.72
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 10
+  name: 🇫🇷 法国 | vmess | 06
   network: ws
   port: '20287'
   server: 147.135.213.72
@@ -1473,51 +1445,17 @@ proxies:
     path: /bp-vmess
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国 | vmess | 11
+  name: 🇫🇷 法国 | vmess | 07
   network: tcp
-  port: '1270'
-  server: 162.19.82.57
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 15
-  network: tcp
-  port: 1270
-  server: 23.162.152.127
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: ''
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 16
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 172.99.189.133
-  servername: cloudflare.com
+  port: 22324
+  server: 45.80.215.8
+  servername: ''
   tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - client-fingerprint: ''
   flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 18
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 167.17.64.176
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: ''
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 19
+  name: 🇫🇷 法国 | vless | 09
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -1527,45 +1465,29 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇫🇷 法国 | trojan | 20
-  password: e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad
-  port: 80
-  server: 51.91.11.29
-  sni: asriran.com
-  type: trojan
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 25
-  network: tcp
-  port: '1270'
-  server: 46.105.222.156
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 27
-  network: tcp
-  port: 1270
-  server: 172.99.189.239
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: 🇫🇷 法国 | vless | 28
-  network: tcp
-  port: 22413
+- client-fingerprint: ''
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 12
+  port: 52014
   reality-opts:
-    public-key: ZmypNzB5eDiTrqkQUKmOVa_Ctvc6TQXumygE8G0AOjI
-    short-id: '!!str 69dca8ad'
-  server: 152.89.253.167
-  servername: cdn.samsung.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 167.17.64.176
+  servername: cloudflare.com
   tls: false
   type: vless
-  uuid: 88888888-8888-8888-8888-888888888888
-- name: 🇫🇷 法国 | vless | 29
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | vmess | 13
+  network: tcp
+  port: 1270
+  server: 23.162.152.127
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇫🇷 法国 | vless | 16
   network: ws
   port: 80
   server: 152.228.162.19
@@ -1574,7 +1496,103 @@ proxies:
   uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   ws-opts:
     path: /vless/
-- name: 🇫🇷 法国 | vless | 34
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | vmess | 17
+  network: tcp
+  port: '1270'
+  server: 172.99.189.239
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  name: 🇫🇷 法国 | vless | 18
+  port: 37783
+  reality-opts:
+    public-key: tQeEamJmYVUUfjRLX7ETvMnPj4DrHzRhR5TI684oYgg
+    short-id: '!!str 21569dd6'
+  server: 62.210.70.194
+  servername: www.yahoo.com
+  tls: false
+  type: vless
+  uuid: a289c660-1b12-432b-a06c-c2ae469272b0
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | vmess | 25
+  network: tcp
+  port: '1270'
+  server: 162.19.82.57
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | vmess | 26
+  network: tcp
+  port: 1270
+  server: 91.134.35.72
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | vmess | 28
+  network: ws
+  port: 80
+  server: 51.159.2.152
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 43587dc1-34f1-4254-ab90-56507e72d7a8
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- name: 🇫🇷 法国 | vless | 31
+  network: ws
+  port: 2025
+  server: 88.151.197.87
+  tls: false
+  type: vless
+  uuid: 1697852e-cd5c-472d-b377-0def0f301d98
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | vmess | 33
+  network: tcp
+  port: '1270'
+  server: 46.105.222.156
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇫🇷 法国 | trojan | 35
+  password: e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad
+  port: 80
+  server: 51.91.11.29
+  sni: namayesh.com
+  type: trojan
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 36
+  network: tcp
+  port: 9543
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: '!!str 123abcdf'
+  server: 195.216.168.101
+  servername: storage.yandexcloud.net
+  tls: false
+  type: vless
+  uuid: 920b3cd9-4f82-4669-bbd2-d4a28b9052c6
+  ws-opts:
+    headers:
+      Host: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+- name: 🇫🇷 法国 | vless | 42
   network: ws
   port: 20443
   server: 147.45.42.73
@@ -1586,58 +1604,24 @@ proxies:
     headers:
       Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
     path: '%2F%40Marisa_kristifp=chrome'
-- name: 🇫🇷 法国 | vless | 36
-  network: ws
-  port: 2025
-  server: 88.151.197.87
-  tls: false
-  type: vless
-  uuid: 1697852e-cd5c-472d-b377-0def0f301d98
-  ws-opts:
-    path: /
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 41
+- flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 51
+  network: tcp
   port: 9543
   reality-opts:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: '!!str 123abcdf'
-  server: 195.216.169.182
+  server: 195.216.169.229
   servername: storage.yandexcloud.net
   tls: false
   type: vless
   uuid: 920b3cd9-4f82-4669-bbd2-d4a28b9052c6
-- alterId: 0
-  cipher: none
-  name: 🇫🇷 法国 | vmess | 45
-  network: ws
-  port: '80'
-  server: 54.37.131.126
-  tls: false
-  type: vmess
-  uuid: 6deef9ad-1357-443d-f95c-cb18952c20b3
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
-    path: /
-- name: 🇫🇷 法国 | trojan | 54
+- name: 🇫🇷 法国 | trojan | 56
   password: 0f5e6d9a-49af-4bc0-b04b-503102382144
   port: 443
   server: 51.195.219.173
   sni: ukt1.sshocean.net
   type: trojan
-- name: 🇫🇷 法国 | vless | 56
-  network: ws
-  port: 443
-  server: 132.243.204.84
-  servername: xzf.wzs.cs.do
-  tls: true
-  type: vless
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
-  ws-opts:
-    headers:
-      Host: xzf.wzs.cs.do
-    path: '%2Ffp=chrome'
 - flow: xtls-rprx-vision
   name: 🇫🇷 法国 | vless | 57
   network: tcp
@@ -1650,10 +1634,24 @@ proxies:
   tls: false
   type: vless
   uuid: 4bdeee92-97e8-414d-bef6-ec1d5e2ab73b
-- name: 🇫🇷 法国 | vless | 58
+- alpn:
+  - http/1.1
+  name: 🇫🇷 法国 | vless | 58
   network: ws
   port: 443
-  server: 31.59.103.137
+  server: 31.58.76.56
+  servername: lagoon.gerqix.online
+  tls: false
+  type: vless
+  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+  ws-opts:
+    headers:
+      Host: lagoon.gerqix.online
+    path: '%2Fapi%2Fde5%2Fstreamfp=firefoxsecurity=tls'
+- name: 🇫🇷 法国 | vless | 59
+  network: ws
+  port: 443
+  server: 95.182.96.146
   servername: xzf.wzs.cs.do
   tls: true
   type: vless
@@ -1662,7 +1660,7 @@ proxies:
     headers:
       Host: xzf.wzs.cs.do
     path: '%2Ffp=chrome'
-- name: 🇫🇷 法国 | vless | 59
+- name: 🇫🇷 法国 | vless | 60
   network: ws
   port: 8443
   server: 57.128.183.82
@@ -1674,7 +1672,110 @@ proxies:
     headers:
       Host: senflarelink-node-wj1gsa.pages.dev
     path: '%2Fflow%3Dfp%3Dchromefp=chrome'
-- name: 🇫🇷 法国 | vless | 60
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 61
+  port: 443
+  reality-opts:
+    public-key: N7-8gTvGWReIhj4nqtXxgHQ_PvfGVKpKcfnTSP1mtD0
+    short-id: '!!str ef66e2273a19a678'
+  server: 194.122.84.19
+  servername: frfr.nursatkurylys.kz
+  tls: false
+  type: vless
+  uuid: 8a8f65ab-e50c-4003-a05a-f4767166e334
+- name: 🇫🇷 法国 | vless | 62
+  network: ws
+  port: 443
+  server: 31.59.103.137
+  servername: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: '%2Ffp=chrome'
+- name: 🇫🇷 法国 | trojan | 63
+  password: 6e3b4240-38f9-4321-9b3c-bc669a34b848
+  port: 443
+  server: 141.94.76.177
+  type: trojan
+- name: 🇫🇷 法国 | vless | 67
+  network: ws
+  port: 443
+  server: 132.243.204.84
+  servername: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: '%2Ffp=chrome'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 68
+  port: 2083
+  reality-opts:
+    public-key: WbgtxLlo2gmTzB4Wzxgh_U7G97d4ENTS10fYIoujET4
+    short-id: '!!str 0123456789abcdef'
+  server: 20.19.83.143
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: 52a5a29f-c162-411a-8a37-a3f11b0dc537
+- name: 🇫🇷 法国 | vless | 72
+  network: ws
+  port: 443
+  server: 51.38.44.17
+  servername: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: '%2Ffp=chrome'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 73
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ZnlCl_Jc2dV5-KK_ymmMcEDoe5lPyZ-5z_LGMRoiNTU
+    short-id: '!!str b87063a35aaa942e'
+  server: 51.255.71.16
+  servername: www.booking.com
+  tls: false
+  type: vless
+  uuid: 43488128-319e-f480-64ea-0acdc712e2a8
+- client-fingerprint: chrome
+  name: 🇫🇷 法国 | vless | 75
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: v3EwzA9RIIh5Ndxm-gypRY6RCJhOpQ-2WO7KaH8nsC8
+    short-id: '!!str eab26c4a32'
+  server: 157.173.127.225
+  servername: analytics.google.com
+  tls: false
+  type: vless
+  uuid: 11beaf11-726d-4c11-8ce9-27308c1c608c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 77
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: GcraWawjMdjBJLD_HvSZ3BQuHvFnSWjbesCkMeCaITY
+    short-id: '!!str 5b4a12ef7e1694dd'
+  server: 31.97.199.38
+  servername: africamediaconnect.fr
+  tls: false
+  type: vless
+  uuid: a0751487-f7c2-4b59-8cee-99b80bbbaf33
+- name: 🇫🇷 法国 | vless | 78
   network: ws
   port: 443
   server: 149.202.58.99
@@ -1685,19 +1786,7 @@ proxies:
   uuid: b585dc5e-55bf-4a8b-913a-27c9ccac05c3
   ws-opts:
     path: '%2Fvws%2F'
-- name: 🇫🇷 法国 | vless | 61
-  network: ws
-  port: 443
-  server: 92.118.168.112
-  servername: xzf.wzs.cs.do
-  tls: true
-  type: vless
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
-  ws-opts:
-    headers:
-      Host: xzf.wzs.cs.do
-    path: '%2Ffp=chrome'
-- name: 🇫🇷 法国 | vless | 63
+- name: 🇫🇷 法国 | vless | 81
   network: ws
   port: 8443
   server: 31.56.228.210
@@ -1711,174 +1800,31 @@ proxies:
     path: '%2Fflow%3Dfp%3Dchromefp=chrome'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 64
-  port: 2083
+  name: 🇫🇷 法国 | vless | 83
+  port: 443
   reality-opts:
-    public-key: WbgtxLlo2gmTzB4Wzxgh_U7G97d4ENTS10fYIoujET4
-    short-id: '!!str 0123456789abcdef'
-  server: 20.19.83.143
-  servername: www.apple.com
+    public-key: J6mIdFX4vQDp7UrqzuqaiIkiWu8MGFI1cgM7URcf50E
+    short-id: '!!str e0ac34bb304ec6e5'
+  server: 135.126.18.2
+  servername: fr.static-s3.org
   tls: false
   type: vless
-  uuid: 52a5a29f-c162-411a-8a37-a3f11b0dc537
-- name: 🇫🇷 法国 | vless | 71
-  network: ws
-  port: 443
-  server: 51.38.44.17
-  servername: xzf.wzs.cs.do
-  tls: true
-  type: vless
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
-  ws-opts:
-    headers:
-      Host: xzf.wzs.cs.do
-    path: '%2Ffp=chrome'
+  uuid: 69795cb7-77be-4b9a-8e1f-66a4d75b3e0b
 - alpn:
   - http/1.1
-  name: 🇫🇷 法国 | vless | 73
-  network: ws
-  port: 443
-  server: 31.58.76.56
-  servername: lagoon.gerqix.online
-  tls: false
-  type: vless
-  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
-  ws-opts:
-    headers:
-      Host: lagoon.gerqix.online
-    path: '%2Fapi%2Fde5%2Fstreamfp=firefoxsecurity=tls'
-- name: 🇫🇷 法国 | trojan | 75
-  password: 6e3b4240-38f9-4321-9b3c-bc669a34b848
-  port: 443
-  server: 141.94.76.177
-  type: trojan
-- name: 🇫🇷 法国 | vless | 77
-  network: ws
-  port: 443
-  server: 217.60.252.49
-  servername: xzf.wzs.cs.do
-  tls: true
-  type: vless
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
-  ws-opts:
-    headers:
-      Host: xzf.wzs.cs.do
-    path: '%2Ffp=chrome'
-- name: 🇫🇷 法国 | vless | 79
-  network: grpc
-  port: 443
-  server: 205.237.105.147
-  servername: g2.cdnconnect.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 42e7accd-8b78-4265-8ad9-79e6f60e9916
-- name: 🇫🇷 法国 | vless | 80
-  network: ws
-  port: 8443
-  server: 37.59.97.136
-  servername: wvdi9kuh.bqjk41e0gtbj1fg244d7.workers.dev
-  tls: false
-  type: vless
-  uuid: 037db5a7-051f-4ac9-844d-703d087a3984
-  ws-opts:
-    headers:
-      Host: wvdi9kuh.bqjk41e0gtbj1fg244d7.workers.dev
-    path: '%2Fsecurity=tls'
-- name: 🇫🇷 法国 | vless | 81
-  network: ws
-  port: 443
-  server: 95.182.96.146
-  servername: xzf.wzs.cs.do
-  tls: true
-  type: vless
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
-  ws-opts:
-    headers:
-      Host: xzf.wzs.cs.do
-    path: '%2Ffp=chrome'
-- name: 🇫🇷 法国 | trojan | 83
-  password: b8808043-6566-4923-9195-e66bfb553d57
-  port: 443
-  server: 51.38.99.96
-  sni: ba24.ir
-  type: trojan
-- client-fingerprint: chrome
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: 🇫🇷 法国 | vless | 84
-  network: tcp
   port: 443
   reality-opts:
-    public-key: v3EwzA9RIIh5Ndxm-gypRY6RCJhOpQ-2WO7KaH8nsC8
-    short-id: '!!str eab26c4a32'
-  server: 157.173.127.225
-  servername: analytics.google.com
+    public-key: wwH_L9FmhJ7AyOBKm9J8YGKdVo1G-QlDEuw5-s3eGEM
+    short-id: '!!str 9a4c7d2f8e1b6a3c'
+  server: 51.91.158.180
+  servername: www.speedtest.net
   tls: false
   type: vless
-  uuid: 11beaf11-726d-4c11-8ce9-27308c1c608c
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 85
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: GcraWawjMdjBJLD_HvSZ3BQuHvFnSWjbesCkMeCaITY
-    short-id: '!!str 5b4a12ef7e1694dd'
-  server: 31.97.199.38
-  servername: africamediaconnect.fr
-  tls: false
-  type: vless
-  uuid: a0751487-f7c2-4b59-8cee-99b80bbbaf33
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 87
-  network: ws
-  port: '443'
-  server: 90.127.143.135
-  servername: renderer-stream-2-62.mirra.now
-  tls: true
-  type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- name: 🇫🇷 法国 | vless | 89
-  network: ws
-  port: 8443
-  server: 51.75.27.43
-  servername: senflarelink-node-wj1gsa.pages.dev
-  tls: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
-    path: '%2Fflow%3Dfp%3Dchromefp=chrome'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 91
-  port: 443
-  reality-opts:
-    public-key: B97Gg7DpnBdFsHiCdOIQ6CGx17hcZYj2gEGNxnJ730c
-    short-id: '!!str '
-  server: 31.59.105.137
-  servername: paris.freegate.win
-  tls: false
-  type: vless
-  uuid: 8f9c04c9-5c94-495e-9452-ab8b7a8af1bc
-- name: 🇫🇷 法国 | vless | 92
-  network: ws
-  port: 443
-  server: 193.42.62.63
-  servername: xzf.wzs.cs.do
-  tls: true
-  type: vless
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
-  ws-opts:
-    headers:
-      Host: xzf.wzs.cs.do
-    path: '%2Ffp=chrome'
-- name: 🇫🇷 法国 | vless | 93
+  uuid: 7b4b7d4e-7a53-4c0c-bd8e-9f3b1b2c7f21
+- name: 🇫🇷 法国 | vless | 85
   network: ws
   port: 443
   server: 84.46.251.105
@@ -1890,241 +1836,27 @@ proxies:
     headers:
       Host: fs.qicai99.com
     path: '%2Fsecurity=tls'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 95
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ZnlCl_Jc2dV5-KK_ymmMcEDoe5lPyZ-5z_LGMRoiNTU
-    short-id: '!!str b87063a35aaa942e'
-  server: 51.255.71.16
-  servername: www.booking.com
-  tls: false
-  type: vless
-  uuid: 43488128-319e-f480-64ea-0acdc712e2a8
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 96
-  port: 443
-  reality-opts:
-    public-key: J6mIdFX4vQDp7UrqzuqaiIkiWu8MGFI1cgM7URcf50E
-    short-id: '!!str e0ac34bb304ec6e5'
-  server: 135.126.18.2
-  servername: fr.static-s3.org
-  tls: false
-  type: vless
-  uuid: 69795cb7-77be-4b9a-8e1f-66a4d75b3e0b
-- name: 🇫🇷 法国 | vless | 97
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA
-    short-id: '!!str 144fe914a10b2e'
-  server: 83.136.209.155
-  servername: weather.com
-  tls: false
-  type: vless
-  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
-- alpn:
-  - http/1.1
-  name: 🇫🇷 法国 | vless | 102
+- name: 🇫🇷 法国 | vless | 86
   network: ws
-  port: 443
-  server: 81.49.182.202
-  servername: inlay.merlano.monster
-  tls: true
+  port: 8443
+  server: 37.59.97.136
+  servername: wvdi9kuh.bqjk41e0gtbj1fg244d7.workers.dev
+  tls: false
   type: vless
-  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+  uuid: 037db5a7-051f-4ac9-844d-703d087a3984
   ws-opts:
     headers:
-      Host: inlay.merlano.monster
-    path: '%2Fapi%2Fde3%2Fstreamfp=firefox'
-- name: 🇫🇷 法国 | trojan | 104
-  network: ws
-  password: zhs000666
+      Host: wvdi9kuh.bqjk41e0gtbj1fg244d7.workers.dev
+    path: '%2Fsecurity=tls'
+- name: 🇫🇷 法国 | trojan | 89
+  password: b8808043-6566-4923-9195-e66bfb553d57
   port: 443
-  server: 146.59.105.122
-  skip-cert-verify: true
-  sni: 666-4sd.pages.dev
+  server: 51.38.99.96
+  sni: ba24.ir
   type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 107
-  port: 8443
-  reality-opts:
-    public-key: 8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE
-    short-id: '!!str 69984b9e02545831'
-  server: 198.16.113.218
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 98a24806-141a-43d3-b094-bd66c4eb93b8
-- name: 🇫🇷 法国 | vless | 110
-  network: ws
-  port: 443
-  server: 62.60.156.24
-  servername: accessfooter.cleanfoodshop.org
-  tls: false
-  type: vless
-  uuid: 58e22afd-bf74-4736-984d-63a8ca03d7f0
-  ws-opts:
-    headers:
-      Host: accessfooter.cleanfoodshop.org
-    path: '%2Fmedia%2Fws%2Ffp=firefoxsecurity=tls'
-- client-fingerprint: ''
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 111
-  port: 8443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: '!!str 6ba85179e30d4fc2'
-  server: 141.227.160.61
-  servername: apple.com
-  tls: false
-  type: vless
-  uuid: f59fdac3-5842-449b-8c8d-d5ebcdbf1768
-- name: 🇫🇷 法国 | vless | 113
-  network: tcp
-  port: 20302
-  server: v2ray.x0netbot.net
-  servername: v2ray.x0netbot.net
-  tls: false
-  type: vless
-  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
-- name: 🇫🇷 法国 | vless | 114
-  network: ws
-  port: 443
-  server: 90.127.143.135
-  servername: xzf.wzs.cs.do
-  tls: true
-  type: vless
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
-  ws-opts:
-    headers:
-      Host: xzf.wzs.cs.do
-    path: '%2Ffp=chrome'
 - alterId: 0
   cipher: auto
-  grpc-opts:
-    grpc-service-name: france.paydar.site
-  name: 🇫🇷 法国 | vmess | 115
-  network: grpc
-  port: '443'
-  server: france.paydar.site
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 1233c26d-95d1-459f-a1bb-7ca12bd5a124
-- name: 🇫🇷 法国 | vless | 117
-  network: ws
-  port: 8443
-  server: 193.42.62.240
-  servername: senflarelink-node-wj1gsa.pages.dev
-  tls: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
-    path: '%2Fflow%3Dfp%3Dchromefp=chrome'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '🇫🇷 法国 | FRA #1 #1'
-  port: 8080
-  server: fd.xevpuk.ir
-  servername: graphs.4cdn.de
-  tls: true
-  type: vless
-  uuid: 5af36049-9035-e0ff-2068-fe92987e5b17
-- name: 🇫🇷 法国 | vless | 120
-  network: ws
-  port: 443
-  server: 88.218.76.29
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  tls: true
-  type: vless
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-    path: '%2Ffp=chrome'
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 121
-  network: ws
-  port: '80'
-  server: fr3.niekotin.de
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 59e29918-53b3-4fa2-becf-56a601f33998
-  ws-opts:
-    headers:
-      Host: fr3.niekotin.de
-    path: /vmess
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇫🇷 法国 | vless | 125
-  network: ws
-  port: 9443
-  server: fr.connfull.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 19f51967-ca91-4fab-a37b-51c424de801d
-  ws-opts:
-    headers:
-      Host: fr.connfull.org
-    path: /stream
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 127
-  network: ws
-  port: 80
-  server: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
-  servername: null
-  tls: false
-  type: vmess
-  uuid: 479526cd-5011-43cf-a788-504da95e07c2
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
-    path: /
-- client-fingerprint: chrome
-  name: 🇫🇷 法国 | vless | 129
-  network: ws
-  port: 443
-  server: xray-vless-179b-farham4377.xhostd.app
-  servername: xray-vless-179b-farham4377.xhostd.app
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 179b1898-1662-4085-907c-8717de536f2b
-  ws-opts:
-    headers:
-      Host: xray-vless-179b-farham4377.xhostd.app
-    path: /vless
-- alterId: 0
-  cipher: auto
-  name: 未知97
-  network: tcp
-  port: 2053
-  server: fr.connfull.org
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 500e29aa-c40b-43e1-905c-e6e7ac4a5b83
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | vmess | 132
+  name: 🇫🇷 法国 | vmess | 90
   network: ws
   port: 443
   server: vspeedfast.org
@@ -2136,19 +1868,239 @@ proxies:
     headers:
       Host: vspeedfast.org
     path: /linkvws
-- name: 🇫🇷 法国 | vless | 134
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: edge8
+  name: 🇫🇷 法国 | vless | 91
+  network: grpc
+  port: 2096
+  server: 213.176.73.245
+  servername: edge8.volkswagenman.ru
+  tls: true
+  type: vless
+  uuid: 14b49dbd-e6a8-442c-9d64-a28682b87c53
+- name: 🇫🇷 法国 | vless | 92
+  network: ws
+  port: 8443
+  server: 51.75.27.43
+  servername: senflarelink-node-wj1gsa.pages.dev
+  tls: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: '%2Fflow%3Dfp%3Dchromefp=chrome'
+- name: 🇫🇷 法国 | vless | 94
+  network: grpc
+  port: 443
+  server: 205.237.105.147
+  servername: g2.cdnconnect.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 42e7accd-8b78-4265-8ad9-79e6f60e9916
+- alterId: 0
+  cipher: auto
+  grpc-opts:
+    grpc-service-name: france.paydar.site
+  name: 🇫🇷 法国 | vmess | 97
+  network: grpc
+  port: '443'
+  server: france.paydar.site
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 1233c26d-95d1-459f-a1bb-7ca12bd5a124
+- name: 🇫🇷 法国 | vless | 98
+  network: ws
+  port: 443
+  server: 62.60.156.24
+  servername: accessfooter.cleanfoodshop.org
+  tls: false
+  type: vless
+  uuid: 58e22afd-bf74-4736-984d-63a8ca03d7f0
+  ws-opts:
+    headers:
+      Host: accessfooter.cleanfoodshop.org
+    path: '%2Fmedia%2Fws%2Ffp=firefoxsecurity=tls'
+- name: 🇫🇷 法国 | vless | 99
+  network: ws
+  port: 443
+  server: 193.42.62.63
+  servername: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: '%2Ffp=chrome'
+- client-fingerprint: ''
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 102
+  port: 8443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: '!!str 6ba85179e30d4fc2'
+  server: 141.227.160.61
+  servername: apple.com
+  tls: false
+  type: vless
+  uuid: f59fdac3-5842-449b-8c8d-d5ebcdbf1768
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 103
+  port: 8443
+  reality-opts:
+    public-key: 8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE
+    short-id: '!!str 69984b9e02545831'
+  server: 198.16.113.219
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: e3e0e1c3-599e-4ae1-8ad4-d9e90effacc4
+- name: 🇫🇷 法国 | vless | 104
+  network: ws
+  port: 443
+  server: 90.127.143.135
+  servername: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: '%2Ffp=chrome'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 109
+  port: 8443
+  reality-opts:
+    public-key: 8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE
+    short-id: '!!str 69984b9e02545831'
+  server: 198.16.113.218
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: 98a24806-141a-43d3-b094-bd66c4eb93b8
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | vmess | 111
+  network: ws
+  port: '443'
+  server: 90.127.143.135
+  servername: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- client-fingerprint: ''
+  name: 🇫🇷 法国 | vless | 113
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
+    short-id: '!!str cc7bef2d25bcaed0'
+  server: 54.37.136.194
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: 085537b0-9060-48a2-b6bc-4fe6ba71c802
+- name: 🇫🇷 法国 | trojan | 117
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 146.59.105.122
+  skip-cert-verify: true
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560
+- name: 🇫🇷 法国 | vless | 118
+  network: ws
+  port: 443
+  server: 217.60.252.49
+  servername: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: '%2Ffp=chrome'
+- alpn:
+  - http/1.1
+  name: 🇫🇷 法国 | vless | 120
+  network: ws
+  port: 443
+  server: 81.49.182.202
+  servername: inlay.merlano.monster
+  tls: true
+  type: vless
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+  ws-opts:
+    headers:
+      Host: inlay.merlano.monster
+    path: '%2Fapi%2Fde3%2Fstreamfp=firefox'
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | vmess | 121
+  network: ws
+  port: 80
+  server: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+  servername: null
+  tls: false
+  type: vmess
+  uuid: 479526cd-5011-43cf-a788-504da95e07c2
+  ws-opts:
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+    path: /
+- name: 🇫🇷 法国 | vless | 122
+  network: ws
+  port: 443
+  server: 92.118.168.112
+  servername: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: '%2Ffp=chrome'
+- name: 🇫🇷 法国 | vless | 123
   network: tcp
   port: 443
   reality-opts:
     public-key: k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA
-    short-id: '!!str 79440bc100'
-  server: v2ray.x0netbot.net
+    short-id: '!!str 144fe914a10b2e'
+  server: 83.136.209.155
   servername: weather.com
   tls: false
   type: vless
   uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | vmess | 124
+  network: ws
+  port: '80'
+  server: fr3.niekotin.de
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 59e29918-53b3-4fa2-becf-56a601f33998
+  ws-opts:
+    headers:
+      Host: fr3.niekotin.de
+    path: /vmess
 - client-fingerprint: firefox
-  name: 🇫🇷 法国 | vless | 137
+  name: 🇫🇷 法国 | vless | 126
   network: xhttp
   port: 443
   reality-opts:
@@ -2161,6 +2113,135 @@ proxies:
   uuid: 11512726-b692-406f-ab49-7b28f44a8294
   ws-opts:
     path: '%2Fae1b809ceb77'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇫🇷 法国 | vless | 127
+  network: ws
+  port: 9443
+  server: fr.connfull.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 19f51967-ca91-4fab-a37b-51c424de801d
+  ws-opts:
+    headers:
+      Host: fr.connfull.org
+    path: /stream
+- name: 🇫🇷 法国 | vless | 128
+  network: ws
+  port: 8443
+  server: 193.42.62.240
+  servername: senflarelink-node-wj1gsa.pages.dev
+  tls: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: '%2Fflow%3Dfp%3Dchromefp=chrome'
+- name: 🇫🇷 法国 | vless | 130
+  network: ws
+  port: 443
+  server: 88.218.76.29
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+    path: '%2Ffp=chrome'
+- client-fingerprint: chrome
+  name: 🇫🇷 法国 | vless | 133
+  network: ws
+  port: 443
+  server: xray-vless-179b-farham4377.xhostd.app
+  servername: xray-vless-179b-farham4377.xhostd.app
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 179b1898-1662-4085-907c-8717de536f2b
+  ws-opts:
+    headers:
+      Host: xray-vless-179b-farham4377.xhostd.app
+    path: /vless
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 134
+  port: 8443
+  reality-opts:
+    public-key: GbzSIW3yd11r22Twahtyz4CMDxUj_QQe5RKvZukxDUw
+    short-id: '!!str 992f9f92ddfa5056'
+  server: gr1.vpnjantit.com
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: a688bbe2-e455-11f1-a2d1-0f56c102b673
+- name: 🇫🇷 法国 | trojan | 136
+  password: 9498f3a0-2992-11ee-a4c7-1239d0255272
+  port: 443
+  server: fr.test3.net
+  sni: zula.ir
+  type: trojan
+- client-fingerprint: ios
+  name: 🇫🇷 法国 | vless | 137
+  port: 7005
+  reality-opts:
+    public-key: 7aICTN0hv6bhd8bYOjNZniDYSXgD20LunZ3BW6_Zyk4
+    short-id: '!!str '
+  server: germanyforallkindsd.hchdhsbs12gd.ir
+  servername: play.googleapis.com
+  tls: false
+  type: vless
+  uuid: efc77ebb-405e-4e42-9774-72e1b06fe037
+- name: 🇫🇷 法国 | vless | 138
+  network: tcp
+  port: 20302
+  server: v2ray.x0netbot.net
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | vless | 139
+  port: 9543
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: '!!str 123abcdf'
+  server: vde.b.qaz.it.com
+  servername: storage.yandexcloud.net
+  tls: false
+  type: vless
+  uuid: 920b3cd9-4f82-4669-bbd2-d4a28b9052c6
+- name: 🇫🇷 法国 | vless | 140
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA
+    short-id: '!!str 79440bc100'
+  server: v2ray.x0netbot.net
+  servername: weather.com
+  tls: false
+  type: vless
+  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
+- client-fingerprint: chrome
+  name: 🇫🇷FR_4|3.0MB/s
+  network: ws
+  port: 443
+  server: 95.182.88.221
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
 - client-fingerprint: random
   name: FR1｜商宽｜非常安全
   network: tcp
@@ -2174,3 +2255,12 @@ proxies:
   tls: false
   type: vless
   uuid: 3bc9c90e-dd6c-400d-bfb0-1d06b13fe46c
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇫🇷 法国 | FRA #1'
+  port: 8080
+  server: fd.xevpuk.ir
+  servername: graphs.4cdn.de
+  tls: true
+  type: vless
+  uuid: 5af36049-9035-e0ff-2068-fe92987e5b17
