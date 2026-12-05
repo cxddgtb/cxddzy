@@ -23,7 +23,7 @@ proxies:
   tls: true
   type: vless
   uuid: 81c91c05-179f-4b87-95ca-3306677fb310
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
   network: ws
   port: 14430
   server: 5.178.109.174
@@ -264,7 +264,7 @@ proxies:
   server: 178.105.180.142
   servername: ''
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
   uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
 - alterId: 64
@@ -288,7 +288,7 @@ proxies:
   type: vless
   udp: true
   uuid: 00000000-0000-0001-0000-000000000000
-- client-fingerprint: safari
+- client-fingerprint: firefox
   name: '英国 032 #1'
   network: tcp
   port: 443
@@ -300,6 +300,8 @@ proxies:
   type: vless
   udp: true
   uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    path: '%2F'
 - name: '英国 033 #1'
   network: grpc
   port: 2085
@@ -854,16 +856,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 11ae0edd-2f63-4495-8683-037abbda9986
-- name: 🇬🇧_英国 (2)
-  network: ws
-  port: 80
-  server: 57.129.132.223
-  servername: '---%40external_net---%40external_net---%40external_net---%40external_net---%40external_net'
-  tls: false
-  type: vless
-  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
-  ws-opts:
-    path: '%2Fvless%2F'
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇬🇧 英国 | vless | 03
@@ -891,12 +883,11 @@ proxies:
   type: vless
   uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
 - client-fingerprint: chrome
-  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
+  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
   network: tcp
   port: 8443
   server: node-uk.connectsuite.org
   servername: node-uk.connectsuite.org
-  skip-cert-verify: true
   tls: true
   type: vless
   uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
@@ -963,46 +954,46 @@ proxies:
     headers:
       Host: uk1.connectsuite.org
     path: /cdn-cgi/ws
-- name: '[OpenRay] 🇬🇧GB-205'
-  network: ws
-  port: 52014
-  server: 57.129.130.57
-  servername: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
-  tls: true
+- client-fingerprint: random
+  flow: ''
+  name: '[OpenRay] 🇬🇧GB-127'
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: xPEBx4wUmwAAv4ikUALNBf5wH6TRhyeQ0Q2pcNELsV0
+    short-id: '!!str d051f678212f9d54'
+  server: 51.89.194.151
+  servername: www.apple.com
+  tls: false
   type: vless
-  uuid: 98286408-b683-4c0f-96c5-7e00da649d90
+  uuid: 8e790f25-1d71-4601-9fb0-d503931dcfca
   ws-opts:
     headers:
-      Host: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
-    path: '%2F%40Marisa_kristi'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[OpenRay] 🇨🇦CA-1'
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
-    short-id: '!!str 7da3ba09a037e956'
-  server: 212.69.135.70
-  servername: uk-room05.filesnap.tech
-  tls: false
-  type: vless
-  uuid: 5ba26499-24f7-4b9a-8a8d-6f9d75d09621
-- client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: '🇬🇧 United Kingdom — #152'
-  network: raw
+      Host: www.apple.com
+- client-fingerprint: firefox
+  name: 🇬🇧
+  network: xhttp
   port: 443
-  reality-opts:
-    public-key: 1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs
-    short-id: '!!str 428ef87fd47a3a32'
-  server: 79.174.90.102
-  servername: ads.x5.ru
-  tls: false
+  server: 107.150.93.6
+  servername: 5d789f88.ferrin.uk
+  tls: true
   type: vless
-  uuid: 8fb97621-87d4-4f99-b839-6d45c0873484
-- client-fingerprint: random
-  name: '[OpenRay] 🇬🇧GB-153'
+  uuid: 5d789f88-ee53-4af0-8007-6753ee76dee2
+- client-fingerprint: firefox
+  name: 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇮🇪 | [BL]
+  network: ws
+  port: 8443
+  server: 5.157.30.3
+  servername: vp6.1145678.xyz
+  tls: true
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: vp6.1145678.xyz
+    path: '%2Fdocs'
+- client-fingerprint: firefox
+  name: '🇬🇧 #9'
   network: tcp
   port: 2053
   reality-opts:
@@ -1013,98 +1004,191 @@ proxies:
   tls: false
   type: vless
   uuid: b4caaf57-ad77-4948-a6f5-51b3513799bf
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 49
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: nIXZmF729Mzn5hq8aWSxsv8wBDawVYmFNzwBytwYfm0
-    short-id: '!!str aafcd65859993991'
-  server: ch1.japancase.site
-  servername: ch1.japancase.site
-  tls: false
-  type: vless
-  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '10 🇬🇧 10 • британия #1 | mega ...'
+  name: 🇬🇧 Британия — Лондон ❄️ 🎁
   network: tcp
   port: 443
   reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: '!!str a8'
-  server: api.mediasvyaz.cc
-  servername: api.mediasvyaz.cc
+    public-key: 3gx_0j_d4QYjJ8frtLk7fS0nJ6Bf87dKDIBtFvB6vXA
+    short-id: '!!str 91b7c3a4e6d2f058'
+  server: 87.106.150.183
+  servername: photo.grani-gaming.shop
   tls: false
   type: vless
-  uuid: f362494e-b676-43ce-bbe8-470ecaa3122f
+  uuid: 7a00c45b-ce7c-48c9-a390-a156090de9a6
 - client-fingerprint: firefox
-  name: '🇬🇧 #2'
-  network: xhttp
-  port: 443
-  server: 107.150.93.6
-  servername: 5d789f88.ferrin.uk
-  tls: true
-  type: vless
-  uuid: 5d789f88-ee53-4af0-8007-6753ee76dee2
-- client-fingerprint: random
-  name: 🇬🇧 英国 | vless | 115
+  flow: xtls-rprx-vision
+  name: 🇱🇺_卢森堡 (3) t.me/rjsxrd
   network: tcp
-  port: 2053
+  port: 443
   reality-opts:
-    public-key: CYFeysLf--_IVhxQOCd3ZxLrAVWFFOkJzvIGHOVXN3E
-    short-id: '!!str 4cc9dc65f7770115'
-  server: 46.250.240.80
-  servername: www.cloudflare.com
+    public-key: b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg
+    short-id: '!!str b41a7f2ce963d81a'
+  server: pl2r-a.hpdata.click
+  servername: wargaming.net
   tls: false
   type: vless
-  uuid: 948df76f-505d-4608-9c76-a933ee3ccc76
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+- client-fingerprint: ''
+  flow: xtls-rprx-vision
+  name: 🔑 008 🇩🇪 Bounty VPN | @vless_b...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo
+    short-id: '!!str 4a1fc9b79d8314d4'
+  server: uk5c.0a0.uk
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: eaeb11df-db7e-48e1-8083-2f8550cca695
+- alpn:
+  - h2
+  name: 🇷🇺 俄罗斯 | trojan | 433
+  network: tcp
+  password: cWM5aWtWR9
+  port: 2095
+  server: ru-1.krugvpn.me
+  skip-cert-verify: false
+  sni: ru-1.krugvpn.me
+  type: trojan
 - client-fingerprint: chrome
-  name: 英国_112913190 t.me/rjsxrd
+  name: '[OpenRay] 🇬🇧GB-123'
   network: ws
-  port: 8443
-  server: 80.93.202.7
-  servername: speed.dulacloud.store
+  port: 52014
+  server: 57.129.130.200
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
   tls: true
   type: vless
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  uuid: 93c53b59-1523-4621-9528-77b016a28304
   ws-opts:
     headers:
-      Host: speed.dulacloud.store
-    path: /dula?Telegram-WangCai2
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+    path: /@Marisa_kristi
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | vless | 298
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
+  server: 82.202.177.182
+  servername: smart-api02.burevestnik.io
+  tls: false
+  type: vless
+  uuid: 330d23e4-cdc4-426d-be7a-1e7e307337ad
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇺🇸 美国 | vless | 765
+  name: '3λΞĐ::🏴‍☠️ #11'
   network: tcp
   port: 443
   reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: '!!str a8'
-  server: api.mediasvyaz.cc
-  servername: api.mediasvyaz.cc
+    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short-id: '!!str bd6f67b6b2152b45'
+  server: 31.76.91.70
+  servername: fuji.etherhub.cc
   tls: false
   type: vless
-  uuid: 4ab6762c-01e6-458e-b666-3759b149ae07
-- client-fingerprint: chrome
-  name: '🇪🇸 Spain, Valencia | [BL] #3'
-  network: xhttp
-  port: 443
-  server: api.ferrin.uk
-  servername: 7d1a74fd.ferrin.uk
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
-  ws-opts:
-    path: '%2Fes%2F%3F%40MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI%3Fed%3D2048'
-- client-fingerprint: safari
-  name: 'By #305'
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+- client-fingerprint: firefox
+  flow: ''
+  name: '[OpenRay] 🇬🇧GB-185'
   network: ws
   port: 443
-  server: www.sarzaminaryan.ir
+  server: 51.38.71.147
+  servername: uk1.connectsuite.org
+  tls: true
+  type: vless
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  ws-opts:
+    headers:
+      Host: uk1.connectsuite.org
+    path: '%2Fcdn-cgi%2Fws'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🔑 036 🇬🇧 Bounty VPN | @vless_b...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: '!!str 165001f96060b6bd'
+  server: 168.113.142.137
+  servername: charts.larchstatic.com
+  tls: false
+  type: vless
+  uuid: d6f86ea2-e932-1b5d-aa54-e5203d42c173
+- client-fingerprint: chrome
+  name: '[OpenRay] 🇬🇧GB-231'
+  network: ws
+  port: 52014
+  server: 57.129.130.34
+  servername: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+  tls: true
+  type: vless
+  uuid: 95c305fa-6ede-4eb5-b391-0869ddeb27f7
+  ws-opts:
+    headers:
+      Host: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+    path: '%2F%40Marisa_kristi'
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: '🇬🇧 United Kingdom — #159'
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: 1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs
+    short-id: '!!str 428ef87fd47a3a32'
+  server: 194.55.239.113
+  servername: web.max.ru
+  tls: false
+  type: vless
+  uuid: 8fb97621-87d4-4f99-b839-6d45c0873484
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇬🇧 #4'
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+    short-id: '!!str 7da3ba09a037e956'
+  server: 212.69.135.70
+  servername: uk-room05.filesnap.tech
+  tls: false
+  type: vless
+  uuid: 5ba26499-24f7-4b9a-8a8d-6f9d75d09621
+- client-fingerprint: ''
+  flow: xtls-rprx-vision
+  name: 🔑 008 🇬🇧 Bounty VPN | @vless_b...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PCm0k-SvNd00cgNuqqnbCzmwVZd5vkgX2ZLk2_qngRs
+    short-id: '!!str b60a93'
+  server: 158.220.95.242
+  servername: www.samsung.com
+  tls: false
+  type: vless
+  uuid: 5980f1e1-970c-43b9-b3e8-a8ddd70ceadc
+- client-fingerprint: chrome
+  name: 英国_110719318
+  network: ws
+  port: 4443
+  server: 178.105.133.160
+  servername: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+  tls: true
+  type: vless
+  uuid: 171ccb52-2168-4854-bd4c-abefecb40724
+  ws-opts:
+    headers:
+      Host: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+    path: '%2F%40Marisa_kristi'
+- client-fingerprint: ios
+  name: 🇬🇧 United Kingdom, Slough | [B...
+  network: ws
+  port: 443
+  server: www.agahiya.ir
   servername: soliconf-gghosin4-cell.dormhost.app
-  skip-cert-verify: false
   tls: true
   type: vless
   uuid: 57e089a8-0cd1-48d0-b572-105c4804f6b8
@@ -1112,6 +1196,33 @@ proxies:
     headers:
       Host: soliconf-gghosin4-cell.dormhost.app
     path: '%2Fjx-y8179aild6rsmj'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: edge
+  name: 🌐 Anycast-IP | 🇬🇧 | [BL]
+  network: xhttp
+  port: 443
+  server: 188.114.98.0
+  servername: crm.dpdns.org
+  tls: true
+  type: vless
+  uuid: e58384f2-76ba-400b-ae0a-8271b4c9c310
+  ws-opts:
+    headers:
+      Host: crm.dpdns.org
+    path: '%2Fapi%2Fv1%2Fstream'
+- client-fingerprint: qq
+  name: '🇬🇧 United Kingdom — #157'
+  network: ws
+  port: 443
+  server: 195.209.88.182
+  servername: s90782.cdn.ngenix.net
+  tls: true
+  type: vless
+  uuid: 8fb97621-87d4-4f99-b839-6d45c0873484
+  ws-opts:
+    path: '%2Fv1%2Fdata%2Fsync%2F'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇪🇸 西班牙 | vless | 25
@@ -1125,193 +1236,32 @@ proxies:
   tls: false
   type: vless
   uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
-- client-fingerprint: firefox
-  flow: ''
-  name: '[OpenRay] 🇬🇧GB-2'
-  network: ws
-  port: 443
-  server: 51.38.71.147
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      Host: uk1.connectsuite.org
-    path: '%2Fcdn-cgi%2Fws'
-- client-fingerprint: firefox
-  name: 🇳🇱 荷兰 | vless | 130
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: goey7Sc4Xm6Nvdukb_DuoUnrkPSV0p4hPWbAmk2_AHc
-    short-id: '!!str ecf1d9f7caa6ba67'
-  server: 2.27.118.10
-  servername: ph-nl-s3784.cybercat.network
-  tls: false
-  type: vless
-  uuid: d9fe2431-8351-41eb-b956-75d96dec5d4a
-- client-fingerprint: firefox
-  name: 🌐 Anycast-IP | 🇬🇧 🇮🇪 | [BL]
-  network: ws
-  port: 8443
-  server: 5.157.30.3
-  servername: vp6.1145678.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: vp6.1145678.xyz
-    path: '%2Fdocs'
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇺🇸 美国 | vless | 719
-  network: xhttp
-  port: 443
-  server: us2.qik-fin.uk
-  servername: us2.qik-fin.uk
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 3c4aa500-e3ae-4778-837b-f02dfea8c85f
-  ws-opts:
-    headers:
-      Host: us2.qik-fin.uk
-    path: /static/js/chunk
-- name: '[OpenRay] 🇬🇧GB-56'
-  network: ws
-  port: 4443
-  server: 178.105.133.160
-  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
-  tls: true
-  type: vless
-  uuid: c051d7bc-8a5c-415c-9f78-ddab3f337ba4
-  ws-opts:
-    headers:
-      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
-    path: '%2F%40Marisa_kristi'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 4Mohsen-0bc6d011cc
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
-    short-id: '!!str bd6f67b6b2152b45'
-  server: 31.76.91.70
-  servername: fuji.etherhub.cc
-  tls: false
-  type: vless
-  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇪 瑞典 | vless | 35
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: mDDDyruO33nuqcTS7pZOjd9oOpDHUf0aEv2TQ1DFGV4
-    short-id: '!!str '
-  server: 31.77.18.220
-  servername: google.com
-  tls: false
-  type: vless
-  uuid: 4f51ca84-43ea-4087-b8a2-938e0ccbe27a
-- client-fingerprint: chrome
-  name: '[OpenRay] 🇬🇧GB-270'
-  network: ws
-  port: 4443
-  server: 178.105.133.160
-  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-  tls: true
-  type: vless
-  uuid: fb12f9ee-5e6c-4b38-8fad-41a478aab6b6
-  ws-opts:
-    headers:
-      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-    path: '%2F%40Marisa_kristi'
-- name: 🌐 Anycast-IP | 🇬🇧 | [BL]
-  network: xhttp
-  port: 443
-  server: 188.114.98.0
-  servername: crm.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: e58384f2-76ba-400b-ae0a-8271b4c9c310
-  ws-opts:
-    headers:
-      Host: crm.dpdns.org
-    path: '%2Fapi%2Fv1%2Fstream'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇬🇧 英国 | vless | 95
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: WgTZR-o6VbFYeqb7iZNBh-izcWAQlpotOyxibJnAXVc
-    short-id: '!!str f51489cb3d7e8be2'
-  server: 45.91.93.47
-  servername: uk2.gofizz.in
-  tls: false
-  type: vless
-  uuid: 8197b9b9-8945-460f-99c9-325ef8a8a7c3
-  ws-opts:
-    headers:
-      Host: uk2.gofizz.in
-    path: '%2F'
-- client-fingerprint: unsafe
-  name: 英国_110719310
+  name: '🇬🇧 United Kingdom [*CIDR] #1'
   network: ws
   port: 443
-  server: 104.239.72.227
-  servername: fgzb39ezu86s.ycz7syeeu3is.workers.dev
+  server: 95.163.232.240
+  servername: files.neurixai.app
   tls: true
   type: vless
-  uuid: 50414e45-4c5f-5a45-5553-ccc0e8cd3a83
+  uuid: 010be6fa-ab5f-404a-9edf-ab2db1f09f0c
   ws-opts:
-    headers:
-      Host: fgzb39ezu86s.ycz7syeeu3is.workers.dev
-    path: '%2Fstream%2FPANEL_ZEUS%2Fccc0e8cd3a83'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇬🇧 英国 | vless | 29
-  network: tcp
-  port: 8080
-  reality-opts:
-    public-key: itUb_lVoLPqG2cGs6vxsOaOImohnpXucmiaDm6_6iyU
-    short-id: '!!str fe57'
-  server: 57.129.138.142
-  servername: icloud.com
-  tls: false
-  type: vless
-  uuid: 6228ee5b-fe07-4ee5-8300-386cd004eb84
+    path: '%2Fapi%2Fgenerate'
 - alpn:
-  - h2
-  client-fingerprint: qq
-  name: '🇬🇧 #7'
-  network: xhttp
+  - http/1.1
+  client-fingerprint: ios
+  name: '🇬🇧 United Kingdom [*CIDR] #2'
+  network: ws
   port: 443
-  server: uuss2.qik-server.uk
-  servername: uuss2.qik-server.uk
+  server: 95.163.232.240
+  servername: files.neurixai.app
   tls: true
   type: vless
-  uuid: 38de3363-7945-402e-9a9b-6f2f9015a44e
+  uuid: 010be6fa-ab5f-404a-9edf-ab2db1f09f0c
   ws-opts:
     headers:
-      Host: uuss2.qik-server.uk
-    path: /static/js/chunk
-- alpn:
-  - h2
-  name: 🇷🇺 俄罗斯 | trojan | 433
-  network: tcp
-  password: cWM5aWtWR9
-  port: 2095
-  server: ru-1.krugvpn.me
-  skip-cert-verify: false
-  sni: ru-1.krugvpn.me
-  type: trojan
+      Host: files.neurixai.app
+    path: '%2Fapi%2Fgenerate'
 - name: 🇬🇧 英国 | vless | 01
   network: ws
   port: 443
@@ -1377,22 +1327,6 @@ proxies:
     headers:
       Host: ''
     path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇬🇧 英国 | vless | 21
-  network: tcp
-  port: 9443
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: '!!str ad20d2ba'
-  server: 194.150.166.228
-  servername: storage.yandexcloud.net
-  tls: false
-  type: vless
-  uuid: ff6d2dda-7b90-404e-9951-34b3124bfdfa
-  ws-opts:
-    headers:
-      Host: storage.yandexcloud.net
 - name: 🇬🇧 英国 | vless | 24
   network: ws
   port: 52014
@@ -1439,17 +1373,16 @@ proxies:
     path: /@Marisa_kristifp=firefoxsecurity=tls
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇬🇧 英国 | vless | 31
-  network: tcp
-  port: 59130
+  name: 🇬🇧 英国 | vless | 29
+  port: 8080
   reality-opts:
-    public-key: 6Lh48ni3w8oe9QW3xVzNMIE5LU-p5VPHPMCUtVMOmgo
-    short-id: '!!str 14'
-  server: 185.122.167.103
-  servername: nvplm.stg.nvidia.com
+    public-key: itUb_lVoLPqG2cGs6vxsOaOImohnpXucmiaDm6_6iyU
+    short-id: '!!str fe57'
+  server: 57.129.138.142
+  servername: icloud.com
   tls: false
   type: vless
-  uuid: b771804e-a62c-429f-a56c-9f0a452d8f6e
+  uuid: 6228ee5b-fe07-4ee5-8300-386cd004eb84
 - client-fingerprint: chrome
   name: 🇬🇧 英国 | vless | 32
   network: tcp
@@ -1499,6 +1432,13 @@ proxies:
     headers:
       Host: aksai.org
     path: /linkvws
+- name: 🇬🇧 英国 | vless | 98
+  port: 8443
+  server: 51.38.71.147
+  servername: node-uk.connectsuite.org
+  tls: true
+  type: vless
+  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
 - client-fingerprint: ''
   flow: xtls-rprx-vision
   name: 🇬🇧 英国 | vless | 99
@@ -1526,11 +1466,6 @@ proxies:
   tls: true
   type: vless
   uuid: 10de59bb-e960-4324-86fd-4c4ca6af7050
-- name: 🇬🇧 英国 | trojan | 104
-  password: 02e653c9-7c93-46a9-999d-11834bd0c577
-  port: 443
-  server: 132.145.51.172
-  type: trojan
 - alpn:
   - h2
   client-fingerprint: firefox
@@ -1588,6 +1523,17 @@ proxies:
   tls: false
   type: vless
   uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+- client-fingerprint: random
+  name: 🇬🇧 英国 | vless | 115
+  port: 2053
+  reality-opts:
+    public-key: CYFeysLf--_IVhxQOCd3ZxLrAVWFFOkJzvIGHOVXN3E
+    short-id: '!!str 4cc9dc65f7770115'
+  server: 46.250.240.80
+  servername: www.cloudflare.com
+  tls: false
+  type: vless
+  uuid: 948df76f-505d-4608-9c76-a933ee3ccc76
 - client-fingerprint: chrome
   name: 🇬🇧 英国 | vless | 120
   port: 443
@@ -1599,27 +1545,31 @@ proxies:
   tls: false
   type: vless
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 英国 | vmess | 124
-  network: tcp
-  port: '29009'
-  server: 366-1095.rabbitpro-in-3.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e351d6d8-c167-3e07-8fda-3f2f4ec0760b
 - client-fingerprint: firefox
-  name: 🇬🇧 英国 | vless | 125
+  grpc-opts:
+    grpc-service-name: 43f41cd7fee0
+  name: 🇬🇧 英国 | vless | 122
+  network: grpc
   port: 443
   reality-opts:
-    public-key: hFee7zTreqlv_wccK_8zxN5v23hj9u-DshByvGf-KAA
-    short-id: '!!str 23732d14a527990d'
-  server: 132.243.163.154
-  servername: 345739t.de15.h1clayd.click
+    public-key: shUbIWcBJdXaDzO80KqTU9exgMarUCOiiZ56Dwl7XVU
+    short-id: '!!str 7a8e24da4eb2c1b5'
+  server: 132.243.163.167
+  servername: ec7a81g.de19.h1clayd.click
   tls: false
   type: vless
-  uuid: 55458d10-24ab-4ea6-a522-13741b546f2a
+  uuid: 07df3711-07a1-4649-9a61-3f16cb931d02
+- alterId: 0
+  cipher: auto
+  name: US46
+  network: tcp
+  port: 29009
+  server: 366-1095.rabbitpro-in-3.com
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: e351d6d8-c167-3e07-8fda-3f2f4ec0760b
 - name: 🇬🇧 英国 | vless | 126
   network: grpc
   port: 443
@@ -1685,17 +1635,6 @@ proxies:
   tls: false
   type: vless
   uuid: 3679077b-cbcf-40f9-9318-b71199643b80
-- client-fingerprint: randomized
-  name: 🇬🇧 英国 | vless | 134
-  port: 443
-  reality-opts:
-    public-key: Yak8TYzfsV4XdJUO5l2VcRuzmIss-Kdu0uYcgCyqonc
-    short-id: '!!str 8644c0e04173d8e1'
-  server: 46.202.82.82
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 33a9880d-167a-44cb-be4c-ee2a992fa966
 - alterId: 0
   cipher: auto
   name: 🇬🇧 英国 | vmess | 136
@@ -1877,18 +1816,6 @@ proxies:
   tls: false
   type: vless
   uuid: c41ca8a9-336f-4197-8f03-861bc84c8036
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇬🇧 英国 | vless | 165
-  port: 443
-  reality-opts:
-    public-key: NGQ8m89DupgsVe5xcm6CZrbaoamSwwRznBxL4-2zAn0
-    short-id: '!!str 8ed1838f4bbce68f'
-  server: uk1.0a0.uk
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: f016bc0f-5309-4782-ac19-4093f20e08d7
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇬🇧 英国 | vless | 166
