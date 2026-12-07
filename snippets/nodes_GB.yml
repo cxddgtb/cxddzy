@@ -178,6 +178,7 @@ proxies:
   network: tcp
   port: 180
   server: 82.198.246.37
+  skip-cert-verify: true
   tls: false
   type: vmess
   uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
@@ -210,6 +211,7 @@ proxies:
   network: tcp
   port: 180
   server: 82.198.246.233
+  skip-cert-verify: true
   tls: false
   type: vmess
   uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
@@ -365,45 +367,6 @@ proxies:
   tls: false
   type: vmess
   uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-- alpn:
-  - http/1.1
-  name: 🇬🇧_英国
-  network: ws
-  password: MiTiVPN
-  port: 443
-  server: 151.101.56.7
-  sni: ssl.fastly.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
-    path: '%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2FD-e2%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN'
-- alpn:
-  - http/1.1
-  name: 🇬🇧_英国 (3)
-  network: ws
-  password: MiTiVPN
-  port: 443
-  server: 151.101.56.6
-  sni: ssl.fastly.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: mitivpn---ss--s---mitivpn-1.global.ssl.fastly.net
-    path: '%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2FNLSus---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN'
-- alpn:
-  - http/1.1
-  name: 🇬🇧_英国 (4)
-  network: ws
-  password: MiTiVPN
-  port: 443
-  server: 151.101.56.7
-  sni: ssl.fastly.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: mitivpn---ss--s---mitivpn-2.global.ssl.fastly.net
-    path: '%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2FD-e2%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN'
 - cipher: aes-256-gcm
   name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -452,14 +415,12 @@ proxies:
   port: 443
   server: 141.98.101.178
   type: ss
-- client-fingerprint: chrome
-  name: '🇬🇧GB_1|1.3MB/s #2'
-  password: 5GLNLmNZFM
-  port: 2095
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧 英国 | GBR 4
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  port: 443
+  server: 89.125.151.127
+  type: ss
   udp: true
 - alterId: 0
   cipher: auto
@@ -595,17 +556,6 @@ proxies:
   tls: false
   type: vmess
   uuid: b9027e08-cb6f-3391-8bd0-0a4f31e6c140
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-service-name: TrojanGRPC
-  name: 🇬🇧 英国 | trojan | 190
-  network: grpc
-  password: 8y67d7CY_RYwGrvc69NXhBV_4xz7ZpB3
-  port: 448
-  server: lipetsk.gosgenarchive.com
-  sni: lipetsk.gosgenarchive.com
-  type: trojan
 - alterId: 0
   cipher: auto
   name: 🇬🇧 英国 | vmess | 193
