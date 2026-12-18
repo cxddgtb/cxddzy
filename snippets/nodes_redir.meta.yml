@@ -1,32 +1,83 @@
 proxies:
-- client-fingerprint: chrome
-  name: 🇳🇱 -> 🇫🇷 Франция — Гравлин ⛄ 🛷
-  network: xhttp
-  port: 2087
-  server: 151.245.217.179
-  servername: mamafrance.baklajann.ru
+- client-fingerprint: firefox
+  name: CF中转_1106053766
+  network: ws
+  port: 443
+  server: 172.64.91.69
+  servername: n.bitpulse.me
+  skip-cert-verify: true
   tls: true
   type: vless
-  uuid: fe8f79c1-df80-4cb5-a0c0-877f8c386106
+  uuid: f27b6f65-6e59-4f89-b929-afa397ca587f
   ws-opts:
     headers:
-      Host: mamafrance.baklajann.ru
-    path: '%2F'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 -> 🇫🇷 Франция — Страсбург ⛄...
-  network: tcp
+      Host: n.bitpulse.me
+    path: '%2F019bcbad-3813-7cce-8786-3ac0e418f128%3Fed%3D2560'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: ⚡ обход белых списков -> t.me/...
+  network: ws
   port: 443
-  reality-opts:
-    public-key: tSpTkVBbCXfcjIFFiL6Vty7DeCagNJVDoc0oybw1rGw
-    short-id: '!!str 02c3c84909d66ef9'
-  server: 188.225.27.89
-  servername: spot.dataconflux.org
-  tls: false
+  server: stremnina.online
+  servername: stremnina.online
+  tls: true
   type: vless
-  uuid: f13e6c02-b466-4ff5-a374-b10fd906236d
+  uuid: c7124b1a-1ca6-4086-8d1b-ba777674e59a
+  ws-opts:
+    headers:
+      Host: stremnina.online
+    path: '%2Faccount%2Frefresh%2F9ibIT04vygJ_'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '⚡ обход белых списков -> t.me/... #3'
+  network: xhttp
+  port: 443
+  server: owl.zentaris.website
+  servername: owl.zentaris.website
+  tls: true
+  type: vless
+  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+  ws-opts:
+    headers:
+      Host: owl.zentaris.website
+    path: '%2Fapi%2Fapi_v2%2Fmediaupload_process'
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: CF中转_1107197902 t.me/rjsxrd
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  servername: ydyg0908.mynameiszt.eu.org
+  tls: true
+  type: vless
+  uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
+  ws-opts:
+    headers:
+      Host: ydyg0908.mynameiszt.eu.org
+    path: '%2F%3Fed%3D2560'
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '⚡ обход белых списков -> t.me/... #1'
+  network: xhttp
+  port: 443
+  server: 231ccd11c72e7354.topology.gslb.yccdn.ru
+  servername: yccdn.cloud.yandex.net
+  tls: true
+  type: vless
+  uuid: 6a54be24-0e4a-4f5d-868e-770485188fb4
+  ws-opts:
+    headers:
+      Host: 681942.xyz
+    path: '%2Fapi%2Fv1%2Fevents'
 - client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 936
+  name: 🇷🇺 俄罗斯 | vless | 688
   network: xhttp
   port: 23405
   reality-opts:
@@ -41,199 +92,39 @@ proxies:
     path: /x
 - alpn:
   - h2
+  client-fingerprint: firefox
+  name: '🔥 megavpn (мега впн) в тг -> @... #1'
+  network: xhttp
+  port: 443
+  server: juniper.kryonix.space
+  servername: juniper.kryonix.space
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: juniper.kryonix.space
+    path: '%2Fapi%2Fapi_v2%2Fmediaupload_process'
+- alpn:
+  - h2
   - http/1.1
   client-fingerprint: firefox
-  name: 'LTE/5G #11'
+  name: '⚡ обход белых списков -> t.me/... #2'
   network: xhttp
   port: 443
-  server: owl.zentaris.website
-  servername: owl.zentaris.website
-  skip-cert-verify: false
+  server: rowan.kryonix.space
+  servername: rowan.kryonix.space
   tls: true
   type: vless
-  uuid: 25ac78e7-6d1d-4c9a-a450-c01a4871769f
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   ws-opts:
     headers:
-      Host: owl.zentaris.website
+      Host: rowan.kryonix.space
     path: '%2Fapi%2Fapi_v2%2Fmediaupload_process'
-- client-fingerprint: firefox
-  name: 🇷🇺 俄罗斯 | vless | 605
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: meO9OFKCOtBeGRyE0dUW-GngmC8o7w8mM0At4EO2sjY
-    short-id: '!!str d3e4f6a0d844'
-  server: 45.15.156.28
-  servername: es.onespring.site
-  tls: false
-  type: vless
-  uuid: d0752233-f449-4412-ad9d-4f6095cb6ba2
-  ws-opts:
-    path: '%2F57efe65a75cb8f11'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰 | vless | 257
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: HSJUGn3x8tOGS-8PsKu8xgmakV988XKhDGXolBmbj1M
-    short-id: '!!str 858614add772c0d8'
-  server: 77.239.109.24
-  servername: nehor730.gangtype.com
-  tls: false
-  type: vless
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-- client-fingerprint: chrome
-  name: CF中转_1107193937
-  network: ws
-  port: 2083
-  server: 172.67.69.86
-  servername: helloapps.cc.cd
-  tls: true
-  type: vless
-  uuid: a21b9103-1693-49c1-8dc9-e8e8098ee969
-  ws-opts:
-    headers:
-      Host: helloapps.cc.cd
-    path: '%2F'
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 🇸🇨 塞舌尔 | vless | 14
-  network: tcp
-  port: 20113
-  reality-opts:
-    public-key: zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY
-    short-id: '!!str fcfff30694e4a94b'
-  server: 179.255.176.26
-  servername: betmenvpn.store
-  tls: false
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-- client-fingerprint: chrome
-  name: CF中转_110719961
-  network: ws
-  port: 443
-  server: 104.17.148.111
-  servername: vpn-1fj.pages.dev
-  tls: true
-  type: vless
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  ws-opts:
-    headers:
-      Host: vpn-1fj.pages.dev
-    path: '%2F'
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: CF中转_1106057723 t.me/rjsxrd
-  network: ws
-  port: 443
-  server: 172.67.172.120
-  servername: node-link-ac43ef-gw.aareshayad.workers.dev
-  tls: true
-  type: vless
-  uuid: 0e7e81bd-759c-4f33-94a7-2c1b6b24c5ca
-  ws-opts:
-    headers:
-      Host: node-link-ac43ef-gw.aareshayad.workers.dev
-    path: '%2F44d863a24d2cc665%3Fed%3D2560'
-- client-fingerprint: chrome
-  name: CF中转_1107191032 t.me/rjsxrd
-  network: ws
-  port: 443
-  server: 172.67.167.179
-  servername: xstack.mahanfixe.workers.dev
-  tls: true
-  type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  ws-opts:
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: '%2Fxiron'
-- client-fingerprint: unsafe
-  name: CF中转_1106052699 t.me/rjsxrd
-  network: ws
-  port: 443
-  server: 172.66.128.146
-  servername: n.bitpulse.me
-  tls: true
-  type: vless
-  uuid: f27b6f65-6e59-4f89-b929-afa397ca587f
-  ws-opts:
-    headers:
-      Host: n.bitpulse.me
-    path: '%2F019bcbad-3813-7cce-8786-3ac0e418f128%3Fed'
 - alpn:
   - http/1.1
   client-fingerprint: unsafe
-  name: 'By #288'
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
-  tls: true
-  type: vless
-  uuid: c2f1f999-365f-42a7-87e7-726cbd0753ae
-  ws-opts:
-    headers:
-      Host: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
-    path: '%2F294dd38929bdec5b%3Fed%3D2560'
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: v3-direct
-  name: '⚡ обход белых списков -> t.me/... #1'
-  network: grpc
-  port: 443
-  server: 172.64.80.1
-  servername: sync.2ml.bid
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 8344360f-0349-4784-a19f-33fd92e89389
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: CF中转_1107044249 t.me/rjsxrd
-  network: ws
-  port: 443
-  server: 104.16.0.1
-  servername: jp3.yohototo.top
-  tls: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: '%2Ftyxyws'
-- client-fingerprint: ''
-  flow: xtls-rprx-vision
-  name: 🔑 008 🇪🇪 Polymarket | @vless_b...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI
-    short-id: '!!str e6ceaacce552a2fc'
-  server: 185.12.127.163
-  servername: orbit884.quorven.org
-  tls: false
-  type: vless
-  uuid: 97d77144-5d92-41dd-994c-c4a3004fe4f0
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | vless | 655
-  port: 32944
-  reality-opts:
-    public-key: Te3ZcFFTilb6_j4hdotSvXaRYBzGuNiRxuBh8n1NezU
-    short-id: '!!str 91d2d3db690f4b59'
-  server: 185.86.147.143
-  servername: passport.yandex.ru
-  tls: false
-  type: vless
-  uuid: 6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195
-- alpn:
-  - http/1.1
-  client-fingerprint: unsafe
-  name: CF中转_1107048259 t.me/rjsxrd
+  name: CF中转_1107197900
   network: ws
   port: 443
   server: 188.114.98.0
@@ -245,61 +136,109 @@ proxies:
     headers:
       Host: muddy-star-d195.aboumansour10313.workers.dev
     path: '%2Fws'
-- client-fingerprint: chrome
-  name: CF中转_110719362 t.me/rjsxrd
-  network: ws
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: grpc
+  name: 🇷🇺 -> 🇵🇱 Польша — Варшава ⛄ 📶 ...
+  network: grpc
   port: 443
-  server: 172.64.147.85
-  servername: wallweb-4r0.pages.dev
-  tls: true
+  reality-opts:
+    public-key: ivQVEL5nU-6ZZrekMhsmKFG1ele7ULil9FnC_295Kwk
+    short-id: '!!str 6e31e45326bc1fb0'
+  server: 109.120.183.55
+  servername: pl-s1.balalayka-proxy.com
+  tls: false
   type: vless
-  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
-  ws-opts:
-    headers:
-      Host: wallweb-4r0.pages.dev
-    path: '%2Ffp%3Dchrome'
-- client-fingerprint: chrome
-  name: CF中转_1107198301 t.me/rjsxrd
-  network: ws
-  port: 2096
-  server: 104.17.104.80
-  servername: d39333476.pages.dev
-  tls: true
-  type: vless
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-  ws-opts:
-    headers:
-      Host: d39333476.pages.dev
-    path: '%2Fmovies%2Fresource%2Ffilm'
+  uuid: acd3682c-fb7c-442a-a655-13bd95822617
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: firefox
-  name: '🔥 megavpn (мега впн) в тг -> @... #1'
+  name: '01 🇪🇺 01 • обход глушилок #1 |... #1'
   network: xhttp
   port: 443
-  server: owl.zentaris.website
-  servername: owl.zentaris.website
+  server: nep.cryptoventura.online
+  servername: nep.cryptoventura.online
   tls: true
   type: vless
-  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
   ws-opts:
     headers:
-      Host: owl.zentaris.website
+      Host: nep.cryptoventura.online
     path: '%2Fapi%2Fapi_v2%2Fmediaupload_process'
-- client-fingerprint: ''
-  flow: xtls-rprx-vision
-  name: 🇫🇷 法国 | vless | 101
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: '!!str c787e06189a11366'
-  server: 217.60.132.14
-  servername: fra.milas.top
-  tls: false
+- client-fingerprint: chrome
+  name: CF中转_1129138421 t.me/rjsxrd
+  network: ws
+  port: 2083
+  server: 172.66.47.74
+  servername: freeceshi6.frii.site
+  tls: true
   type: vless
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    headers:
+      Host: freeceshi6.frii.site
+    path: '%2Fproxyip%3DProxyIP.JP.CMLiussss.net'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🔥 megavpn (мега впн) в тг -> @... #3'
+  network: xhttp
+  port: 443
+  server: poplar.kryonix.space
+  servername: poplar.kryonix.space
+  tls: true
+  type: vless
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+  ws-opts:
+    headers:
+      Host: poplar.kryonix.space
+    path: '%2Fapi%2Fapi_v2%2Fmediaupload_process'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: CF中转_1106057728 t.me/rjsxrd
+  network: ws
+  port: 443
+  server: 188.114.98.5
+  servername: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
+  tls: true
+  type: vless
+  uuid: c3647117-baf4-4072-a872-fc762fc24ec9
+  ws-opts:
+    headers:
+      Host: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
+    path: '%2F9ea36182644d0f1f%3Fed%3D2560'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🔥 megavpn (мега впн) в тг -> @... #4'
+  network: xhttp
+  port: 443
+  server: nep.cryptoventura.online
+  servername: nep.cryptoventura.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: nep.cryptoventura.online
+    path: '%2Fapi%2Fapi_v2%2Fmediaupload_process'
+- client-fingerprint: chrome
+  name: CF中转_1107194930 t.me/rjsxrd
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: investor.fb.com.r3xxe.eu.cc
+  tls: true
+  type: vless
+  uuid: 1246e51a-97cd-4d5c-9842-76dd3420bbe2
+  ws-opts:
+    headers:
+      Host: investor.fb.com.r3xxe.eu.cc
+    path: '%2Fid-tksi'
 - alterId: 0
   cipher: auto
   name: 🇨🇳 _TW_台湾->🇺🇸_US_美国
@@ -351,6 +290,19 @@ proxies:
   ws-opts:
     headers:
       Host: ld2.shabijichang.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇮🇳 _US_美国->🇮🇳_IN_印度_1
+  network: ws
+  port: '80'
+  server: 104.17.18.26
+  tls: false
+  type: vmess
+  uuid: 5180444a-4756-43b4-960b-49eb9052e4e8
+  ws-opts:
+    headers:
+      Host: a.109420.xyz
     path: /
 - alterId: 0
   cipher: auto
