@@ -223,7 +223,17 @@ proxies:
   name: 🇰🇷 韩国 | vmess | 01
   network: tcp
   port: '11371'
-  server: 141.164.54.56
+  server: 158.247.233.85
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 02
+  network: tcp
+  port: 1270
+  server: 141.164.37.134
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -231,6 +241,19 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇰🇷 韩国 | vmess | 03
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  tls: false
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: 132.145.80.230
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 06
   network: tcp
   port: '1270'
   server: 141.164.34.105
@@ -240,37 +263,34 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 04
-  network: tcp
-  port: '11371'
-  server: 158.247.233.85
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷 韩国 | vmess | 06
+  name: 🇰🇷 韩国 | vmess | 08
   network: ws
   port: '23620'
   server: 161.118.136.62
+  servername: ''
   tls: false
   type: vmess
   uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
   ws-opts:
     headers:
       Host: ''
-    path: /
+    path: ''
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 08
+  name: 🇰🇷 韩国 | vmess | 09
   network: tcp
-  port: 1270
-  server: 141.164.37.134
+  port: '11371'
+  server: 141.164.54.56
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇰🇷 韩国 | trojan | 12
+  password: p5jTPcffLgi4gaNOJd2KUTb9YEPBBD5B
+  port: 56127
+  server: 154.90.62.70
+  skip-cert-verify: true
+  type: trojan
 - alterId: 64
   cipher: auto
   name: 🇰🇷 韩国 | vmess | 19
@@ -284,13 +304,27 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 22
+  name: 🇰🇷 韩国 | vmess | 21
   network: tcp
   port: 800
   server: 129.154.61.196
   tls: false
   type: vmess
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 22
+  network: ws
+  port: 16616
+  server: d1eyz.xiaoyan.io
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
 - alterId: 0
   cipher: auto
   name: 🇰🇷 韩国 | vmess | 23
@@ -304,12 +338,12 @@ proxies:
     headers:
       Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
     path: /
-- name: 🇰🇷 韩国 | trojan | 25
+- name: 🇰🇷 韩国 | trojan | 24
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 158.247.253.243
   type: trojan
-- name: 🇰🇷 韩国 | trojan | 29
+- name: 🇰🇷 韩国 | trojan | 28
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -318,63 +352,7 @@ proxies:
   type: trojan
   ws-opts:
     path: /
-- name: 🇰🇷 韩国 | trojan | 30
-  network: ws
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  port: 8443
-  server: 146.56.187.1
-  sni: tjsp.hhxaf.cc.cd
-  type: trojan
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 | trojan | 31
-  network: ws
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  port: 443
-  server: 54.180.151.15
-  sni: hhcm.hhxaf.cc.cd
-  type: trojan
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 | trojan | 32
-  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-  port: 8443
-  server: official.seoulcitygovernment.com.ua
-  type: trojan
 - name: 🇰🇷 韩国 | trojan | 34
-  password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
-  port: 443
-  server: 138.2.115.240
-  type: trojan
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷 韩国 | vmess | 41
-  network: ws
-  port: '443'
-  server: 4KnPRw5H74w4AVNs.v.3dns.vip
-  servername: 4KnPRw5H74w4AVNs.v.3dns.vip
-  tls: true
-  type: vmess
-  uuid: 10d6665f-10c9-4f03-9b83-ba45968f748d
-  ws-opts:
-    headers:
-      Host: 4KnPRw5H74w4AVNs.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷 韩国 | vmess | 43
-  network: ws
-  port: 16616
-  server: d1eyz.xiaoyan.io
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
-  ws-opts:
-    headers:
-      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-    path: /
-- name: 🇰🇷 韩国 | trojan | 44
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -383,12 +361,23 @@ proxies:
   type: trojan
   ws-opts:
     path: /
+- name: 🇰🇷 韩国 | trojan | 36
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 2053
+  server: official.seoulcityhall.com.ua
+  type: trojan
+- name: 🇰🇷 韩国 | trojan | 37
+  password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
+  port: 443
+  server: 138.2.115.240
+  type: trojan
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 46
+  name: 🇰🇷 韩国 | vmess | 41
   network: ws
-  port: 16616
+  port: '16616'
   server: dp8yk.xiaoyan.io
+  servername: ''
   tls: false
   type: vmess
   uuid: 904f0569-8695-466f-97cf-0de2face1b46
@@ -398,7 +387,20 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 49
+  name: 🇰🇷 韩国 | vmess | 45
+  network: ws
+  port: '16616'
+  server: afzuv.xiaoyan.io
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 48
   network: ws
   port: '36803'
   server: cindy52.ceoiii.com
@@ -412,7 +414,30 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 53
+  name: 🇰🇷 韩国 | vmess | 49
+  network: ws
+  port: '16617'
+  server: d1eyz.xiaoyan.io
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- name: 🇰🇷 韩国 | trojan | 52
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.seoulcityhall.com.ua
+  type: trojan
+- name: 🇰🇷 韩国 | trojan | 53
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.seoulcitygovernment.com.ua
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 54
   network: ws
   port: '443'
   server: WIDkzavxwwjiXsNk.v.3dns.vip
@@ -424,36 +449,39 @@ proxies:
     headers:
       Host: WIDkzavxwwjiXsNk.v.3dns.vip
     path: /ws-vmess
-- name: 🇰🇷 韩国 | trojan | 54
-  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-  port: 8443
-  server: official.seoulcityhall.com.ua
-  type: trojan
-- name: 🇰🇷 韩国 | trojan | 55
-  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
-  port: 2053
-  server: official.seoulcityhall.com.ua
-  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 55
+  network: ws
+  port: '16626'
+  server: rpn83.linuxlh.xin
+  tls: false
+  type: vmess
+  uuid: ee7c184a-8064-41dd-af7a-858486fab5f4
+  ws-opts:
+    headers:
+      Host: c1682350af636007589540de36b65402.mobgslb.tbcache.com
+    path: /
 - alterId: 0
   cipher: auto
   name: 🇰🇷 韩国 | vmess | 56
   network: ws
-  port: '16616'
-  server: afzuv.xiaoyan.io
+  port: '16618'
+  server: rpn83.linuxlh.xin
+  servername: ''
   tls: false
   type: vmess
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  uuid: ee7c184a-8064-41dd-af7a-858486fab5f4
   ws-opts:
     headers:
-      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+      Host: c1682350af636007589540de36b65402.mobgslb.tbcache.com
     path: /
 - alterId: 0
   cipher: auto
   name: 🇰🇷 韩国 | vmess | 57
   network: ws
-  port: 16648
+  port: 16617
   server: afzuv.xiaoyan.io
-  servername: ''
   tls: false
   type: vmess
   uuid: 904f0569-8695-466f-97cf-0de2face1b46
@@ -465,8 +493,9 @@ proxies:
   cipher: auto
   name: 🇰🇷 韩国 | vmess | 58
   network: ws
-  port: 16617
+  port: 16648
   server: afzuv.xiaoyan.io
+  servername: ''
   tls: false
   type: vmess
   uuid: 904f0569-8695-466f-97cf-0de2face1b46
