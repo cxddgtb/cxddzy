@@ -17,7 +17,7 @@ proxies:
   server: 27.42.148.3
   servername: ''
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
   uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
 - alterId: 0
@@ -29,7 +29,7 @@ proxies:
   server: guangzhou.ednovas.life
   servername: ''
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
   uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
 - alterId: 0
@@ -890,20 +890,6 @@ proxies:
   skip-cert-verify: true
   type: vmess
   uuid: dba51a2e-a788-43b7-9ac4-9f7cc1255f15
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '🇨🇳 CN_231 #1'
-  network: tcp
-  port: 5457
-  reality-opts:
-    public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
-    short-id: '!!str 9da3779ceafd'
-  server: 08027.sdwan.digitaldashcloud.com
-  servername: api.adidas.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
 - alterId: 0
   cipher: auto
   delay: 191
@@ -963,9 +949,22 @@ proxies:
   uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
   ws-opts:
     path: /
-- alterId: 0
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇳🇱 荷兰 | vless | 298
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: kBTMVLCNE0jjwuJF6H5-65l5Pe0QToS0Hg-9Tmaa7Sk
+    short-id: '!!str 1a2b3c4d'
+  server: 45.141.202.69
+  servername: files.porsche.com
+  tls: false
+  type: vless
+  uuid: 5c32201a-6c0e-451b-8f0a-24b4bd40df59
+- alterId: 64
   cipher: auto
-  name: 🇨🇳 中国 | vmess | 01
+  name: 🇨🇳 中国 | vmess | 02
   network: tcp
   port: '50002'
   server: 112.132.215.108
@@ -989,64 +988,36 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇨🇳 中国 | vmess | 04
+  name: 🇨🇳 中国 | vmess | 05
   network: ws
   port: '10086'
   server: 120.48.133.162
   servername: ''
   tls: false
   type: vmess
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
   ws-opts:
     headers:
       Host: ''
-    path: /
+    path: ''
 - name: 🇨🇳 中国 | trojan | 06
+  password: 367473e73056a0192925e43298b88201
+  port: 59443
+  server: tyy129.magiclampcloud.com
+  type: trojan
+- name: 🇨🇳 中国 | trojan | 07
+  password: ce0c3a409dd52a7fcefeb25dc7e32d5f
+  port: 59443
+  server: ja262.magiclampcloud.cn
+  sni: ja262.magiclampcloud.cn
+  type: trojan
+- name: 🇨🇳 中国 | trojan | 08
   password: a967a0bdb0a9aee1d9581130a2dcd19a
   port: 59443
   server: ja304.magiclampcloud.cn
   skip-cert-verify: true
   sni: ja304.magiclampcloud.cn
   type: trojan
-- name: 🇨🇳 中国 | trojan | 07
-  password: 367473e73056a0192925e43298b88201
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  type: trojan
-- alterId: 1
-  cipher: auto
-  name: 🇨🇳 中国 | vmess | 08
-  network: ws
-  port: '13483'
-  server: u.p.e.k.3.t.m.3.b.hk10-vm5.entry.v51124-1.qpon
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
-  ws-opts:
-    headers:
-      Host: speedtest-bgp-01-10.entry-0.chinasnow.net
-    path: /
-- name: 🇨🇳 中国 | trojan | 09
-  password: ce0c3a409dd52a7fcefeb25dc7e32d5f
-  port: 59443
-  server: ja262.magiclampcloud.cn
-  sni: ja262.magiclampcloud.cn
-  type: trojan
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_2|1.1MB/s
-  port: 1180
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.246
-  type: wireguard
-  udp: true
 - alterId: 64
   cipher: auto
   name: CN2｜家宽｜非常安全
