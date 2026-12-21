@@ -51,6 +51,7 @@ proxies:
   network: ws
   port: 8080
   server: yh2.dtku41.xyz
+  servername: ''
   tls: false
   type: vmess
   uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
@@ -258,6 +259,10 @@ proxies:
   type: vless
   udp: true
   uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
+  ws-opts:
+    headers:
+      Host: cafeariel.ir
+    path: /assets
 - name: '中国 022 #1'
   network: xhttp
   port: 2086
@@ -843,7 +848,6 @@ proxies:
   port: 54327
   server: 8.222.172.146
   skip-cert-verify: true
-  tls: false
   type: vmess
   uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
   ws-opts:
@@ -886,6 +890,20 @@ proxies:
   skip-cert-verify: true
   type: vmess
   uuid: dba51a2e-a788-43b7-9ac4-9f7cc1255f15
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇨🇳 CN_231 #1'
+  network: tcp
+  port: 5457
+  reality-opts:
+    public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
+    short-id: '!!str 9da3779ceafd'
+  server: 08027.sdwan.digitaldashcloud.com
+  servername: api.adidas.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
 - alterId: 0
   cipher: auto
   delay: 191
@@ -948,6 +966,16 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇨🇳 中国 | vmess | 01
+  network: tcp
+  port: '50002'
+  server: 112.132.215.108
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳 中国 | vmess | 03
   network: ws
   port: 80
   server: 124.222.189.225
@@ -959,16 +987,6 @@ proxies:
     headers:
       Host: ''
     path: /
-- alterId: 64
-  cipher: auto
-  name: 🇨🇳 中国 | vmess | 03
-  network: tcp
-  port: '50002'
-  server: 112.132.215.108
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
 - alterId: 0
   cipher: auto
   name: 🇨🇳 中国 | vmess | 04
@@ -978,47 +996,26 @@ proxies:
   servername: ''
   tls: false
   type: vmess
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  uuid: c2739007-0b45-4799-8c8f-63265965d926
   ws-opts:
     headers:
       Host: ''
-    path: ''
+    path: /
 - name: 🇨🇳 中国 | trojan | 06
-  network: tcp
-  password: 53b0c468a3ef95de5ec22f517072bdcd
+  password: a967a0bdb0a9aee1d9581130a2dcd19a
   port: 59443
   server: ja304.magiclampcloud.cn
+  skip-cert-verify: true
+  sni: ja304.magiclampcloud.cn
   type: trojan
 - name: 🇨🇳 中国 | trojan | 07
-  network: tcp
-  password: ce0c3a409dd52a7fcefeb25dc7e32d5f
-  port: 59443
-  server: ja262.magiclampcloud.cn
-  sni: ja262.magiclampcloud.cn
-  type: trojan
-- name: 🇨🇳 中国 | trojan | 08
-  network: tcp
   password: 367473e73056a0192925e43298b88201
   port: 59443
   server: tyy129.magiclampcloud.com
   type: trojan
 - alterId: 1
   cipher: auto
-  name: 🇨🇳 中国 | vmess | 09
-  network: ws
-  port: '13483'
-  server: r.s.n.k.k.y.y.3.b.hk10-vm5.entry.v51124-1.qpon
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
-  ws-opts:
-    headers:
-      Host: speedtest-bgp-01-10.entry-0.chinasnow.net
-    path: /
-- alterId: 1
-  cipher: auto
-  name: 🇨🇳 中国 | vmess | 10
+  name: 🇨🇳 中国 | vmess | 08
   network: ws
   port: '13483'
   server: u.p.e.k.3.t.m.3.b.hk10-vm5.entry.v51124-1.qpon
@@ -1030,6 +1027,26 @@ proxies:
     headers:
       Host: speedtest-bgp-01-10.entry-0.chinasnow.net
     path: /
+- name: 🇨🇳 中国 | trojan | 09
+  password: ce0c3a409dd52a7fcefeb25dc7e32d5f
+  port: 59443
+  server: ja262.magiclampcloud.cn
+  sni: ja262.magiclampcloud.cn
+  type: trojan
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: 🇨🇳CN_2|1.1MB/s
+  port: 1180
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.246
+  type: wireguard
+  udp: true
 - alterId: 64
   cipher: auto
   name: CN2｜家宽｜非常安全
