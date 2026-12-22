@@ -1,11 +1,20 @@
 proxies:
 - cipher: aes-256-gcm
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- name: '🇭🇰 香港 | HKG #1'
+- name: '香港1|@ripaojiedian #3'
+  network: tcp
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  port: 27120
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇭🇰 香港 | HKG #4'
   password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
   port: 55619
   server: 152.175.12.244
@@ -15,7 +24,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #3'
+  name: 🇭🇰 香港 | HKG
   port: 11371
   server: 151.242.20.24
   servername: xmfhlpy.com
@@ -31,14 +40,6 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   tls: true
-  type: trojan
-- name: 🇭🇰 香港 | trojan | 64
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-  sni: peaceful-lamprey.otter826.click
   type: trojan
 - alterId: 0
   cipher: auto
@@ -243,16 +244,6 @@ proxies:
   port: 8443
   server: 83.229.121.78
   type: trojan
-- name: 🇭🇰 香港 | trojan | 35
-  network: ws
-  password: humanity
-  port: 443
-  server: 103.69.128.221
-  skip-cert-verify: true
-  sni: www.cordweave.com
-  type: trojan
-  ws-opts:
-    path: '%2Fassignment'
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港 | vmess | 36
@@ -302,6 +293,20 @@ proxies:
     headers:
       Host: wwafj5LHl6bI8aU9.v.3dns.vip
     path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | vmess | 54
+  network: ws
+  port: 443
+  server: fullaccesstohongkongnet.azurewebsites.net
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
+  ws-opts:
+    headers:
+      Host: fullaccesstohongkongnet.azurewebsites.net
+    path: /ws
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港 | vmess | 56
@@ -356,13 +361,12 @@ proxies:
   uuid: a8bcce43-abda-315b-8e81-e3e65bcb3d07
 - alterId: 0
   cipher: auto
-  name: HK2
+  name: 🇭🇰 香港 | vmess | 62
   network: tcp
-  port: 21009
+  port: '21009'
   server: dog-us.kunlun01dns.com
   servername: ''
-  skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
@@ -375,6 +379,13 @@ proxies:
   tls: false
   type: vmess
   uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
+- name: 🇭🇰 香港 | trojan | 64
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: peaceful-lamprey.otter826.click
+  sni: peaceful-lamprey.otter826.click
+  type: trojan
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港 | vmess | 68
@@ -420,12 +431,13 @@ proxies:
   uuid: a8bcce43-abda-315b-8e81-e3e65bcb3d07
 - alterId: 0
   cipher: auto
-  name: 🇭🇰 香港 | vmess | 73
+  name: 'HK #2'
   network: tcp
-  port: '21029'
+  port: 21029
   server: dog-sg.kunlun01dns.com
   servername: ''
-  tls: false
+  skip-cert-verify: true
+  tls: true
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
@@ -807,7 +819,7 @@ proxies:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: 'HK #2'
+  name: HK2
   network: ws
   port: 443
   server: 47.243.80.106
@@ -824,29 +836,39 @@ proxies:
   name: HK3
   network: ws
   port: 443
-  server: 654168416355441.oylfmxz.cn
+  server: 68.64.182.121
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   ws-opts:
     headers:
-      host: 654168416355441.oylfmxz.cn
-    path: /
+      host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
 - alterId: 0
   cipher: auto
   name: HK4
   network: ws
   port: 443
-  server: 8.218.184.4
+  server: 8.217.229.155
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
   ws-opts:
     headers:
-      host: NYcQg19zkwaCPM1B.v.3dns.vip
+      host: qTKDR8jXE3wEFxJM.v.3dns.vip
     path: /ws-vmess
+- alterId: 0
+  cipher: chacha20-poly1305
+  name: HK5
+  network: tcp
+  port: 9527
+  server: 43.132.192.16
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: ae862e1d-3b8c-443a-027b-37c6c69ef43c
 - name: HK198｜家宽｜非常安全
   password: BxceQaOe
   port: 443
@@ -910,3 +932,9 @@ proxies:
     headers:
       Host: hkt.gotochinatown.net
     path: /
+- cipher: chacha20-ietf-poly1305
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #4'
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
