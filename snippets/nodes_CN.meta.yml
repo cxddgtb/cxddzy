@@ -317,6 +317,7 @@ proxies:
   network: ws
   port: 443
   server: fullaccesstohongkongnet.azurewebsites.net
+  servername: ''
   skip-cert-verify: true
   tls: true
   type: vmess
@@ -807,6 +808,10 @@ proxies:
   type: vless
   udp: true
   uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
+  ws-opts:
+    headers:
+      Host: skyroom.online
+    path: /assets
 - name: '中国 075 #1'
   network: xhttp
   port: 999
@@ -817,6 +822,10 @@ proxies:
   type: vless
   udp: true
   uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
+  ws-opts:
+    headers:
+      Host: myket.ir
+    path: /
 - name: '中国 076 #1'
   network: xhttp
   port: 1008
@@ -827,6 +836,10 @@ proxies:
   type: vless
   udp: true
   uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
+  ws-opts:
+    headers:
+      Host: cafeariel.ir
+    path: /assets
 - name: '中国 077 #1'
   network: xhttp
   port: 1017
@@ -947,16 +960,6 @@ proxies:
   cipher: auto
   name: 🇨🇳 中国 | vmess | 03
   network: tcp
-  port: '10001'
-  server: 106.52.57.86
-  servername: 106.52.57.86
-  tls: false
-  type: vmess
-  uuid: f56b9a92-47d4-4d6e-b828-1aa3e96dae65
-- alterId: 0
-  cipher: auto
-  name: 🇨🇳 中国 | vmess | 04
-  network: tcp
   port: '22222'
   server: 27.42.148.3
   servername: ''
@@ -965,7 +968,7 @@ proxies:
   uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
 - alterId: 0
   cipher: auto
-  name: 🇨🇳 中国 | vmess | 05
+  name: 🇨🇳 中国 | vmess | 04
   network: ws
   port: '10086'
   server: 120.48.133.162
@@ -977,9 +980,38 @@ proxies:
     headers:
       Host: ''
     path: ''
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳 中国 | vmess | 05
+  network: tcp
+  port: '22222'
+  server: guangzhou.ednovas.life
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #4'
+  network: tcp
+  port: '55590'
+  server: hs.tkgcloud.cn
+  tls: false
+  type: vmess
+  uuid: 0ce793cc-4078-4518-960a-892130488fd0
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳 中国 | vmess | 07
+  network: tcp
+  port: '10001'
+  server: 106.52.57.86
+  servername: 106.52.57.86
+  tls: false
+  type: vmess
+  uuid: f56b9a92-47d4-4d6e-b828-1aa3e96dae65
 - alterId: 1
   cipher: auto
-  name: 🇨🇳 中国 | vmess | 06
+  name: 🇨🇳 中国 | vmess | 08
   network: tcp
   port: '15268'
   server: b.d.h.3.z.y.2.e.d.hk09-vm5.entry.v51124-5.qpon
@@ -987,130 +1019,20 @@ proxies:
   tls: false
   type: vmess
   uuid: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-- alterId: 0
-  cipher: auto
-  name: 未知114
-  network: tcp
-  port: 22222
-  server: guangzhou.ednovas.life
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
 - ip: 172.16.0.2/32
   ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
   mtu: 1280
-  name: 🇨🇳CN_1|2.3MB/s
-  port: 8742
+  name: 🇨🇳CN_1|1.0MB/s
+  port: 908
   private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   reserved:
   - 0
   - 0
   - 0
-  server: 8.6.112.207
+  server: 8.6.112.58
   type: wireguard
   udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_2|2.5MB/s
-  port: 1180
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.246
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:87d9:118e:a4cc:8d4d:f827/128
-  mtu: 1280
-  name: 🇨🇳CN_3|2.4MB/s
-  port: 1387
-  private-key: x54c2sqnoNG/zWZxtShcWQqc9qMbPrp0bZw1TehnbaY=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.251
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_4|1.8MB/s
-  port: 3854
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.134
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: 🇨🇳CN_5|1.6MB/s
-  persistent-keepalive: '5'
-  port: 987
-  presharedkey: ''
-  private-key: GJTd46xB/fjfi6vyJmpxUiNrNdjZTW0Qhi7b0PkER1Y=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 175
-  - 93
-  - 41
-  server: 188.114.97.6
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '15'
-  wnoisedelay: 1-2
-  wpayloadsize: 5-10
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: 🇨🇳CN_6|3.7MB/s
-  persistent-keepalive: '5'
-  port: 500
-  private-key: mHj04J164X9hgzAVq4BlB0hc/SK3QPbgl7JF+/anXU0=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 99
-  - 166
-  - 252
-  server: 162.159.192.6
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: 🇨🇳CN_7|1.2MB/s
-  persistent-keepalive: '5'
-  port: 4500
-  private-key: 2DpN1E4RZmiBm7x2vlr6vFcIkjixfcTYZtGMlKYPZEM=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 125
-  - 168
-  - 120
-  server: 162.159.192.7
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
 - alterId: 64
   cipher: auto
   name: CN2｜家宽｜非常安全
