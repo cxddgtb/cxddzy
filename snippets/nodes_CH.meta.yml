@@ -2,20 +2,32 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
   network: grpc
   port: 48115
   server: 138.124.86.230
   servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: '🇨🇭[www.v2nodes.com] vless-CH-1... #2'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇨🇭[www.v2nodes.com] vless-CH-1... #2'
+  network: tcp
   port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
   server: 178.83.209.106
+  servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  ws-opts:
+    headers:
+      Host: cloudflare.com
+    path: '%2f'
 - cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #12'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -53,83 +65,121 @@ proxies:
   server: 186.190.215.171
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #9'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 186.190.215.60
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #1 #2'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #11'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 186.190.215.177
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #10'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #12'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.118
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #2 #2'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #13'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.65
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #11'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #14'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.63
   type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.147
-  type: ss
-- client-fingerprint: random
+- name: 🇨🇭 瑞士 | CHE
+  password: 2a89333f-8ef0-43ba-8487-9341a7f5f174
+  port: 36779
+  server: 177.2.20.151
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇨🇭 瑞士 | CHE #1'
+  name: 🇨🇭 瑞士 | vless | 11
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.83.209.160
+  server: 149.50.214.5
   servername: cloudflare.com
-  tls: true
+  tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 126
+  name: '🇨🇭 Швейцария #8'
   network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.209.16
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CH
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: '!!str 19253fae84102271'
-  server: 45.90.59.15
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+  server: 208.69.78.33
+  sni: courses.yourultimateprofessionalcareerhub.com
+  type: trojan
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇬🇧 英国 | vless | 385
+  name: 🇸🇬 新加坡 | vless | 27
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 82.153.233.7
+  server: 178.83.114.34
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 54
+  name: 🇬🇧 英国 | vless | 228
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 82.153.233.79
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  ws-opts:
+    headers:
+      Host: cloudflare.com
+    path: /
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 'CH #1'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.209.169
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 69
   network: tcp
   port: 52014
   reality-opts:
@@ -140,107 +190,53 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  name: 🇨🇭 瑞士 | vless | 145
-  network: grpc
-  port: 8443
-  reality-opts:
-    public-key: M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY
-    short-id: '!!str 81628ceb'
-  server: ch3.skskks.top
-  servername: ch3.skskks.top
-  tls: false
-  type: vless
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
 - client-fingerprint: firefox
-  name: 🔑 031 🇨🇭 Bounty VPN | @vless_b...
+  name: 🇨🇭
   network: xhttp
   port: 443
   reality-opts:
     public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
     short-id: '!!str c898929c408fec52'
-  server: e3b2d8x.ch1.h1clayd.click
+  server: 153.56.229.45
   servername: e3b2d8x.ch1.h1clayd.click
   tls: false
   type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   ws-opts:
     path: /958588e311e6
-- name: 🇨🇭 瑞士 | trojan | 116
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.208
-  skip-cert-verify: false
-  sni: resources.yourultimateprofessionalcareerhub.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- client-fingerprint: firefox
-  name: 🇨🇭 CH | VLESS t.me/rjsxrd
-  network: tcp
-  port: 2053
+- flow: ''
+  name: 🇨🇭 瑞士 | vless | 136
+  network: grpc
+  port: 8443
   reality-opts:
-    public-key: A49ue7zXSusJZdErPAewg3jqGdUFIO1a9xOunEKJfC0
-    short-id: '!!str ad86e2d52ff40ebd'
-  server: 208.69.78.217
-  servername: www.apple.com
+    public-key: M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY
+    short-id: '!!str 81628ceb'
+  server: 185.103.164.69
+  servername: ch3.skskks.top
   tls: false
   type: vless
-  uuid: c0dd6d59-1573-43af-8b70-1470b2632a6d
-- client-fingerprint: edge
-  name: 🇨🇭 瑞士 | vless | 133
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-    short-id: '!!str e5bf7369f94cab43'
-  server: 208.69.78.217
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  ws-opts:
-    path: '%2F'
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
 - client-fingerprint: firefox
-  name: 🇨🇭
-  network: tcp
+  flow: xtls-rprx-vision
+  name: 🔑 139 🇨🇭 Bounty VPN | @vless_b...
+  network: raw
   port: 443
   reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: '!!str 8e80a263986b5eac'
-  server: 153.56.229.45
-  servername: db66aft.ch1.h1clayd.click
+    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+    short-id: '!!str 19253fae84102271'
+  server: 45.90.59.15
+  servername: www.cloudflare.com
   tls: false
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 26
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.83.209.25
-  servername: cloudflare.com
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+- name: '🇨🇭 #2'
+  password: gf1:gfhysteria2024
+  port: 443
+  server: 185.156.44.99
+  skip-cert-verify: true
+  sni: css.rbxcdn.com
   tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇬 新加坡 | vless | 55
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.83.114.25
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇨🇭 瑞士 | vless | 01
@@ -253,29 +249,17 @@ proxies:
   tls: false
   type: vless
   uuid: b3f2d19a-b57d-46d9-9d87-db00dc10825d
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 03
-  network: tcp
-  port: '1270'
-  server: 178.94.213.8
-  servername: xmfhlpy.com
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 🇨🇭 瑞士 | vless | 04
+  port: 8010
+  server: 185.103.164.69
+  servername: ch3.skskks.top
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 13
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 149.50.214.5
-  servername: cloudflare.com
-  tls: false
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇨🇭 瑞士 | vless | 14
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+- name: 🇨🇭 瑞士 | vless | 06
   port: 22
   server: 83.228.228.44
   skip-cert-verify: false
@@ -284,10 +268,49 @@ proxies:
   uuid: 88888888-8888-8888-8888-888888888888
 - alterId: 0
   cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 07
+  network: tcp
+  port: 1270
+  server: 178.94.213.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  name: 🇨🇭 瑞士 | vless | 08
+  port: 29004
+  server: 37.156.46.245
+  servername: chtls.timingsupport.ir
+  tls: true
+  type: vless
+  uuid: 9eb74f46-a4d2-4776-8298-35b6dbb218e4
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 12
+  network: tcp
+  port: 1270
+  server: 23.166.88.7
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 16
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.94.213.7
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
   name: 🇨🇭 瑞士 | vmess | 17
   network: tcp
-  port: 11371
-  server: 178.83.209.123
+  port: '11371'
+  server: 178.83.209.78
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -296,8 +319,8 @@ proxies:
   cipher: auto
   name: 🇨🇭 瑞士 | vmess | 18
   network: tcp
-  port: 11371
-  server: 178.83.209.114
+  port: '11371'
+  server: 178.83.209.24
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -305,6 +328,26 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇨🇭 瑞士 | vmess | 19
+  network: tcp
+  port: 1270
+  server: 186.190.215.194
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 20
+  network: tcp
+  port: '11371'
+  server: 178.94.213.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 24
   network: tcp
   port: 11371
   server: 178.83.209.33
@@ -315,144 +358,6 @@ proxies:
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: 🇨🇭 瑞士 | vless | 25
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.83.209.79
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 28
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.83.209.61
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 30
-  network: tcp
-  port: 11371
-  server: 178.83.209.42
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 31
-  network: tcp
-  port: 1270
-  server: 186.190.215.188
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 32
-  network: tcp
-  port: 1270
-  server: 186.190.215.125
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 33
-  network: tcp
-  port: 11371
-  server: 178.83.209.78
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 34
-  network: tcp
-  port: 1270
-  server: 186.190.215.237
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 35
-  network: tcp
-  port: 1270
-  server: 23.166.88.92
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 36
-  network: tcp
-  port: '11371'
-  server: 178.83.209.24
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 37
-  network: tcp
-  port: 1270
-  server: 186.190.215.53
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 39
-  network: tcp
-  port: '11371'
-  server: 178.83.209.105
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 43
-  network: tcp
-  port: 11371
-  server: 178.83.209.60
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 44
-  network: tcp
-  port: '11371'
-  server: 178.83.209.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 47
-  network: tcp
-  port: 1270
-  server: 186.190.215.240
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 49
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -464,11 +369,138 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 51
+  name: 🇨🇭 瑞士 | vmess | 26
+  network: tcp
+  port: 11371
+  server: 178.83.209.96
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 27
+  network: tcp
+  port: 1270
+  server: 186.190.215.188
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 28
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.209.25
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 29
   network: tcp
   port: '11371'
-  server: 178.83.209.132
+  server: 178.83.209.141
   servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 34
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.209.142
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 35
+  port: 52014
+  server: 178.94.213.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 38
+  network: tcp
+  port: 1270
+  server: 186.190.215.48
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 39
+  network: tcp
+  port: 1270
+  server: 23.166.88.92
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 45
+  network: tcp
+  port: 1270
+  server: 186.190.215.125
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 46
+  network: tcp
+  port: 11371
+  server: 178.83.209.150
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 47
+  network: tcp
+  port: 11371
+  server: 178.83.209.42
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 48
+  network: tcp
+  port: '11371'
+  server: 178.83.209.60
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 49
+  network: tcp
+  port: '11371'
+  server: 178.83.209.51
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 51
+  network: tcp
+  port: 1270
+  server: 186.190.215.240
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -476,24 +508,101 @@ proxies:
   cipher: auto
   name: 🇨🇭 瑞士 | vmess | 53
   network: tcp
-  port: 11371
-  server: 178.83.209.6
+  port: 1270
+  server: 186.190.215.53
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 57
+  name: 🇨🇭 瑞士 | vmess | 54
   network: tcp
-  port: 1270
-  server: 178.94.213.17
-  servername: xmfhlpy.com
+  port: 11371
+  server: 178.83.209.15
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 59
+  name: 🇨🇭 瑞士 | vless | 55
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.209.34
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 56
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.209.7
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 57
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.209.61
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 58
+  network: tcp
+  port: 11371
+  server: 178.83.209.114
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 64
+  network: tcp
+  port: 11371
+  server: 178.83.209.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 70
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 178.83.209.79
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 71
+  network: tcp
+  port: '11371'
+  server: 178.83.209.105
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 72
+  network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -503,84 +612,9 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 60
-  network: tcp
-  port: '11371'
-  server: 178.83.209.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 62
-  network: tcp
-  port: '11371'
-  server: 178.83.209.150
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 63
-  network: tcp
-  port: 1270
-  server: 23.166.88.7
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 65
-  network: tcp
-  port: 11371
-  server: 178.83.209.96
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  name: 🇨🇭 瑞士 | vless | 66
-  port: 29004
-  server: 37.156.46.245
-  servername: chtls.timingsupport.ir
-  tls: true
-  type: vless
-  uuid: 9eb74f46-a4d2-4776-8298-35b6dbb218e4
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 67
-  network: tcp
-  port: 1270
-  server: 186.190.215.48
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 71
-  network: tcp
-  port: '11371'
-  server: 178.83.209.141
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 72
-  port: 52014
-  server: 178.94.213.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 75
+  name: 🇨🇭 瑞士 | vless | 74
   network: tcp
   port: 11443
   reality-opts:
@@ -594,92 +628,80 @@ proxies:
   ws-opts:
     headers:
       Host: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 78
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.83.209.34
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 89
+  name: 🇨🇭 瑞士 | vmess | 77
+  network: tcp
+  port: '1270'
+  server: 178.94.213.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 78
+  network: tcp
+  port: 11371
+  server: 178.83.209.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 79
   network: tcp
   port: '11371'
-  server: 178.83.209.51
+  server: 178.83.209.132
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 91
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.94.213.7
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 92
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.83.209.142
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇨🇭 瑞士 | vless | 93
-  network: xhttp
-  port: 8010
-  server: 185.103.164.69
-  servername: ch3.skskks.top
-  tls: true
-  type: vless
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  ws-opts:
-    headers:
-      Host: ch3.skskks.top
-    path: /xh
 - alterId: 0
   cipher: auto
-  name: 🇨🇭 瑞士 | vmess | 95
+  name: 🇨🇭 瑞士 | vmess | 80
   network: tcp
-  port: 1270
-  server: 186.190.215.194
-  servername: ''
+  port: 11371
+  server: 178.83.209.123
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 99
+  name: 🇨🇭 瑞士 | vless | 87
   network: tcp
   port: 11443
   reality-opts:
-    public-key: t4nUImI52AuYuVYx0Wv-VHxX--IA9ROdnS2GRURKTXE
-    short-id: '!!str 670701520d072fba'
-  server: 31.76.104.236
-  servername: 104.165.205.11
+    public-key: v7mTeSeI2Wn2fz55BIikwcXvasry1oq_BC_bsf6OSSw
+    short-id: '!!str 76a8cdb9262db20a'
+  server: 31.76.104.235
+  servername: 104.165.205.10
   tls: false
   type: vless
-  uuid: b47dca91-e384-41e7-8608-49693bc6e0a7
+  uuid: 9096a877-9676-4923-a4f9-e0e62bb3ccd2
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | vmess | 102
+  network: tcp
+  port: 1270
+  server: 186.190.215.237
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇨🇭 瑞士 | vless | 119
+  network: ws
+  port: 443
+  server: 83.228.242.220
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  tls: false
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   ws-opts:
     headers:
-      Host: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-- name: 🇨🇭 瑞士 | vless | 115
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+    path: '%2Ffp=chromesecurity=tls'
+- name: 🇨🇭 瑞士 | vless | 122
   network: ws
   port: 8443
   server: 179.237.82.177
@@ -692,53 +714,23 @@ proxies:
     headers:
       Host: v9-eim.pages.dev
     path: '%2Ffp=chromesecurity=tls'
-- name: 🇨🇭 瑞士 | trojan | 117
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.19
-  skip-cert-verify: false
-  sni: www.yourultimateprofessionalcareerhub.com
-  type: trojan
-- name: 🇨🇭 瑞士 | trojan | 118
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.60
-  skip-cert-verify: true
-  type: trojan
-- name: 🇨🇭 瑞士 | vless | 120
+- alpn:
+  - http/1.1
+  name: 🇨🇭 瑞士 | vless | 126
   network: ws
   port: 443
-  server: 83.228.242.220
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  server: 179.237.99.57
+  servername: inlay.merlano.monster
   tls: false
   type: vless
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
   ws-opts:
     headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-    path: '%2Ffp=chromesecurity=tls'
-- name: 🇨🇭 瑞士 | trojan | 121
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.29
-  skip-cert-verify: false
-  sni: learn.yourultimateprofessionalcareerhub.com
-  type: trojan
-- name: 🇨🇭 瑞士 | trojan | 123
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.33
-  type: trojan
-- name: 🇨🇭 瑞士 | trojan | 125
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.158
-  skip-cert-verify: false
-  sni: api.yourultimateprofessionalcareerhub.com
-  type: trojan
+      Host: inlay.merlano.monster
+    path: '%2Fapi%2Fde3%2Fstreamfp=firefoxsecurity=tls'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 129
+  name: 🇨🇭 瑞士 | vless | 127
   port: 2083
   reality-opts:
     public-key: WbgtxLlo2gmTzB4Wzxgh_U7G97d4ENTS10fYIoujET4
@@ -748,35 +740,40 @@ proxies:
   tls: false
   type: vless
   uuid: 52a5a29f-c162-411a-8a37-a3f11b0dc537
-- alpn:
-  - http/1.1
-  name: 🇨🇭 瑞士 | vless | 131
-  network: ws
-  port: 443
-  server: 179.237.99.57
-  servername: inlay.merlano.monster
-  tls: true
-  type: vless
-  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
-  ws-opts:
-    headers:
-      Host: inlay.merlano.monster
-    path: '%2Fapi%2Fde3%2Fstreamfp=firefox'
-- name: 🇨🇭 瑞士 | vless | 132
+- name: 🇨🇭 瑞士 | vless | 128
   network: ws
   port: 8443
   server: 179.237.105.131
   servername: alphefedo7865.pages.dev
-  tls: true
+  tls: false
   type: vless
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   ws-opts:
     headers:
       Host: alphefedo7865.pages.dev
-    path: '%2Ffp=chrome'
+    path: '%2Ffp=chromesecurity=tls'
+- name: 🇨🇭 瑞士 | trojan | 129
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 208.69.78.158
+  skip-cert-verify: false
+  sni: api.yourultimateprofessionalcareerhub.com
+  type: trojan
+- name: 🇨🇭 瑞士 | trojan | 130
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 208.69.78.33
+  type: trojan
+- name: 🇨🇭 瑞士 | trojan | 131
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 208.69.78.29
+  skip-cert-verify: false
+  sni: learn.yourultimateprofessionalcareerhub.com
+  type: trojan
 - client-fingerprint: ''
   flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 135
+  name: 🇨🇭 瑞士 | vless | 138
   port: 443
   reality-opts:
     public-key: CajLL200YlPsWdKaBGavBf1ZEP57B8DtUxawQ5xMhl0
@@ -788,7 +785,7 @@ proxies:
   uuid: d4094257-3d0f-4fe1-a23d-a96113cfa96b
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 136
+  name: 🇨🇭 瑞士 | vless | 140
   port: 443
   reality-opts:
     public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
@@ -800,7 +797,7 @@ proxies:
   uuid: a33f8c9f-d24b-40db-845a-eef7dcd8ac8c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 137
+  name: 🇨🇭 瑞士 | vless | 141
   network: tcp
   port: 443
   reality-opts:
@@ -811,64 +808,9 @@ proxies:
   tls: false
   type: vless
   uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 139
-  port: 8443
-  reality-opts:
-    public-key: 4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg
-    short-id: '!!str df130cd835587313'
-  server: 31.76.107.12
-  servername: www.ardmediathek.de
-  tls: false
-  type: vless
-  uuid: 9e986c7d-c112-45b0-85ee-a6ade7200e43
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇨🇭 瑞士 | vless | 142
-  port: 443
-  reality-opts:
-    public-key: cttKOS1BlF-u-mvX63PWNPJK6W_RXfx1wo8yjBEt1hI
-    short-id: '!!str a2eb8d694a5480ff'
-  server: 138.124.109.158
-  servername: api-maps.yandex.ru
-  tls: false
-  type: vless
-  uuid: 6a9f6c23-2b38-4720-9305-337f494f50a4
-- name: 🇨🇭 瑞士 | vless | 154
-  network: ws
-  port: 8443
-  server: au2.pad-sservice.lat
-  servername: au2.pad-sservice.lat
-  tls: false
-  type: vless
-  uuid: 2b0e5676-fb62-4bf0-9607-6e7818421e8e
-  ws-opts:
-    path: /A11Ufp=chromesecurity=tls
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: qq
-  name: 🇨🇭 瑞士 | vless | 156
-  port: 443
-  server: o5b2ui57kpk7.apruxdomain.online
-  servername: hiripq3ogefeug.hat.onl
-  tls: true
-  type: vless
-  uuid: 7592ca5c-b352-4562-8856-a9c936a3331b
-- grpc-opts:
-    grpc-service-name: grpc
-  name: 🇨🇭 瑞士 | vless | 157
-  network: grpc
-  port: 8443
-  server: cli3211.ch2-dlw31.wcloud.su
-  servername: cli3211.ch2-dlw31.wcloud.su
-  tls: true
-  type: vless
-  uuid: 78a6a052-b09d-4004-b6f0-0afcf6dba8cd
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 158
   port: 2053
   reality-opts:
     public-key: qlEfCPyaZAb_DqUZbd9Rv1jjxeaVKxqWGJkXJ_Gw2WA
@@ -880,17 +822,103 @@ proxies:
   uuid: 641cef13-b3da-41c3-addf-7785073a8cc3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | vless | 159
-  network: tcp
-  port: 443
+  name: 🇨🇭 瑞士 | vless | 144
+  port: 8443
   reality-opts:
-    public-key: qpjKZU9NAc8OQPtoi7bHOZ5hbTi0x9enWL1K2Wo4lwU
-    short-id: '!!str 5e482e2e95764cee'
-  server: cli3211.ch2-dlw31.wcloud.su
-  servername: cli3211.ch2-dlw31.wcloud.su
+    public-key: 4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg
+    short-id: '!!str df130cd835587313'
+  server: 31.76.107.12
+  servername: www.ardmediathek.de
   tls: false
   type: vless
-  uuid: 78a6a052-b09d-4004-b6f0-0afcf6dba8cd
+  uuid: 9e986c7d-c112-45b0-85ee-a6ade7200e43
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 146
+  port: 443
+  reality-opts:
+    public-key: cttKOS1BlF-u-mvX63PWNPJK6W_RXfx1wo8yjBEt1hI
+    short-id: '!!str a2eb8d694a5480ff'
+  server: 138.124.109.158
+  servername: api-maps.yandex.ru
+  tls: false
+  type: vless
+  uuid: 6a9f6c23-2b38-4720-9305-337f494f50a4
+- client-fingerprint: chrome
+  name: 🇨🇭 瑞士 | vless | 153
+  network: grpc
+  port: 8443
+  reality-opts:
+    public-key: M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY
+    short-id: '!!str 81628ceb'
+  server: ch3.skskks.top
+  servername: ch3.skskks.top
+  tls: false
+  type: vless
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: qq
+  name: 🇨🇭 瑞士 | vless | 156
+  port: 443
+  server: o5b2ui57kpk7.apruxdomain.online
+  servername: hiripq3ogefeug.hat.onl
+  tls: true
+  type: vless
+  uuid: 7592ca5c-b352-4562-8856-a9c936a3331b
+- name: 🇨🇭 瑞士 | vless | 157
+  network: ws
+  port: 8443
+  server: au2.pad-sservice.lat
+  servername: au2.pad-sservice.lat
+  tls: false
+  type: vless
+  uuid: 2b0e5676-fb62-4bf0-9607-6e7818421e8e
+  ws-opts:
+    path: /A11Ufp=chromesecurity=tls
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 158
+  port: 443
+  reality-opts:
+    public-key: nIXZmF729Mzn5hq8aWSxsv8wBDawVYmFNzwBytwYfm0
+    short-id: '!!str aafcd65859993991'
+  server: ch1.japancase.site
+  servername: ch1.japancase.site
+  tls: false
+  type: vless
+  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | vless | 161
+  port: 443
+  reality-opts:
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: '!!str e632bdae512b4ccc'
+  server: se01.oasisv.su
+  servername: se01.oasisv.su
+  tls: false
+  type: vless
+  uuid: 93b8d498-985e-4339-b48b-96479d7fa86b
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇨🇭CH_1|1.4MB/s
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: qozFP6zYjbUk7W6xSbAEjZzRtiE9OH7PjuWIMUPB_i4
+    short-id: '!!str f19ef150a177d3de'
+  server: e2a58ax.ch5.tidalnest.shop
+  servername: e2a58ax.ch5.tidalnest.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
+  xhttp-opts:
+    mode: auto
+    path: /e7c63d5821b7
+  xudp: true
 - alterId: 0
   cipher: auto
   name: CH_speednode_0002
