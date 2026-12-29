@@ -5,33 +5,37 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
-- alterId: 0
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG 2 #2'
-  port: 11371
-  server: 157.254.25.15
-  servername: xmfhlpy.com
+  name: 🇭🇰 香港 | vmess | 17
+  network: ws
+  port: '80'
+  server: 47.86.198.75
+  servername: ''
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG 4 #2'
-  port: 1270
-  server: 157.254.25.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 美国 | trojan | 1729
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- name: 🇯🇵 日本 | trojan | 85
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
-  server: 157.254.38.210
+  server: 144.48.80.235
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+- name: 🇩🇪 德国 | trojan | 271
+  network: tcp
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  port: 20123
+  server: 217.217.222.230
   skip-cert-verify: false
   sni: hk.catxstar.com
   type: trojan
@@ -98,20 +102,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰 香港 | vmess | 17
-  network: ws
-  port: '80'
-  server: 47.86.198.75
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港 | vmess | 18

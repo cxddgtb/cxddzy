@@ -5,46 +5,40 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG 2 #2'
-  port: 11371
-  server: 157.254.25.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG 4 #2'
-  port: 1270
-  server: 157.254.25.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '🇭🇰 香港 | HKG #3'
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: '!!str 0bf55f64'
-  server: 8.217.1.203
-  servername: www.apple.com
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇭🇰 香港 | HKG
+  network: ws
+  port: 443
+  server: tool.toolfable.com
+  servername: tool.toolfable.com
   tls: true
   type: vless
   udp: true
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
   ws-opts:
     headers:
-      Host: www.apple.com
-    path: '%2F'
+      Host: tool.toolfable.com
+    path: /70079ed6b1a3
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | vmess | 17
+  network: ws
+  port: '80'
+  server: 47.86.198.75
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇱🇻 拉脱维亚 | vless | 50
@@ -65,23 +59,85 @@ proxies:
   server: 8.210.157.145
   type: socks5
   username: '6666'
+- name: 🇯🇵 日本 | trojan | 85
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 144.48.80.235
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港 | vless | 27
+  network: raw
+  port: 15670
+  reality-opts:
+    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+    short-id: '!!str d405e0cb146f67f2'
+  server: 187.54.52.254
+  servername: www.lovelive-anime.jp
+  tls: false
+  type: vless
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+  ws-opts:
+    headers:
+      Host: www.lovelive-anime.jp
+    path: '%2F'
+- client-fingerprint: firefox
+  name: 'HK #1'
+  network: xhttp
+  port: 8443
+  server: 139.28.168.43
+  servername: hk.shtora-vpn.com
+  tls: true
+  type: vless
+  uuid: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
+  ws-opts:
+    headers:
+      Host: hk.shtora-vpn.com
+    path: /assets/api/v1/metrics
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 'HK #1'
+  name: 🇭🇰 香港 | vless | 91
   network: tcp
   port: 443
   reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: '!!str d78318845237d9a9'
-  server: 8.210.92.38
-  servername: www.ebay.com
+    public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
+    short-id: '!!str 131762b75bb6de0e'
+  server: 85.155.149.171
+  servername: www.ubuntu.com
   tls: false
   type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
+- name: 🇩🇪 德国 | trojan | 271
+  network: tcp
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  port: 20123
+  server: 217.217.222.230
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 'PurVPN #20'
+  flow: ''
+  name: '[OpenRay] 🇭🇰HK-52'
+  network: ws
+  port: 443
+  server: 155.212.240.10
+  servername: n.bitpulse.me
+  tls: true
+  type: vless
+  uuid: f27b6f65-6e59-4f89-b929-afa397ca587f
+  ws-opts:
+    headers:
+      Host: n.bitpulse.me
+    path: '%2F019bcbad-3813-7cce-8786-3ac0e418f128%3Fed%3D2560'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇭🇰 #2'
   network: ws
   port: 443
   server: www.price.com.hk
@@ -93,68 +149,6 @@ proxies:
   ws-opts:
     headers:
       Host: xx.jimobenpao.com
-    path: '%2F'
-- client-fingerprint: chrome
-  name: 🔑 011 🇭🇰 Bounty VPN | @vless_b...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
-  server: 9e5f5c4b-tomdc0-tpolhi-1rgxu.hk2.hyhuawei.com
-  servername: download.windowsupdate.com
-  tls: false
-  type: vless
-  uuid: ea93064c-176c-11f0-885d-f23c91cfbbc9
-- client-fingerprint: firefox
-  name: '🇭🇰 Hong Kong | TG: @HardVpn_ro...'
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: TpvcD7s9psFISYPRU0Psy66p2N5tOz1R6cQfjOGWm0k
-    short-id: '!!str a4c729a66fc5a530'
-  server: 39fa1bx.nl28.hopnode.icu
-  servername: 39fa1bx.nl28.hopnode.icu
-  tls: false
-  type: vless
-  uuid: adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
-  ws-opts:
-    path: '%2Fc8a61dbaeaf6'
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 320cf91358c1
-  name: '🇭🇰 Hong Kong | TG: @HardVpn_ro... #1'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY
-    short-id: '!!str b562c58e1a4c8839'
-  server: 82.24.145.31
-  servername: 64fcdag.nl28.hopnode.icu
-  tls: false
-  type: vless
-  uuid: adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
-- name: 🇺🇸 美国 | trojan | 1729
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: 157.254.38.210
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇭🇰 香港 | vless | 13
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 151.247.44.7
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  ws-opts:
     path: '%2F'
 - client-fingerprint: chrome
   grpc-opts:
@@ -237,6 +231,18 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港 | vless | 13
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 151.247.44.7
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港 | vmess | 14
@@ -257,20 +263,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰 香港 | vmess | 17
-  network: ws
-  port: '80'
-  server: 47.86.198.75
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港 | vmess | 18
@@ -358,7 +350,7 @@ proxies:
     headers:
       Host: ''
     path: /
-- name: '🇭🇰 香港 | HKG #1 #1'
+- name: '🇭🇰 香港 | HKG #2'
   network: ws
   port: 48826
   server: 202.85.53.7
@@ -786,6 +778,15 @@ proxies:
   server: 20.187.85.198
   sni: hkt.iamnotagoodman.com
   type: trojan
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港 | vless | 82
+  port: 8443
+  server: 8.217.1.203
+  servername: www.apple.com
+  tls: true
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
 - name: 🇭🇰 香港 | trojan | 83
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
@@ -805,6 +806,18 @@ proxies:
   tls: true
   type: vless
   uuid: 3b8896fd-ba38-4da7-b365-d0f01f37aa40
+- name: 🇭🇰 香港 | vless | 87
+  network: ws
+  port: 443
+  server: 23.156.153.40
+  servername: fs.qicai99.com
+  tls: false
+  type: vless
+  uuid: 99c5b713-dedf-4a10-8070-916ff3f49b0e
+  ws-opts:
+    headers:
+      Host: fs.qicai99.com
+    path: /fp=chromesecurity=tls
 - name: 🇭🇰 香港 | trojan | 88
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
@@ -838,19 +851,6 @@ proxies:
     headers:
       Host: lion-animals-rick-howard.trycloudflare.com
     path: '%2F4173ee0d-4633-4ddf-bbda-bf4d0612f8d5-vlesssecurity=tls'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇭🇰 香港 | vless | 91
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
-    short-id: '!!str 131762b75bb6de0e'
-  server: 85.155.149.171
-  servername: www.ubuntu.com
-  tls: false
-  type: vless
-  uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
 - flow: xtls-rprx-vision
   name: 🇭🇰 香港 | vless | 93
   port: 443
@@ -1001,6 +1001,26 @@ proxies:
     headers:
       Host: edg-2oo.pages.dev
     path: '%2Favatar%2Fabout%2Fblogs%3Fed%3D2560fp=chromesecurity=tls'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 香港2|@ripaojiedian
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
+- name: 🇭🇰HK_2|2.1MB/s
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: '31003'
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks
 - alterId: 0
   cipher: auto
   name: 'HK #3'
@@ -2518,3 +2538,32 @@ proxies:
   sni: docs.microsoft.com
   tls: true
   type: anytls
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '香港|@ripaojiedian #1'
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 香港3|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: '!!str c6b71ca78e0b8edf'
+  server: 191.223.39.187
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
