@@ -1,5 +1,5 @@
 proxies:
-- name: '🇹🇼 台湾2|@ripaojiedian #3'
+- name: '🇹🇼 台湾2|@ripaojiedian #2'
   network: ws
   password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
   port: 443
@@ -804,33 +804,20 @@ proxies:
   uuid: dba51a2e-a788-43b7-9ac4-9f7cc1255f15
 - alpn:
   - h2
-  name: CN
-  network: ws
-  port: 8443
-  server: 104.18.231.170
-  servername: tjc.ensf.top
-  tls: true
-  type: vless
-  uuid: 9983627b-bb13-483d-b789-05024496a239
-  ws-opts:
-    headers:
-      Host: tjc.ensf.top
-    path: /api/v1/tjc_payment_intent
-- client-fingerprint: ios
-  grpc-opts:
-    grpc-service-name: v3-direct
-  name: '🇨🇳 [VL] Китай #215 | РосТуннел...'
-  network: grpc
+  client-fingerprint: chrome
+  name: '🇨🇳 [VL] Китай #1635 | РосТунне...'
+  network: xhttp
   port: 443
-  server: 104.16.183.101
-  servername: sync.2ml.bid
+  server: kala.bestsellers1.site
+  servername: kala.bestsellers1.site
   skip-cert-verify: false
   tls: true
   type: vless
-  uuid: 8344360f-0349-4784-a19f-33fd92e89389
+  uuid: 56b7fb67-aae8-435d-9fb1-545dcfb2fb7e
   ws-opts:
     headers:
-      Host: sync.2ml.bid
+      Host: kala.bestsellers1.site
+    path: '%2FMeh%3Fdi%3D443'
 - alterId: 0
   cipher: auto
   name: 🇨🇳 中国 | vmess | 01
@@ -871,11 +858,17 @@ proxies:
   type: vmess
   uuid: 0ce793cc-4078-4518-960a-892130488fd0
 - name: 🇨🇳 中国 | trojan | 04
-  password: 35d0b407d742f02e3aceaa9c28f60e15
+  network: tcp
+  password: 14bac0e43c849123ccb0fd0690f24316
   port: 59443
   server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
   sni: tyy129.magiclampcloud.com
+  type: trojan
+- name: 🇨🇳 中国 | trojan | 05
+  network: tcp
+  password: 06cf12a7fab279375e55e2f0cfdef381
+  port: 59443
+  server: ja304.magiclampcloud.cn
   type: trojan
 - alterId: 64
   cipher: auto
