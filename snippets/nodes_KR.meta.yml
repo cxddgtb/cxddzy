@@ -39,9 +39,7 @@ proxies:
   network: ws
   port: 80
   server: 132.145.80.230
-  servername: ''
   skip-cert-verify: true
-  tls: false
   type: vmess
   uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   ws-opts:
@@ -54,9 +52,7 @@ proxies:
   network: ws
   port: 39892
   server: 140.238.2.81
-  servername: null
   skip-cert-verify: true
-  tls: false
   type: vmess
   uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
   ws-opts:
@@ -104,8 +100,8 @@ proxies:
     headers:
       Host: fullaccesstokoreannetsubnode1.azurewebsites.net
     path: /ws
-- client-fingerprint: firefox
-  name: 🇰🇷[www.v2nodes.com] vless-KR
+- client-fingerprint: chrome
+  name: 🇰🇷 韩国 | vless | 45
   network: ws
   port: 58337
   server: 152.67.211.114
@@ -128,15 +124,6 @@ proxies:
   uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
   ws-opts:
     path: /ws
-- name: 🇰🇷 韩国 | vless | 62
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '🇰🇷 韩国 | KOR #1'
@@ -165,9 +152,35 @@ proxies:
   type: vless
   udp: true
   uuid: 09c7dca9-db0c-47ab-b653-f7aae52ec890
+- client-fingerprint: unsafe
+  name: 🇰🇷
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: flat-heart-b60a.401-306.workers.dev
+  tls: true
+  type: vless
+  uuid: 363202dd-0521-46b4-b4e2-443dfbaa2ce1
+  ws-opts:
+    headers:
+      Host: flat-heart-b60a.401-306.workers.dev
+    path: '%2Fpyip%3DProxyIP.KR.CMLiussss.net'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 32
+  name: 🇰🇷 韩国 | vless | 27
+  network: tcp
+  port: 18967
+  reality-opts:
+    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
+    short-id: '!!str 48050fab'
+  server: 3.39.4.109
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国 | vless | 02
   network: tcp
   port: 52014
   reality-opts:
@@ -178,117 +191,9 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '🇰🇷 [VL] Южная Корея #3034 | Ро...'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: leviko-us7702.shopingggg.ir
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 07
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 158.247.218.240
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alpn:
-  - h2
-  - http/1.1
-  - h3
-  client-fingerprint: chrome
-  name: 'KR #1'
-  network: xhttp
-  port: 2083
-  server: cf2.466688.xyz
-  servername: rnus1.466688.xyz
-  tls: true
-  type: vless
-  uuid: 831e9803-ff89-4a97-8eb4-9dca8b534c02
-  ws-opts:
-    headers:
-      Host: rnus1.466688.xyz
-    path: '%2Fsecure-xhttp%3Fhttps%3A%2F%2Ft.me%2FQiangLieTuiJian'
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 28
-  network: tcp
-  port: 13672
-  reality-opts:
-    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
-    short-id: '!!str 48050fab'
-  server: 3.39.4.109
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-- client-fingerprint: chrome
-  name: 🇰🇷 韩国 | KOR t.me/rjsxrd
-  network: ws
-  port: 8443
-  server: 64.110.79.66
-  servername: fs.qicai99.com
-  tls: true
-  type: vless
-  uuid: 99c5b713-dedf-4a10-8070-916ff3f49b0e
-  ws-opts:
-    headers:
-      Host: fs.qicai99.com
-    path: '%2F'
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 08
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 141.164.54.56
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 23
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 141.164.37.134
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  name: 🇫🇮 芬兰 | vless | 124
-  network: xhttp
-  port: 8010
-  server: fi1.detectivegame.world
-  servername: fi1.detectivegame.world
-  tls: true
-  type: vless
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  ws-opts:
-    headers:
-      Host: fi1.detectivegame.world
-    path: /xh
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[OpenRay] 🇰🇷KR-45'
+  name: 🇰🇷 韩国 | vless | 73
   network: tcp
   port: 2053
   reality-opts:
@@ -299,44 +204,60 @@ proxies:
   tls: false
   type: vless
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
-- client-fingerprint: unsafe
-  name: 🇰🇷
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  servername: yellow-hall-d482.260-d22.workers.dev
-  tls: true
-  type: vless
-  uuid: 0ed342c3-eb45-4d63-83a1-697252636ca9
   ws-opts:
     headers:
-      Host: yellow-hall-d482.260-d22.workers.dev
-    path: '%2Fpyip%3DProxyIP.KR.CMLiussss.net'
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷 韩国 | vmess | 01
-  network: tcp
-  port: '1270'
-  server: 141.164.54.56
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      Host: gateway.icloud.com
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 03
+  name: 🇰🇷 韩国 | vless | 20
+  network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 158.247.197.93
+  server: 141.164.37.134
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 04
+  name: 🇰🇷 韩国 | vless | 68
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 141.164.34.105
+  servername: adfstat.yandex.ru
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  ws-opts:
+    headers:
+      Host: adfstat.yandex.ru
+    path: '%2F'
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  client-fingerprint: chrome
+  name: 'KR #3'
+  network: xhttp
+  port: 2083
+  server: skk.moe
+  servername: rnus1.466688.xyz
+  tls: true
+  type: vless
+  uuid: 831e9803-ff89-4a97-8eb4-9dca8b534c02
+  ws-opts:
+    headers:
+      Host: rnus1.466688.xyz
+    path: '%2Fsecure-xhttp%3Fhttps%3A%2F%2Ft.me%2FQiangLieTuiJian'
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国 | vless | 17
+  network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -348,24 +269,58 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 05
+  name: 🇰🇷 韩国 | vmess | 01
   network: tcp
-  port: '1270'
-  server: 64.176.226.66
+  port: 11371
+  server: 158.247.233.85
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 06
+  name: 🇰🇷 韩国 | vmess | 03
   network: tcp
-  port: 1270
-  server: 141.164.37.134
+  port: '1270'
+  server: 158.247.218.240
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 05
+  network: tcp
+  port: '1270'
+  server: 158.247.225.206
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国 | vless | 06
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 141.164.54.56
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国 | vless | 07
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 158.247.239.153
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: 未知83
@@ -381,9 +336,41 @@ proxies:
     headers:
       Host: ''
     path: ''
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国 | vless | 13
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 158.247.197.93
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 10
+  name: 🇰🇷 韩国 | vmess | 14
+  network: tcp
+  port: '1270'
+  server: 158.247.233.85
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 15
+  network: tcp
+  port: '1270'
+  server: 158.247.239.153
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 16
   network: tcp
   port: '11371'
   server: 141.164.54.56
@@ -393,17 +380,47 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 12
+  name: 🇰🇷 韩国 | vless | 21
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 158.247.239.153
+  server: 158.247.218.240
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇰🇷 韩国 | trojan | 15
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 23
+  network: tcp
+  port: 1270
+  server: 141.164.37.134
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 24
+  network: tcp
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 26
+  network: tcp
+  port: '1270'
+  server: 64.176.226.66
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇰🇷 韩国 | trojan | 28
   password: p5jTPcffLgi4gaNOJd2KUTb9YEPBBD5B
   port: 56127
   server: 154.90.62.70
@@ -411,68 +428,38 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 17
+  name: 🇰🇷 韩国 | vmess | 29
   network: tcp
-  port: 11371
-  server: 158.247.233.85
-  servername: xmfhlpy.com
-  tls: true
+  port: 21018
+  server: dog-hk.kunlun01dns.com
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 18
-  network: tcp
-  port: '1270'
-  server: 158.247.239.153
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷 韩国 | vmess | 19
+  name: 🇰🇷 韩国 | vmess | 32
   network: tcp
   port: 1270
-  server: 158.247.233.85
+  server: 141.164.54.56
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 22
-  port: 18967
-  reality-opts:
-    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
-    short-id: '!!str 48050fab'
-  server: 3.39.4.109
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | vless | 24
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 141.164.34.105
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 30
-  network: tcp
-  port: '1270'
-  server: 141.164.34.105
-  servername: xmfhlpy.com
-  tls: true
+  name: 🇰🇷 韩国 | vmess | 33
+  network: ws
+  port: 39892
+  server: 140.238.2.81
+  servername: null
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  ws-opts:
+    headers:
+      Host: null
+    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
 - client-fingerprint: firefox
   name: 韩国2|@ripaojiedian
   network: ws
@@ -487,42 +474,70 @@ proxies:
     headers:
       Host: firefly-free-nodes.pages.dev
     path: /flow=
-- name: '🇰🇷[www.v2nodes.com] vless-KR #1'
-  network: ws
-  port: 58337
-  server: 152.67.211.114
-  servername: firefly-free-nodes-91k.pages.dev
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
-  ws-opts:
-    headers:
-      Host: firefly-free-nodes-91k.pages.dev
-    path: /flow=fp=firefox
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 40
+  name: 🇰🇷 韩国 | vmess | 36
   network: tcp
-  port: '1270'
-  server: 158.247.218.240
-  servername: xmfhlpy.com
-  tls: true
+  port: 21021
+  server: dog-hk.kunlun01dns.com
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇰🇷 韩国 | trojan | 42
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 158.247.253.243
-  type: trojan
-- name: 🇰🇷 韩国 | trojan | 44
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 42
+  network: tcp
+  port: 21011
+  server: dog-us.kunlun01dns.com
+  servername: null
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国 | vless | 46
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 141.164.34.105
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 48
+  network: tcp
+  port: 21022
+  server: dog-hk.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- name: 🇰🇷 韩国 | trojan | 50
   password: xxoo
   port: 443
   server: 3.34.6.217
   type: trojan
+- name: 🇰🇷 韩国 | trojan | 51
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 158.247.253.243
+  type: trojan
 - alpn:
   - http/1.1
-  name: 🇰🇷 韩国 | vless | 45
+  name: 🇰🇷 韩国 | vless | 52
   network: ws
   port: 443
   server: 43.155.165.247
@@ -534,62 +549,37 @@ proxies:
     headers:
       Host: xy1ej.stream-node-us.danfeng.qzz.io
     path: '%2Fdanfeng%3Fed%3D2560fp=firefoxsecurity=tls'
-- name: 🇰🇷 韩国 | trojan | 46
+- name: 🇰🇷 韩国 | trojan | 53
   password: 31591f6d-a620-4d78-80c1-a2c1625f8192
   port: 443
   server: 43.200.1.210
   skip-cert-verify: false
   sni: 43.200.1.210
   type: trojan
-- name: 🇰🇷 韩国 | trojan | 47
+- name: 🇰🇷 韩国 | trojan | 54
   password: 31591f6d-a620-4d78-80c1-a2c1625f8192
   port: 443
   server: 3.38.185.207
   sni: 3.38.185.207
   type: trojan
-- name: 🇰🇷 韩国 | trojan | 49
+- name: 🇰🇷 韩国 | trojan | 56
   password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
   port: 8443
   server: official.seoulcitygovernment.com.ua
   type: trojan
-- name: 🇰🇷 韩国 | trojan | 50
-  password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
-  port: 443
-  server: 138.2.115.240
-  type: trojan
-- name: 🇰🇷 韩国 | trojan | 52
-  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国 | vless | 57
   port: 8443
-  server: official.seoulcityhall.com.ua
-  type: trojan
-- name: 🇰🇷 韩国 | vless | 54
-  network: ws
-  port: 443
-  server: 168.107.36.135
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: '%2Ftyxywsfp=unsafe'
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷 韩国 | vmess | 55
-  network: ws
-  port: '16616'
-  server: dp8yk.xiaoyan.io
-  servername: ''
+  reality-opts:
+    public-key: KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM
+    short-id: '!!str a0'
+  server: 108.165.140.148
+  servername: w0n2t.anitama.net
   tls: false
-  type: vmess
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
-  ws-opts:
-    headers:
-      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-    path: /
-- name: 🇰🇷 韩国 | vless | 56
+  type: vless
+  uuid: e7765aef-85f4-4462-a599-a07bbe3919b5
+- name: 🇰🇷 韩国 | vless | 60
   network: ws
   port: 8443
   server: 64.110.79.66
@@ -601,9 +591,42 @@ proxies:
     headers:
       Host: fs.qicai99.com
     path: /fp=chromesecurity=tls
+- name: 🇰🇷 韩国 | trojan | 61
+  password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
+  port: 443
+  server: 138.2.115.240
+  type: trojan
+- name: 🇰🇷 韩国 | vless | 63
+  network: ws
+  port: 443
+  server: 168.107.36.135
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: '%2Ftyxywsfp=unsafesecurity=tls'
 - alterId: 0
   cipher: auto
-  name: 🇰🇷 韩国 | vmess | 63
+  name: 🇰🇷 韩国 | vmess | 66
+  network: tcp
+  port: '21014'
+  server: dog-jp.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- name: 🇰🇷 韩国 | trojan | 69
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.seoulcityhall.com.ua
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 70
   network: tcp
   port: 800
   server: 129.154.61.196
@@ -611,6 +634,49 @@ proxies:
   tls: false
   type: vmess
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 71
+  network: ws
+  port: '16616'
+  server: dp8yk.xiaoyan.io
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 72
+  network: tcp
+  port: '21010'
+  server: dog-us.kunlun01dns.com
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 74
+  network: tcp
+  port: 21020
+  server: dog-hk.kunlun01dns.com
+  servername: null
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | vmess | 75
+  network: tcp
+  port: '21035'
+  server: dog-tw.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - name: KR3｜机房｜低风险
   network: ws
   port: 50000
@@ -624,21 +690,28 @@ proxies:
     headers:
       Host: zybs.worker.ddns-ip.net
     path: '%2F%40Marisa_kristi'
+- name: '🇰🇷[www.v2nodes.com] vless-KR #1'
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /flow=fp=firefox
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '韩国|@ripaojiedian #1'
-  network: tcp
+  name: 韩国|@ripaojiedian
   port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: '!!str bd4d01addd9e9d51'
   server: 107.149.126.51
   servername: www.17173.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
+  tls: true
   type: vless
-  udp: true
   uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
 - client-fingerprint: firefox
   flow: ''
